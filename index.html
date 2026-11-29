@@ -721,6 +721,96 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er3win .er3wf{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:2px}
 .er3win .er3wf .nu{flex-basis:100%;height:96px;object-fit:contain;filter:drop-shadow(0 0 12px #fde68a)}
 .er3win .er3wf .ch{height:96px}
+.er3st .er4win{position:absolute;inset:0;pointer-events:none}
+.er4wv{position:absolute;overflow:hidden;background:#0b1026}
+.er4wv img{width:100%;height:100%;object-fit:cover;display:block;animation:erin .6s}
+.er4fly{position:absolute;inset:0;background:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 60% 70%,#fff,transparent),radial-gradient(2px 2px at 80% 20%,#fde68a,transparent),radial-gradient(1px 1px at 40% 50%,#fff,transparent),radial-gradient(1.5px 1.5px at 10% 80%,#c7d2fe,transparent),#0b1026;background-size:60px 60px,80px 80px,110px 110px,50px 50px,90px 90px;animation:er4fly .5s linear infinite}
+@keyframes er4fly{to{background-position:-60px 0,-80px 0,-110px 0,-50px 0,-90px 0}}
+.er4tint{position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:multiply;transition:opacity .3s}
+.er4tint.on{opacity:.38}
+.er4k{border-radius:50%;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+.er4ok{position:absolute;font-size:26px;color:#22c55e;text-shadow:0 0 6px #fff;pointer-events:none}
+.er4fire{position:absolute;left:17%;top:65%;width:15%;height:12%;border-radius:50%;background:radial-gradient(#fff7ae,#fbbf24 40%,transparent 70%);opacity:calc(.25 + var(--f)*.18);animation:erpl 1.2s infinite;pointer-events:none}
+#erbg button.wear{box-shadow:0 0 0 3px #22d3ee}
+.er4cork{position:relative;background:#c08a58 radial-gradient(#d6a676 30%,#a86d3d);border:8px solid #7a4e2c;border-radius:10px;padding:18px 12px;margin:6px 0;overflow:hidden}
+.er4tk{position:relative;width:100%;max-width:340px;aspect-ratio:2.1;margin:8px auto;background:#fff8e7;border:3px dashed #b45309;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.er4tk.big{margin:0 auto}
+.er4tk i,.er4tk button{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px dotted #d6b98c;background:transparent;padding:0}
+.er4tk i.mk{border:0;background:radial-gradient(#fff 0,var(--c) 45%,transparent 72%);box-shadow:0 0 12px var(--c)}
+.er4tk button.on{background:#3b2416;border:2px solid #3b2416;box-shadow:inset 0 3px 4px #000}
+.er4mem{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:360px;margin:6px auto}
+.er4mem button{border:0;padding:0;background:none;aspect-ratio:1;transition:transform .2s}
+.er4mem button img{width:100%;height:100%;object-fit:contain;display:block}
+.er4mem button.ok{opacity:.55}
+.er4tg{width:100%;max-width:300px;display:block;margin:6px auto;background:#1e3a5f;border-radius:10px}
+.er4tg .bd{fill:#1e3a5f}
+.er4tg .sl{fill:#0f2440;stroke:#5b7da8;stroke-width:.5;stroke-dasharray:1.5 1}
+.er4tg .pc,.er4tray .pc{stroke:#3b2416;stroke-width:.4}
+.c0{fill:#ef4444}.c1{fill:#f59e0b}.c2{fill:#22c55e}.c3{fill:#3b82f6}.c4{fill:#a855f7}.c5{fill:#ec4899}.c6{fill:#14b8a6}
+.er4tray{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.er4tray button{width:62px;height:62px;border:3px solid #3b2416;border-radius:10px;background:#fef3c7;padding:3px}
+.er4tray button.on{box-shadow:0 0 0 3px #fff,0 0 12px #f59e0b}
+.er4tray .pc{stroke-width:.12}
+.er4pc{position:relative;width:100%;max-width:420px;aspect-ratio:1;margin:6px auto;border:10px solid #e7d3b1;border-radius:6px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.er4pc.post{border-color:#fffdf6;border-radius:4px}
+.er4pc img{width:100%;height:100%;display:block}
+.er4dp{position:absolute;background-image:url(assets/er4-z1.jpg);pointer-events:none}
+.er4dp.hue,.er4dp.hue2,.er4dp.dark,.er4dp.off{-webkit-mask-image:radial-gradient(closest-side,#000 65%,transparent);mask-image:radial-gradient(closest-side,#000 65%,transparent)}
+.er4dp.hue{filter:hue-rotate(110deg) saturate(1.6)}
+.er4dp.hue2{filter:hue-rotate(160deg)}
+.er4dp.flipx{transform:scaleX(-1)}
+.er4dp.flipy{transform:scaleY(-1)}
+.er4dp.dark{filter:brightness(.4)}
+.er4dp.rot{transform:rotate(90deg);border-radius:50%}
+.er4dp.off{filter:grayscale(1) brightness(.75)}
+.er4fd{position:absolute;width:12%;aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid #ef4444;border-radius:50%;pointer-events:none;animation:erin .3s}
+.er4plate{display:flex;justify-content:center;gap:12px;margin:10px auto;padding:18px;width:max-content;max-width:100%;border-radius:50%;background:radial-gradient(#e7c27a,#a87b2f);border:6px solid #6b4a1b}
+.er4plate button{width:74px;height:74px;border-radius:50%;border:4px solid #6b4a1b;background:#8a6427;box-shadow:inset 0 5px 8px rgba(0,0,0,.5);padding:0;font-size:30px;opacity:.95}
+.er4plate img{width:100%;height:100%}
+.er4sk{display:grid;gap:1px;max-width:320px;margin:6px auto;background:#5b3a24;padding:3px;border-radius:8px}
+.er4sk div{aspect-ratio:1;background:#c89a68;display:flex;align-items:center;justify-content:center;position:relative;font-size:20px}
+.er4sk div.w{background:#4a2c1a}
+.er4sk div.t::before{content:'✕';position:absolute;color:#7c2d12;font-weight:900;font-size:22px;opacity:.7}
+.er4sk .vl{display:block;width:82%;height:70%;border-radius:5px;border:2px solid #3b2416;position:relative;z-index:1;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2)}
+.er4sk .vl.c0{background:#4f7cc2}.er4sk .vl.c1{background:#b8433c}.er4sk .vl.c2{background:#d9a22b}
+.er4sk .vl.in{outline:3px solid #22c55e}
+.er4sk .me{position:relative;z-index:1}
+.er4pad{display:flex;flex-direction:column;align-items:center;gap:4px;margin:6px 0}
+.er4pad div{display:flex;gap:4px}
+.er4pad button{width:56px;height:46px;font-size:22px;border:3px solid #3b2416;border-radius:12px;background:#fef3c7}
+.er4mz{display:grid;grid-template-columns:repeat(3,1fr);width:240px;height:240px;margin:8px auto;background:#000;border-radius:12px;overflow:hidden}
+.er4mz div{border:0 solid #a16207;display:flex;align-items:center;justify-content:center;font-size:30px;box-sizing:border-box}
+.er4mz .cl{background:radial-gradient(#fef3c7,#92400e);border-color:#3b2416}
+.er4mz .dkc,.er4mz .rk{background:#050505}
+.er4map{display:grid;width:100%;max-width:330px;aspect-ratio:1;margin:6px auto;background:#f5e6c8;border:4px solid #7a4e2c;border-radius:6px}
+.er4map div{border:0 solid #5b3a24;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:14px}
+.er4map img{width:80%;border-radius:50%}
+.er4cw{margin:6px 0}
+.er4cw small{display:block;font-size:13px;color:#422006}
+.er4cw div{display:flex;align-items:center;gap:6px}
+.er4cw input{flex:1;font:700 18px/1.2 monospace;letter-spacing:3px;text-transform:uppercase;padding:6px 8px;border:2px solid #92400e;border-radius:8px;background:#fffbeb;min-width:0}
+.er4cw span{font-size:11px;color:#78350f;white-space:nowrap}
+.er4fuel{display:flex;gap:8px;justify-content:center;margin:8px 0}
+.er4fuel i{width:58px;height:58px;border-radius:50%;background:#3b2416;box-shadow:inset 0 4px 8px #000;display:flex;align-items:center;justify-content:center}
+.er4fuel i.on{background:radial-gradient(#fde68a,#b45309)}
+.er4fuel img{width:80%}
+.er4dv{position:relative;height:120px;border-radius:12px;overflow:hidden;background:#0b1026;margin:6px 0}
+.er4road{position:absolute;inset:0;background:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 60%,#fff,transparent),radial-gradient(2px 2px at 85% 25%,#fde68a,transparent),linear-gradient(transparent 55%,rgba(203,213,225,.25) 56%,transparent 58%);background-size:70px 70px,90px 90px,120px 120px,100% 100%}
+.er4road.go{animation:er4fly var(--sp) linear infinite}
+.er4gs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.er4ga{width:100%}
+.er4ga .fc{fill:#fffbeb;stroke:#b45309;stroke-width:5}
+.er4ga .nd{stroke:#7f1d1d;stroke-width:3;stroke-linecap:round}
+.er4ga .hb{fill:#7c2d12}
+.er4ga .lb{font-size:10px;fill:#78350f}
+.er4thr{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:6px 0}
+.er4thr button{border:3px solid #3b2416;border-radius:10px;background:#fef3c7;padding:8px 0;font-weight:700;font-size:13px}
+.er4thr button.on{background:#22c55e;color:#fff}
+.er4brk.on{background:#b91c1c!important}
+.er4wf{position:relative;width:100%;aspect-ratio:1.4;border-radius:14px;overflow:hidden;margin-bottom:6px}
+.er4wf .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.er4wf div{position:absolute;left:0;right:0;bottom:2%;display:flex;justify-content:center;flex-wrap:wrap}
+.er4wf .ch{width:30%;max-width:120px}
 </style>
 </head>
 <body>
@@ -2095,7 +2185,7 @@ function drawSet(){const e=$('#set');const M=(S.couple&&S.couple.members)||[],ow
   <div class="card"><h2>Về vị trí khi tắt app</h2><p class="mut" style="margin-top:0">Đây là ứng dụng web nên điện thoại chỉ cho gửi vị trí <b>khi app đang mở</b>. Mỗi lần mở app là vị trí mới được gửi ngay, và mọi người luôn thấy “cập nhật lúc nào”. Nút 🔔 để nhờ ai đó mở app cập nhật.</p>
     <p class="mut">Nếu muốn vị trí tự cập nhật cả khi đã tắt app, có thể bật thêm <b>Chia sẻ vị trí của Google Maps</b> (Android và iPhone) hoặc <b>Tìm (Find My)</b> nếu mọi người dùng iPhone.</p></div>
   <div class="card"><h2>Rời nhóm</h2><p class="mut" style="margin-top:0">Xoá vị trí của bạn khỏi máy chủ và rời khỏi nhóm này.</p><button class="btn red w" id="lv">Rời nhóm</button></div>
-  <p class="mut" style="text-align:center">Everything · phiên bản 120${DEMO?' · xem thử':''}</p>`;
+  <p class="mut" style="text-align:center">Everything · phiên bản 121${DEMO?' · xem thử':''}</p>`;
   if($('#lo'))$('#lo').onclick=logout;
   if($('#mkacc'))$('#mkacc').onclick=async ev=>{const u=normU($('#us').value),p=$('#pw').value;if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
     ev.target.disabled=true;try{await API.register(u,p);S.user=u;LS.set('user',u);await API.saveProfile({name:S.name,user:u,code:S.code});toast('Đã tạo tài khoản ✅');drawSet()}catch(er){ev.target.disabled=false;toast(errMsg(er),4500)}};
@@ -2855,7 +2945,8 @@ const ERS=(()=>{let ac=null,sfx=null,mus=null,noiseB=null,musOn=false,timer=0,ne
   const THEMES={
     banh:{bpm:76,ch:[[48,[60,64,67]],[45,[57,60,64]],[41,[57,60,65]],[43,[59,62,67]]],sc:[72,74,76,79,81,84]},// Đô trưởng: ấm áp tiệm bánh
     tham:{bpm:70,ch:[[45,[57,60,64]],[41,[57,60,65]],[48,[55,60,64]],[40,[56,59,64]]],sc:[69,71,72,76,79,81]},// La thứ: tò mò, nhẹ nhàng
-    cay:{bpm:64,ch:[[41,[57,60,65]],[38,[57,62,65]],[46,[58,62,65]],[48,[55,60,64]]],sc:[72,74,77,79,81,84]}// Fa trưởng: rừng đêm thần tiên
+    cay:{bpm:64,ch:[[41,[57,60,65]],[38,[57,62,65]],[46,[58,62,65]],[48,[55,60,64]]],sc:[72,74,77,79,81,84]},
+    tau:{bpm:84,ch:[[38,[57,62,66]],[45,[57,61,64]],[47,[59,62,66]],[43,[55,59,62]]],sc:[74,76,78,81,83,86]}// Fa trưởng: rừng đêm thần tiên
   };
   let rnd=1;const R=()=>(rnd=(rnd*16807)%2147483647)/2147483647;
   function sched(){if(!ac||!musOn)return;if(!document.querySelector('.erv'))return stop();const T=THEMES[theme],sp=60/T.bpm/2;// nốt móc đơn
@@ -2877,7 +2968,7 @@ const ER_NOTE=[523,659,784,587,698];
 // tạo ván
 const erLocked=()=>{if(Date.now()>=ER_OPEN)return false;const m=Math.ceil((ER_OPEN-Date.now())/60000);toast('🔒 Escape Room mở lúc 22:00 tối nay (còn '+(m>=60?Math.floor(m/60)+' giờ '+(m%60)+' phút':m+' phút')+')');return true};
 let ER_NEWLV=0;
-function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3']];
+function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3'],[4,'🚂','Chuyến Tàu Ngân Hà','Góc nhìn thứ nhất · đi theo từng ga','erbest4']];
   sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">🗝️ Chọn màn chơi</h2><button class="ib" id="x">${I.x}</button></div><p class="mut">Các màn độc lập, chơi màn nào trước cũng được.</p><div class="erlv">${L.map(l=>{const b=LS.get(l[4],{});return`<button data-lv="${l[0]}"><span>${l[1]}</span><div><b>Màn ${l[0]}: ${l[2]}</b><small>${l[0]===3&&er3Locked(1)?'🔒 Mở lúc 22:00 thứ Bảy 28/11':l[3]+(b.t?' · kỷ lục '+b.t+' phút':'')}</small></div></button>`}).join('')}</div></div>`;
   document.body.appendChild(sh);sh.querySelector('#x').onclick=()=>sh.remove();sh.onclick=ev=>{if(ev.target===sh)sh.remove()};sh.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{if(+b.dataset.lv===3&&er3Locked())return;sh.remove();fn(+b.dataset.lv)})}
 function erSolo(lv){if(erLocked())return;if(!lv)return erPick(erSolo);const id='L_er'+Date.now().toString(36),now=Date.now();const o={id,type:'er',lv,by:NET.uid,t:now,upd:now,st:'wait',pl:[NET.uid],inv:[],sd:1+Math.floor(Math.random()*1e9),local:true};lgPut(id,o);loadGames();openEr(id)}
@@ -2891,7 +2982,7 @@ function er2Guide(){return`<div class="ergdh"><img src="assets/er2-u-nhim.png" a
       <h3>💡 Lời khuyên</h3><p>Chia nhau tìm khắp phòng rồi kể cho nhau nghe: con số, ký hiệu, màu sắc. Manh mối ở phòng này thường dùng ở phòng sau.</p>`}
 async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.remove();const gm=$('.gm');if(gm)gm.remove();
   const v=document.createElement('div');v.className='erv';v.dataset.id=id;document.body.appendChild(v);const loc=isLocal(id),me=NET.uid;
-  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);if(g.lv===4)return openEr4(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
   const P=ERL.params(g.sd||1);let S=erState(g),myE=(g['e_'+me]||[]).slice(),sel=null,mode='',timer=null,raf=0,modal=null,cool={},seenHints=S.hints.length,lastWin=0,ended=false,peek=null;
   // nhân vật: vị trí hiển thị (mượt) và đích
   const CH={};
@@ -3522,6 +3613,320 @@ async function openEr3(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
       if(wasWait&&g.st==='play'){build();return}if(g.st==='wait')return lobby();draw()}catch(e){}}
   timer=setInterval(poll,g.st==='wait'?2500:2000);
   v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,turn,sel:k=>{sel=k;draw()},me:()=>myU(),modal:()=>modal,closeModal,refreshModal};
+  if(g.st==='wait')lobby();else build()}
+// ===== Màn 4: Chuyến Tàu Ngân Hà (góc nhìn thứ nhất, đi theo từng ga) =====
+const ER4_R=[{n:'Toa giường nằm',w:['p1a','p1b','p1c','p1d']},{n:'Toa ăn',w:['p2a','p2b','p2c','p2d']},{n:'Toa hành lý',w:['p3a','p3b','p3c','p3d']},{n:'Đầu máy',w:['p4a','p4b','p4c']}];
+const ER4_GA=['Ga Mây Kẹo Bông','Ga Hành Tinh Nấm','Ga Biển Sứa','Ga Lễ Hội Sao Băng'];
+const ER4_HS=[
+ [[['dA',10,27,23,67],['box1',38,42,11,15],['win0',55,32,37,31]],
+  [['ban',4,51,41,30],['chau',57,55,21,25],['ke',11,24,38,17]],
+  [['tranh',22,25,23,14],['net',50,23,40,14],['goi',8,39,80,47]],
+  [['cork',31,25,56,28],['coat',7,31,24,66],['mz',40,74,23,19]]],
+ [[['tra',6,57,47,13],['cake',55,51,21,18],['chuong',80,61,12,9]],
+  [['win1',20,28,60,33],['box',37,64,25,12]],
+  [['tg',17,24,66,38],['tg',35,65,30,11]],
+  [['dB',15,27,34,55],['bang',51,53,21,33]]],
+ [[['ke2',8,29,40,57],['gio',50,61,30,27]],
+  [['cage',50,28,48,26],['sk',4,44,76,48]],
+  [['dC',34,22,31,48],['denl',67,28,9,17]],
+  [['cw',25,25,50,34],['cuon',38,58,24,24]]],
+ [[['kinh',10,18,80,41],['pan',7,60,85,24]],
+  [['lo',10,51,38,39],['xo',47,63,24,25]],
+  [['ghe',12,46,32,45],['coi',56,18,9,42],['loa',68,26,19,19]]]];
+const ER4_HN={win0:'Cửa sổ',win1:'Cửa sổ',ban:'Bàn gấp',chau:'Bồn rửa',ke:'Kệ sách',tranh:'Bức tranh',net:'Lưới hành lý',goi:'Giường tầng',cork:'Bảng ghim vé',coat:'Áo khoác soát vé',mz:'Cửa tròn sát sàn',tra:'Ba ấm trà',cake:'Bánh kem',chuong:'Chuông gọi',box:'Hộp gỗ ngôi sao',tg:'Bảng xếp hình',dB:'Cửa toa',bang:'Bảng đen',ke2:'Kệ bưu kiện',gio:'Giỏ đồ thất lạc',cage:'Lồng thư',sk:'Sàn ô vuông',dC:'Cửa sắt',denl:'Đèn bão',cw:'Bảng ô chữ',cuon:'Cuộn giấy',kinh:'Kính chắn gió',pan:'Bảng lái',lo:'Lò Đá Sao',xo:'Xô và xẻng',ghe:'Ghế lái',coi:'Dây kéo còi',loa:'Loa tàu'};
+// đồ: [tên, ảnh, nơi chứa]
+const ERI4={kr:['Kính sao đỏ','i-kr',''],kb:['Kính sao xanh dương','i-kb',''],kg:['Kính sao xanh lá','i-kg',''],
+  ve:['Vé tàu trắng','i-ve','net'],kbm:['Kìm bấm vé','i-kbm','coat'],bt:['Tấm bưu thiếp','i-bt','cake'],
+  hmt:['Huy hiệu Mặt Trăng','i-hmt','mem'],hss:['Huy hiệu Ngôi Sao','i-hss','tg'],htn:['Huy hiệu Đoàn Tàu','i-htn','df'],
+  den:['Đèn pin','i-den','sok'],bd:['Bản đồ đường hầm','i-bd','sok'],bxe:['Chìa khoá bánh lái','i-bxe','cw'],
+  da1:['Đá Sao','i-da',''],da2:['Đá Sao','i-da',''],da3:['Đá Sao','i-da',''],da4:['Đá Sao','i-da','mzg'],
+  khan:['Khăn len cam','i-khan','gio'],kinh:['Kính đọc sách','i-kinh','gio'],ten:['Tên lửa lên dây cót','i-ten','gio'],o:['Ô hoa sao','i-o','gio'],len:['Cuộn len và kim đan','i-len','gio'],la:['La bàn đồ chơi','i-la','gio'],hop:['Hộp bánh quy','i-hop','gio'],gau:['Gấu bông','i-gau','gio'],dh:['Đồng hồ quả quýt','i-dh','gio']};
+const ER4_FREE={net:1,coat:1,cake:1,gio:1,mzg:1};
+const ER4_GL={kr:['đỏ','#ef4444'],kb:['xanh dương','#3b82f6'],kg:['xanh lá','#22c55e']};
+const ER4_K=[['Cô Thỏ','k-0',1,1],['Bà Nhím','k-1',1,3],['Cáo Con','k-2',2,0]];// tên, ảnh, toa, tường
+const ER4_LOST=['khan','kinh','ten','o','len','la','hop','gau','dh'];
+// tính chất đồ thất lạc
+const ER4_PR={mem:['mềm',['khan','len','gau']],kl:['bằng kim loại',['kinh','ten','la','hop','dh']],kim:['có kim',['len','la','dh']],choi:['là đồ chơi',['ten','la','gau']],len:['làm từ len',['khan','len']],day:['phải lên dây cót',['ten','dh']],am:['giữ ấm cho người',['khan']],an:['đựng đồ ăn',['hop']],mua:['dùng khi trời mưa',['o']],doc:['giúp nhìn rõ hơn',['kinh']],tron:['có hình tròn',['la','hop','dh','len']]};
+function er4Clues(t,R){const K=Object.keys(ER4_PR),st=K.map(k=>({k,y:ER4_PR[k][1].includes(t)}));for(let i=st.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[st[i],st[j]]=[st[j],st[i]]}
+  st.sort((a,b)=>(['am','an','mua','doc'].includes(a.k)?1:0)-(['am','an','mua','doc'].includes(b.k)?1:0));
+  let C=ER4_LOST.slice(),L=[];for(const s of st){const n=C.filter(x=>ER4_PR[s.k][1].includes(x)===s.y);if(n.length<C.length){L.push(s);C=n}if(C.length===1)break}
+  return L.map(s=>(s.y?'Nó ':'Nó không ')+ER4_PR[s.k][0]+'.')}
+const ER4_CW=[['GHE','Ở ga đầu tiên, cạnh cột đèn trên sân ga có một chiếc gì màu xanh?',0],['MAY','Ga đầu tiên lơ lửng giữa những đám gì màu hồng tím?',0],['NAM','Ga thứ hai là một hành tinh nhỏ mọc đầy thứ gì?',1],['DEN','Ở ga thứ hai, giữa các cây nấm có những ngọn gì phát sáng?',1],
+  ['SUA','Ở ga thứ ba, con gì phát sáng bơi lơ lửng khắp nơi?',2],['SANHO','Sân ga thứ ba nằm trên một hòn đảo gì?',2],['CUMEO','Bác soát vé của đoàn tàu là con gì?',3],['AMTRA','Trên quầy toa ăn có ba cái gì xếp hàng?',3],['CHUONG','Cạnh hộp bánh kem trên quầy toa ăn có một cái gì bằng đồng?',3],['DUONGRAY','Tàu Ngân Hà chạy trên cái gì sáng bạc?',3]];
+const er4Norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toUpperCase().replace(/[^A-Z]/g,'');
+// vali: # tường, . ô đích, $ vali, @ người
+const ER4_SK=[["########","#..    #","#  $   #","#  ##  #","#  .#$ #","# @  $ #","#  # # #","########"],["########","#..  # #","#  .#  #","#   $$ #","# @    #","##   $ #","#  #   #","########"],["########","##   @##","#      #","# .  . #","# $# $ #","# $. # #","#  # # #","########"]];
+// xếp hình: hình vuông 7 mảnh (cạnh 4)
+const ER4_TG=[['L',[[0,0],[4,0],[2,2]]],['L',[[0,0],[2,2],[0,4]]],['M',[[4,4],[2,4],[4,2]]],['S',[[4,0],[4,2],[3,1]]],['S',[[2,2],[3,3],[1,3]]],['Q',[[2,2],[3,1],[4,2],[3,3]]],['G',[[0,4],[1,3],[3,3],[2,4]]]];
+const er4Rot=(pts,k,f)=>{const c=pts.reduce((a,p)=>[a[0]+p[0]/pts.length,a[1]+p[1]/pts.length],[0,0]),A=k*Math.PI/4,co=Math.cos(A),si=Math.sin(A);return pts.map(([x,y])=>{let dx=x-c[0],dy=y-c[1];if(f)dx=-dx;return[c[0]+dx*co-dy*si,c[1]+dx*si+dy*co]})};
+const er4Same=(a,b)=>{if(a.length!==b.length)return false;const cen=p=>p.reduce((s,q)=>[s[0]+q[0]/p.length,s[1]+q[1]/p.length],[0,0]),ca=cen(a),cb=cen(b);return a.every(([x,y])=>b.some(([u,v])=>Math.abs(x-ca[0]-(u-cb[0]))<.01&&Math.abs(y-ca[1]-(v-cb[1]))<.01))};
+// chỗ khác nhau trên bưu thiếp: [x,y,w,h] (% của tranh), kiểu
+const ER4_DF=[[45,21,23,23,'hue'],[54,6,5,4,'bird'],[62,12,14,8,'flipx'],[93,58,6,9,'dark'],[75,57,7,7,'rot'],[90,42,7,8,'off'],[46,59,17,15,'hue2'],[7,27,18,37,'flipx'],[70,43,8,5,'flipy']];
+function er4Maze(R,N){const W=[...Array(N*N)].map(()=>[1,1,1,1]),seen=new Set([0]),st=[0];while(st.length){const c=st[st.length-1],x=c%N,y=Math.floor(c/N),nb=[[0,-1,0],[1,0,1],[0,1,2],[-1,0,3]].filter(([dx,dy])=>x+dx>=0&&y+dy>=0&&x+dx<N&&y+dy<N&&!seen.has((y+dy)*N+x+dx));if(!nb.length){st.pop();continue}const [dx,dy,d]=nb[Math.floor(R()*nb.length)],n=(y+dy)*N+x+dx;W[c][d]=0;W[n][(d+2)%4]=0;seen.add(n);st.push(n)}
+  const dist=new Map([[0,0]]),q=[0];while(q.length){const c=q.shift(),x=c%N,y=Math.floor(c/N);[[0,-1],[1,0],[0,1],[-1,0]].forEach(([dx,dy],d)=>{if(W[c][d])return;const n=(y+dy)*N+x+dx;if(!dist.has(n)){dist.set(n,dist.get(c)+1);q.push(n)}})}
+  let g=0;dist.forEach((v,k)=>{if(v>dist.get(g))g=k});return{W,g,N}}
+function er4Params(sd){const R=erRng(sd*17+9),ri=(a,b)=>a+Math.floor(R()*(b-a+1)),sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const P={};const holes=sh([...Array(12).keys()]).slice(0,6);P.ph=holes.reduce((m,h)=>m|(1<<h),0);P.phc={};holes.forEach((h,i)=>P.phc[h]=['kr','kb','kg'][i%3]);
+  P.mem=sh([0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7]);
+  P.tgs=ri(0,7);P.tg0=ER4_TG.map(()=>ri(0,7));
+  P.df=sh([...Array(ER4_DF.length).keys()]).slice(0,5);
+  P.sk=ri(0,ER4_SK.length-1);P.mz=er4Maze(R,7);
+  const g=k=>sh(ER4_CW.filter(c=>c[2]===k));P.cw=[g(0)[0],g(1)[0],g(2)[0],...g(3).slice(0,2)].map(c=>ER4_CW.indexOf(c));
+  P.lost=sh(ER4_LOST).slice(0,3);P.lc=P.lost.map(t=>er4Clues(t,R));
+  P.glo=R();P.lim=ri(4,6);P.c0=ri(620,760);P.c1=P.c0-ri(130,170);P.st=ri(90,200);
+  return P}
+function er4State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,i)=>E.push(Object.assign({u,i},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a.i-b.i));
+  const S={op:{},loc:{},hints:[],win:0,winT:0,ve:0,happy:{},fuel:0,gaT:0,last:null,plate:{}};Object.keys(ERI4).forEach(k=>S.loc[k]=ERI4[k][2]?'c':'');
+  const bag=u=>'b:'+u,avail=k=>S.loc[k]==='c'&&(S.op[ERI4[k][2]]||ER4_FREE[ERI4[k][2]]);
+  // kính: chia theo thứ tự ngẫu nhiên của ván
+  const ord=pl.slice().sort((a,b)=>((a+P.glo).split('').reduce((s,c)=>s*31+c.charCodeAt(0)|0,7))-((b+P.glo).split('').reduce((s,c)=>s*31+c.charCodeAt(0)|0,7)));
+  ['kr','kb','kg'].forEach((k,i)=>S.loc[k]=bag(ord[i%ord.length]));
+  const door=(s,t)=>{if(!S.op[s]){S.op[s]=1;S.gaT=t}};
+  E.forEach(e=>{const u=e.u;switch(e.a){
+    case'op':if(e.s==='win'){if(S.fuel>=4&&!S.win){S.win=1;S.winT=e.t;S.op.win=1}}else if(e.s==='dA'){if(S.ve===P.ph&&S.loc.ve===bag(u)){S.loc.ve='x';door('dA',e.t)}}else S.op[e.s]=1;break;
+    case'pk':if(avail(e.i))S.loc[e.i]=bag(u);break;
+    case'gv':if(S.loc[e.i]===bag(u)&&pl.includes(e.to))S.loc[e.i]=bag(e.to);break;
+    case'ph':if(S.loc.ve===bag(u)&&S.loc.kbm===bag(u))S.ve=e.m;break;
+    case'us':if(S.loc[e.i]===bag(u)){
+        if(/^pl[0-2]$/.test(e.s)){if(S.plate[e.s]==null&&ERI4[e.i][1]===['i-hmt','i-hss','i-htn'][+e.s[2]]){S.loc[e.i]='x';S.plate[e.s]=1;if(Object.keys(S.plate).length>=3)door('dB',e.t)}}
+        else if(e.s==='dC'&&e.i==='bxe'&&S.op.dB){S.loc[e.i]='x';door('dC',e.t)}
+        else if(e.s==='lo'&&/^da/.test(e.i)&&S.op.dC){S.loc[e.i]='x';S.fuel++;if(S.fuel>=4)S.op.fuel=1}}break;
+    case'gp':{const k=+e.p;if(S.loc[e.i]===bag(u)&&!S.happy[k]&&P.lost[k]===e.i){S.loc[e.i]='x';S.happy[k]=1;S.loc['da'+(k+1)]=bag(u)}}break;
+    case'ht':S.hints.push({u,t:e.t,n:e.n});break}S.last=e});
+  S.stage=S.op.dC?3:S.op.dB?2:S.op.dA?1:0;return S}
+function er4Hint(S,P){const op=s=>!!S.op[s],L=[
+  [!op('dA'),'Mỗi người đeo kính của mình rồi nhìn bảng ghim vé. Mỗi màu kính thấy vài lỗ khác nhau. Gộp lại, đục đúng các lỗ ấy lên vé trắng, rồi nhét vé vào hộp đồng cạnh cửa.'],
+  [!op('mem'),'Hộp gỗ có ngôi sao trên bàn toa ăn là trò lật thẻ tìm cặp.'],
+  [!op('tg'),'Bảng xanh ở toa ăn: chọn một mảnh gỗ, xoay cho đúng hướng rồi chạm vào ô cùng hình.'],
+  [!op('df'),'Bánh kem trên quầy giấu một tấm bưu thiếp. So nó với bức tranh treo trên giường ở toa giường nằm: có 5 chỗ khác nhau.'],
+  [!op('dB'),'Cửa cuối toa ăn có 3 chỗ lõm tròn, vừa với 3 huy hiệu.'],
+  [!op('sok'),'Đẩy cả ba vali vào các ô đánh dấu trên sàn toa hành lý thì lồng thư sẽ mở.'],
+  [!op('cw'),'Ô chữ hỏi những gì cả đội đã thấy ngoài cửa sổ ở các ga. Gõ không dấu cũng được.'],
+  [!op('dC'),'Cửa sắt cần chìa có bánh lái, giấu sau bảng ô chữ.'],
+  [S.loc.da4==='c','Cửa tròn sát sàn ở toa giường nằm dẫn vào đường hầm tối. Cần đèn pin, và nên có một người cầm bản đồ chỉ đường qua bộ đàm.'],
+  [Object.keys(S.happy).length<3,'Mỗi hành khách làm mất một món. Tìm trong giỏ đồ thất lạc ở toa hành lý, rồi đối chiếu với từng lời họ tả.'],
+  [S.fuel<4,'Lò đầu máy cần đủ 4 viên Đá Sao: 3 viên từ hành khách, 1 viên ở cuối đường hầm.'],
+  [true,'Đồng hồ đầu máy không có vạch số. Mỗi màu kính thấy một vạch khác nhau: giới hạn tốc độ, khúc cua và chỗ dừng. Cả đội cùng nhắc người lái.']];return L.find(x=>x[0])[1]}
+function er4Guide(){return`<div class="ergdh"><img src="assets/er4-u-cu.png" alt=""><div><b>Phòng chuẩn bị · Màn 4</b><small>Đọc kỹ bảng này trước khi lên tàu nhé</small></div></div>
+  <h3>🚂 Câu chuyện</h3><p><b>Rùa</b>, <b>Bươm Bướm</b> và <b>Kì Lân</b> có vé đi <b>Chuyến Tàu Ngân Hà</b> tới <b>Lễ Hội Sao Băng</b>. Giữa đêm cả ba tỉnh dậy thì thấy tàu chạy một mình: <b>Bác Cú Mèo</b> soát vé bị kẹt ở toa cuối, chỉ nói được qua loa tàu.</p>
+  <h3>🎯 Mục tiêu</h3><p>Trong <b>60 phút</b>, đưa tàu qua từng ga, nạp đủ <b>Đá Sao</b> cho lò, rồi tự lái tàu dừng đúng sân ga lễ hội.</p>
+  <h3>🎒 Đồ mang theo</h3><ul><li><img src="assets/er-u-bd.png" alt=""> <b>Bộ đàm</b>: nói chuyện với cả đội (nút 📻 ở góc trên).</li><li><img src="assets/er4-u-cu.png" alt=""> <b>Loa tàu</b>: gọi Bác Cú Mèo, 3 gợi ý dùng chung cả đội. Chơi một mình thì không có gợi ý.</li><li><img src="assets/er4-i-kr.png" alt=""> <b>Kính sao</b>: mỗi người một màu, chia ngẫu nhiên mỗi ván.</li><li>🎒 <b>Túi đồ</b>: đồ nhặt được nằm trong túi của người nhặt.</li></ul>
+  <h3>🕹️ Cách chơi (khác các màn trước)</h3><ul><li>Màn này nhìn bằng <b>mắt của bạn</b>: bấm ◀ ▶ để quay người, chạm vào đồ vật để xem hoặc dùng.</li><li>Tàu <b>đi theo từng ga</b>: giải xong việc ở ga này thì cửa toa sau mở và tàu chạy tiếp.</li><li><b>Rời ga là mất</b>: cảnh ngoài cửa sổ đổi theo từng ga. Tàu chạy rồi là không quay lại được, nên nhìn kỹ và nhớ.</li><li><b>Mỗi người nhìn thấy một kiểu</b>: chọn kính trong túi rồi bấm đeo. Có những dấu vết chỉ một màu kính thấy được, nên phải kể cho nhau nghe. Chơi 1 hoặc 2 người thì giữ nhiều kính và đổi qua lại.</li><li>Muốn đưa đồ cho bạn đứng cùng toa: chọn đồ rồi chạm vào ảnh của bạn ở góc dưới.</li><li>3 bạn như nhau, <b>không ai có khả năng đặc biệt</b>. Đoán sai nhiều lần thì thứ đó bị kẹt một lúc.</li></ul>
+  <h3>💡 Lời khuyên</h3><p>Ngay từ ga đầu, hãy nhìn ra cửa sổ thật kỹ và kể cho nhau nghe mình thấy gì.</p>`}
+async function openEr4(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add('erv3','erv4');ERS.start('tau');const unl=()=>{ERS.unlock();ERS.start('tau')};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  const P=er4Params(g.sd||1);let S=er4State(g,P),myE=(g['e_'+me]||[]).slice(),sel=null,wear=null,timer=null,raf=0,modal=null,mFn=null,cool={},seenHints=S.hints.length,ended=false,mates='',lastStage=S.stage;
+  const save=async o=>{o.upd=Date.now();if(loc){lgPut(id,o);g=Object.assign(g,JSON.parse(JSON.stringify(o)));return}Object.assign(g,o);try{await API.put(gPath(id),o,true)}catch(e){toast(errMsg(e))}};
+  const uState=u=>g['u_'+u]||{},myU=()=>Object.assign({c:-1,rd:0,r:0,w:0},uState(me)),nm=u=>u===me?'Bạn':nameOf(u);
+  const ev=(a,o)=>{const e=Object.assign({t:Date.now(),a},o||{});myE.push(e);g['e_'+me]=myE;S=er4State(g,P);save({['e_'+me]:myE});draw();return e};
+  const setU=o=>{const u=Object.assign(myU(),o,{at:Date.now()});g['u_'+me]=u;save({['u_'+me]:u})};
+  const players=()=>g.st==='wait'?(g.pl||[g.by]).filter(u=>u===g.by||g['u_'+u]):(g.pl||[g.by]);
+  const close=()=>{cancelAnimationFrame(raf);clearInterval(timer);v.remove();ERS.stop();loadGames()};
+  const op=s=>!!S.op[s],bag=u=>Object.keys(S.loc).filter(k=>S.loc[k]==='b:'+u),has=k=>S.loc[k]==='b:'+me;
+  const im=(k,cls)=>`<img class="eri ${cls||''}" src="assets/er4-${ERI4[k][1]}.png" alt="">`,por=c=>`assets/er3-u-c${c}.png`,chn=c=>ER3_CH[c]?ER3_CH[c][0]:'';
+  const sdBtn=()=>`<button class="tdb ersd" id="ersd" title="Âm thanh">${ERS.icon()}</button>`,bindSd=()=>{const b=v.querySelector('#ersd');if(b)b.onclick=e=>{e.stopPropagation();const p=ERS.cycle();b.textContent=ERS.icon();bubble(['🔇 Đã tắt âm thanh','🔉 Chỉ bật tiếng động','🔊 Bật nhạc nền và tiếng động'][p])}};
+  function bubble(t,ms){const m=v.querySelector('.ermsg');if(!m)return toast(t);m.textContent=t;m.classList.remove('hide');clearTimeout(bubble.t);bubble.t=setTimeout(()=>m.classList.add('hide'),ms||2800)}
+  const worn=()=>wear&&has(wear)?wear:null;
+  // ===== Phòng chuẩn bị =====
+  function lobby(){const ps=players(),mine=myU(),isHost=g.by===me,taken=ps.filter(u=>u!==me).map(u=>uState(u).c).filter(c=>c>=0),allRd=ps.every(u=>{const x=u===me?mine:uState(u);return x.c>=0&&x.rd});
+    v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><b>🚂 Chuyến Tàu Ngân Hà</b>${sdBtn()}</div>
+    <div class="erlob"><div class="ergd">${er4Guide()}<button class="btn sec w" id="ercp">📋 Chép bảng hướng dẫn để gửi bạn bè</button></div>
+    <div class="erps"><b>👥 Cả đội (${ps.length}/3)</b>${ps.map(u=>{const x=u===me?mine:uState(u);return`<div class="erpr">${avHtml(personOf(u),30)}<span>${esc(nm(u))}${u===g.by?' 👑':''}<small>${x.c>=0?chn(x.c):'chưa chọn nhân vật'}</small></span>${x.c>=0?`<img src="${por(x.c)}" alt="">`:''}<i>${x.rd?'✅':'⏳'}</i></div>`}).join('')}
+      ${(g.inv||[]).filter(u=>!ps.includes(u)).map(u=>`<div class="erpr off">${avHtml(personOf(u),30)}<span>${esc(nameOf(u))}<small>chưa vào phòng</small></span></div>`).join('')}</div>
+    <div class="erpick"><b>Chọn nhân vật của bạn</b><div>${ER3_CH.map((c,i)=>`<button data-c="${i}" class="${mine.c===i?'on':''}" ${taken.includes(i)?'disabled':''}><img src="${por(i)}" alt=""><span>${c[0]}</span></button>`).join('')}</div></div>
+    <button class="btn w" id="errd" ${mine.c<0?'disabled':''}>${mine.rd?'✅ Đã sẵn sàng (chạm để huỷ)':'Sẵn sàng'}</button>
+    ${isHost?`<button class="btn w ergo" id="ergo" ${allRd?'':'disabled'}>🚂 Lên tàu (${allRd?'cả đội đã sẵn sàng':'chờ cả đội sẵn sàng'})</button>`:'<p class="mut" style="text-align:center;color:#cbd5e1">Chờ chủ phòng bấm lên tàu…</p>'}</div>`;
+    v.querySelector('#erx').onclick=close;bindSd();
+    v.querySelector('#ercp').onclick=()=>{const t=v.querySelector('.ergd').innerText.replace('📋 Chép bảng hướng dẫn để gửi bạn bè','').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Đã chép, dán gửi bạn bè nhé 📋')).catch(()=>toast('Máy không cho chép, chụp màn hình gửi nhé'))};
+    v.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{setU({c:+b.dataset.c,rd:0});lobby()});
+    v.querySelector('#errd').onclick=()=>{setU({rd:mine.rd?0:1});lobby()};
+    const go=v.querySelector('#ergo');if(go)go.onclick=()=>{const pl=players(),o={st:'play',t0:Date.now(),pl};pl.forEach(u=>{const x=Object.assign({},u===me?mine:uState(u),{r:0,w:0,at:Date.now()+1});o['u_'+u]=x;g['u_'+u]=x});save(o);g=Object.assign(g,o);S=er4State(g,P);lastStage=S.stage;build();setTimeout(()=>bubble('Tàu đang đỗ ở '+ER4_GA[0]+'. Nhìn ra cửa sổ xem nào!',3500),400)}}
+  // ===== Màn chơi =====
+  const st=()=>v.querySelector('.erst');
+  function build(){v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><div class="ertm"><img src="assets/er3-u-dh.png" alt=""><b id="ertm">60:00</b></div><b class="errn" id="errn"></b><button class="tdb erhb" id="erh"><img src="assets/er4-u-cu.png" alt=""><small id="erhn">3</small></button>${sdBtn()}<button class="tdb" id="erpk">👀</button></div>
+      <div class="erst er3st"><div class="erbg"></div><div class="er4win"></div><div class="er3fx"></div><div class="erhs"></div><div class="er4tint"></div><button class="er3ar l" id="er3l" aria-label="Quay trái"></button><button class="er3ar r" id="er3r" aria-label="Quay phải"></button><div class="er3mt"></div><div class="ermsg hide"></div></div>
+      <div class="erbag"><span>🎒</span><div id="erbg"></div><small id="erbt"></small></div><div class="eract" id="eract"></div>`;
+    v.querySelector('#erx').onclick=close;v.querySelector('#erh').onclick=askHint;v.querySelector('#erpk').onclick=peekPick;bindSd();
+    v.querySelector('#er3l').onclick=e=>{e.stopPropagation();turn(-1)};v.querySelector('#er3r').onclick=e=>{e.stopPropagation();turn(1)};
+    st().addEventListener('click',onStage);
+    if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
+    draw();loop()}
+  const room=()=>myU().r,wall=()=>myU().w||0;
+  function turn(d){const r=room(),n=ER4_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();const s=st();s.classList.add('er3turn'+(d>0?'r':'l'));setTimeout(()=>s.classList.remove('er3turnr','er3turnl'),260);draw()}
+  function goRoom(r,w){ERS.fx.door();setU({r,w,mz:null});const s=st();s.classList.add('erfade');setTimeout(()=>s.classList.remove('erfade'),350);draw()}
+  const moving=()=>S.gaT&&Date.now()-S.gaT<20000;
+  // cảnh ngoài cửa sổ
+  function winHtml(r,w){const box=r===0&&w===0?[55.5,31.7,36,30.8,'2px']:r===1&&w===1?[21,28.6,58,33,'46% 46% 3px 3px / 30% 30% 3px 3px']:null;if(!box)return'';
+    const inner=S.win?`<img src="assets/er4-g4.jpg" alt="">`:moving()?'<div class="er4fly"></div>':S.stage<3?`<img src="assets/er4-g${S.stage+1}.jpg" alt="">`:'';
+    return inner?`<div class="er4wv" style="left:${box[0]}%;top:${box[1]}%;width:${box[2]}%;height:${box[3]}%;border-radius:${box[4]}">${inner}</div>`:''}
+  function fxHtml(r,w){let h='';const o=(src,x,y,ww,cls)=>`<img class="er3o ${cls||''}" src="assets/er4-${src}.png" alt="" style="left:${x}%;top:${y}%;width:${ww}%">`;
+    ER4_K.forEach((k,i)=>{if(k[2]===r&&k[3]===w&&kHere(i))h+=o(k[1],i===1?70:3,i===2?60:53,27,'er4k')});
+    if(r===2&&w===1&&op('sok'))h+=`<div class="er4ok" style="left:52%;top:30%">✔</div>`;
+    if(r===2&&w===3&&op('cw'))h+=`<div class="er4ok" style="left:47%;top:38%">✔</div>`;
+    if(r===3&&w===1&&S.fuel)h+=`<div class="er4fire" style="--f:${S.fuel}"></div>`;
+    if(r===1&&w===3)[0,1,2].forEach(i=>{if(S.plate['pl'+i])h+=o(['i-hmt','i-hss','i-htn'][i],22+i*7,38,6)});
+    return h}
+  const kHere=i=>i===0||(i===1&&S.stage>=1)||(i===2&&S.stage>=2);
+  function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER4_R[r];
+    const bgk=r===0&&w===0&&op('dA')?'d1':r===2&&w===2&&op('dC')?'d2':R.w[w];
+    st().querySelector('.erbg').style.backgroundImage=`url(assets/er4-${bgk}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②③④'[w]}`;
+    v.querySelector('#erhn').textContent=players().length<2?'🚫':3-S.hints.length;
+    st().querySelector('.er4win').innerHTML=winHtml(r,w);st().querySelector('.er3fx').innerHTML=fxHtml(r,w);
+    const wo=worn(),tn=st().querySelector('.er4tint');tn.style.background=wo?ER4_GL[wo][1]:'transparent';tn.classList.toggle('on',!!wo);
+    st().querySelector('.erhs').innerHTML=ER4_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+ER4_K.map((k,i)=>k[2]===r&&k[3]===w&&kHere(i)?`<div class="erh" data-h="k${i}" style="left:${i===1?70:3}%;top:${i===2?60:53}%;width:27%;height:23%"></div>`:'').join('')+(r>0?`<button class="er3down" data-h="back">⬅ Về ${ER4_R[r-1].n.toLowerCase()}</button>`:'');
+    const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}</span></button>`}).join('')}
+    const B=bag(me);if(sel&&!B.includes(sel))sel=null;if(wear&&!B.includes(wear))wear=null;{const nOp=Object.keys(S.op).length,mine=Date.now()-(myE.length?myE[myE.length-1].t:0)<1500;if(draw.nOp!=null&&nOp>draw.nOp&&!mine)ERS.fx.team();if(draw.bag&&B.some(k=>!draw.bag.includes(k))&&!mine)ERS.fx.get();draw.nOp=nOp;draw.bag=B.slice()}
+    v.querySelector('#erbg').innerHTML=B.map(k=>`<button data-i="${k}" class="${sel===k?'on':''} ${wear===k?'wear':''}">${im(k)}</button>`).join('');
+    v.querySelector('#erbt').textContent=sel?ERI4[sel][0]:wo?'Đang đeo '+ERI4[wo][0].toLowerCase():B.length?'Chạm để chọn':'Túi đang trống';
+    v.querySelectorAll('#erbg [data-i]').forEach(b=>b.onclick=()=>{sel=sel===b.dataset.i?null:b.dataset.i;draw()});
+    const A=v.querySelector('#eract');A.innerHTML=sel?(ER4_GL[sel]?`<button data-a="wear">${wear===sel?'🕶️ Tháo kính':'🕶️ Đeo kính'}</button>`:'')+`<button data-a="see">🔍 ${sel==='ve'&&has('kbm')?'Bấm lỗ vé':sel==='bt'?'Xem bưu thiếp':sel==='bd'?'Xem bản đồ':'Xem kỹ'}</button><button data-a="drop">✋ Bỏ chọn</button>`:'';
+    A.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='wear'){wear=wear===sel?null:sel;ERS.fx.click();bubble(wear?'Đã đeo '+ERI4[wear][0].toLowerCase()+'. Nhìn quanh xem có gì khác không.':'Đã tháo kính');sel=null;draw();if(modal)refreshModal()}else if(a==='see')examine(sel);else{sel=null;draw()}});
+    if(S.hints.length>seenHints){const h=S.hints[S.hints.length-1];seenHints=S.hints.length;if(h.u!==me)showHint(h.n,h.u)}
+    if(S.stage!==lastStage){lastStage=S.stage;ERS.fx.notify();bubble(S.stage<3?'Tút tút! Tàu chuyển bánh, rời '+ER4_GA[S.stage-1]+'…':'Tút tút! Tàu rời '+ER4_GA[2]+', chạy về '+ER4_GA[3]+'. Nạp Đá Sao vào lò đi nào!',4000);draw.arr=S.stage}
+    if(modal&&mFn&&mFn.live)refreshModal();
+    if(S.win&&!ended){ended=true;setTimeout(winScreen,1400)}}
+  function loop(){const step=()=>{if(!v.isConnected)return;
+      const tm=v.querySelector('#ertm');if(tm&&g.t0){const left=60*60000-((S.win?S.winT:Date.now())-g.t0),s=Math.max(0,Math.ceil(left/1000));tm.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');tm.parentNode.classList.toggle('low',s<300);if(!S.win&&s!==loop.ls){if(loop.ls!=null&&s>0&&s<=60)ERS.fx.tick(s<=10);if(loop.ls!=null&&s===300)ERS.fx.notify();loop.ls=s}if(s<=0&&!S.win&&!ended){ended=true;loseScreen()}}
+      const mv=!!moving();if(mv!==loop.mv){if(loop.mv&&!mv&&S.stage<3){ERS.fx.ring();bubble('Tàu vào '+ER4_GA[S.stage]+'. Có khách mới lên tàu!',3500)}loop.mv=mv;draw()}
+      raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+  function onStage(e){if(modal||S.win)return;const mt=e.target.closest('.er3mt [data-u]');if(mt){const u=mt.dataset.u;if(sel){const i=sel;sel=null;ev('gv',{i,to:u});ERS.fx.give();bubble('Đã đưa '+ERI4[i][0]+' cho '+nameOf(u))}else bubble('Chọn một món trong túi rồi chạm vào '+nameOf(u)+' để đưa');return}
+    const h=e.target.closest('[data-h]');if(h)act(h.dataset.h)}
+  // ===== Hành động =====
+  const cd=(k,n,sec)=>{cool[k]=(cool[k]||0)+1;if(cool[k]>=n){cool[k]=0;cool[k+'T']=Date.now()+sec*1000;bubble('Bị kẹt rồi, chờ '+sec+' giây nhé',3000)}},jam=k=>{const t=(cool[k+'T']||0)-Date.now();if(t>0){bubble('Còn kẹt '+Math.ceil(t/1000)+' giây nữa');ERS.fx.jam();return true}return false};
+  function act(h){const r=room(),w=wall();
+    if(h==='back')return r===1?goRoom(0,0):r===2?goRoom(1,3):goRoom(2,2);
+    if(h==='dA'){if(op('dA'))return goRoom(1,0);return bubble('Cửa trượt khoá chặt. Bên cạnh có một hộp đồng với khe nhét vé.',3000)}
+    if(h==='box1'){if(op('dA'))return bubble('Hộp đồng đã nuốt vé. Cửa mở rồi.');if(jam('box1'))return;if(sel!=='ve')return bubble('Hộp đồng có một khe hẹp vừa một tấm vé tàu. Bên dưới khắc: «Vé phải được bấm lỗ đúng chỗ».',3500);
+      if(S.ve!==P.ph){erBuzz();cd('box1',3,25);return bubble(S.ve?'Hộp đồng nhả vé ra. Các lỗ bấm chưa đúng.':'Hộp đồng nhả vé ra. Vé chưa được bấm lỗ nào.',3000)}
+      sel=null;ev('op',{s:'dA'});erDing();return bubble('Cạch! Hộp đồng nuốt vé, cửa trượt mở ra. Tàu rùng mình chuẩn bị chạy…',3500)}
+    if(h==='dB'){if(op('dB'))return goRoom(2,0);return openModal(plateView())}
+    if(h==='dC'){if(op('dC'))return goRoom(3,0);if(sel==='bxe'){if(!op('dB'))return;sel=null;ev('us',{i:'bxe',s:'dC'});erDing();return bubble('Chìa bánh lái khớp vào giữa bánh xe. Bạn quay mạnh, cửa sắt bật mở!',3500)}return bubble('Cửa sắt nặng trịch. Giữa bánh xe có một lỗ khoá nhỏ hình bánh lái.',3000)}
+    if(h==='net'||h==='coat'||h==='cake'||h==='gio')return openModal(()=>({html:pickList(h,ER4_HN[h],h==='gio'?'<p class="ermp">Giỏ đựng đồ khách bỏ quên trên tàu.</p>':'')}));
+    if(h==='cork')return openModal(corkView());
+    if(h==='tranh')return openModal({cls:'er3wide',html:`<div class="ermh">🖼️ Bức tranh trên giường</div><div class="er4pc"><img src="assets/er4-z1.jpg" alt=""></div><p class="ermp">Một sân ga nhỏ ở vùng quê yên bình.</p>`});
+    if(h==='mz')return openModal(mazeView());
+    if(h==='win0'||h==='win1'){if(S.win)return bubble('Sân ga lễ hội rực rỡ sao băng!');if(moving())return bubble('Tàu đang chạy, ngoài kia chỉ có sao vụt qua.');return bubble(S.stage<3?'Tàu đang đỗ ở '+ER4_GA[S.stage]+'.':'Ngoài kia là bầu trời sao mênh mông.',3000)}
+    if(h==='box'){if(op('mem'))return openModal(()=>({html:pickList('mem','⭐ Hộp thẻ','<p class="ermp">Tất cả các cặp thẻ đã được lật.</p>')}));return openModal(memView())}
+    if(h==='tg'){if(op('tg'))return openModal(()=>({html:pickList('tg','🧩 Bảng xếp hình','<p class="ermp">Bảy mảnh gỗ đã nằm gọn trong khung.</p>')}));return openModal(tgView())}
+    if(h==='sk'){if(op('sok'))return bubble('Ba chiếc vali đã nằm đúng chỗ.');return openModal(skView())}
+    if(h==='cage'){if(op('sok'))return openModal(()=>({html:pickList('sok','📮 Lồng thư','<p class="ermp">Cửa lồng đã mở.</p>')}));return bubble('Lồng thư khoá chặt. Dưới đáy lồng có sợi xích nối xuống mấy ô vuông trên sàn.',3200)}
+    if(h==='cw'){if(op('cw'))return openModal(()=>({html:pickList('cw','🔤 Sau bảng ô chữ','<p class="ermp">Bảng ô chữ đã trượt sang một bên.</p>')}));return openModal(cwView())}
+    if(/^k[0-2]$/.test(h))return openModal(kView(+h[1]));
+    if(h==='lo')return openModal(furnView());
+    if(h==='pan')return openModal(driveView());
+    if(h==='loa')return askHint();
+    if(h==='coi'){ERS.tone(520,.5,'square',.05);ERS.tone(660,.5,'square',.04,.05);return bubble('Tuu tuuu!')}
+    if(h==='chuong'){ERS.bell(1318,1,.12);return bubble('Kính coong! Chẳng ai ra quầy cả.')}
+    const T={ban:'Bàn gấp với cây đèn và một tách trà đã nguội.',chau:'Bồn rửa nhỏ, vòi nước bằng đồng sáng bóng.',ke:'Hai cuốn sách du lịch và một chậu cây nhỏ.',goi:'Giường tầng êm ái, chăn gấp gọn gàng.',tra:'Ba ấm trà: trắng, xanh và nâu đỏ.',bang:'Bảng đen trống trơn.',ke2:'Bưu kiện xếp ngay ngắn, buộc dây cẩn thận.',denl:'Ngọn đèn bão cháy leo lét.',cuon:'Mấy cuộn giấy trắng, chẳng có chữ nào.',kinh:'Đường ray sáng bạc chạy giữa các vì sao.',xo:'Xô rỗng và cái xẻng nhỏ.',ghe:'Ghế lái trống, chiếc mũ của Bác Cú Mèo nằm trên đó.'};
+    bubble(T[h]||ER4_HN[h]||'')}
+  function pickList(c,title,extra){const items=Object.keys(ERI4).filter(k=>ERI4[k][2]===c&&S.loc[k]==='c');
+    return`<div class="ermh">${title}</div>${extra||''}${items.length?`<div class="erpk">${items.map(k=>`<button data-pk="${k}">${im(k)}<span>${ERI4[k][0]}</span></button>`).join('')}</div>`:'<p class="erem">Không còn gì ở đây.</p>'}`}
+  // ===== Cửa sổ cận cảnh =====
+  function openModal(fn){if(modal)modal.remove();else ERS.fx.open();mFn=fn;modal=document.createElement('div');modal.className='erm';v.appendChild(modal);refreshModal()}
+  function refreshModal(){if(!modal)return;const o=typeof mFn==='function'?mFn():mFn;if(!o)return closeModal();const sc=modal.querySelector('.ermb');const top=sc?sc.scrollTop:0;modal.innerHTML=`<div class="ermb ${o.cls||''}"><button class="erx" id="ermx">✕</button>${o.html}</div>`;modal.querySelector('.ermb').scrollTop=top;modal.querySelector('#ermx').onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
+    modal.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{const k=b.dataset.pk;ev('pk',{i:k});ERS.fx.pick();bubble('Đã nhặt: '+ERI4[k][0]);refreshModal()});if(o.bind)o.bind(modal)}
+  function closeModal(){if(modal){modal.remove();ERS.fx.close()}if(mFn&&mFn.onClose)mFn.onClose();modal=null;mFn=null;draw()}
+  const holeXY=i=>[16+(i%4)*22.5,26+Math.floor(i/4)*24];
+  // bảng ghim vé (dấu theo màu kính)
+  function corkView(){const f=()=>{const wo=worn();return{cls:'er3wide',html:`<div class="ermh">📌 Bảng ghim vé</div><div class="er4cork"><div class="er4tk big">${[...Array(12).keys()].map(i=>{const[x,y]=holeXY(i),c=wo&&P.phc[i]===wo;return`<i class="${c?'mk':''}" style="left:${x}%;top:${y}%;${c?'--c:'+ER4_GL[wo][1]:''}"></i>`}).join('')}</div>${wo?`<div class="er4tint on" style="background:${ER4_GL[wo][1]}"></div>`:''}</div>
+      <p class="ermp">${wo?'Qua lớp kính '+ER4_GL[wo][0]+', vài chấm trên tấm vé mẫu sáng lên.':'Tấm vé mẫu ghim giữa bảng có 12 chấm tròn mờ. Trông chẳng có gì đặc biệt.'}</p>`}};f.live=1;return f}
+  // bấm lỗ vé
+  function punchView(){const f=()=>({cls:'er3wide',html:`<div class="ermh">🎫 Bấm lỗ vé</div><p class="ermp">Chạm vào chấm để bấm lỗ. Bấm nhầm thì lấy vé mới trên bảng ghim.</p><div class="er4tk">${[...Array(12).keys()].map(i=>{const[x,y]=holeXY(i);return`<button data-ho="${i}" class="${S.ve&(1<<i)?'on':''}" style="left:${x}%;top:${y}%"></button>`}).join('')}</div><button class="btn sec w" id="er4nv">🎫 Lấy vé mới</button>`,
+    bind:m=>{m.querySelectorAll('[data-ho]').forEach(b=>b.onclick=()=>{const i=+b.dataset.ho;if(S.ve&(1<<i))return bubble('Lỗ này đã bấm rồi');ERS.fx.click();ev('ph',{m:S.ve|(1<<i)});refreshModal()});m.querySelector('#er4nv').onclick=()=>{ev('ph',{m:0});ERS.fx.pick();bubble('Đã đổi sang vé mới, chưa có lỗ nào');refreshModal()}}});f.live=1;return f}
+  // lật thẻ
+  function memView(){const up=[],done=new Set();let lock=0,miss=0;const f=()=>({cls:'er3wide',html:`<div class="ermh">⭐ Hộp thẻ hình</div><p class="ermp">Lật hai thẻ một lượt. Tìm đủ 8 cặp giống nhau.</p><div class="er4mem">${P.mem.map((c,i)=>`<button data-m="${i}" class="${done.has(i)?'ok':''}"><img src="assets/er4-c-${up.includes(i)||done.has(i)?c+1:0}.png" alt=""></button>`).join('')}</div>`,
+    bind:m=>m.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const i=+b.dataset.m;if(lock||done.has(i)||up.includes(i))return;if(jam('mem'))return;up.push(i);ERS.fx.click();refreshModal();if(up.length<2)return;
+      const[a,c]=up;if(P.mem[a]===P.mem[c]){done.add(a);done.add(c);up.length=0;ERS.fx.ok();if(done.size===16){ev('op',{s:'mem'});erDing();setTimeout(()=>{if(modal&&mFn===f){mFn=()=>({html:pickList('mem','⭐ Hộp thẻ','<p class="ermp">Đáy hộp bật mở!</p>')});refreshModal()}},500);bubble('Đủ 8 cặp! Đáy hộp bật mở.',3000)}refreshModal()}
+      else{lock=1;miss++;setTimeout(()=>{up.length=0;lock=0;if(miss>=10){miss=0;done.clear();for(let k=P.mem.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[P.mem[k],P.mem[j]]=[P.mem[j],P.mem[k]]}cool.memT=Date.now()+10000;bubble('Lật sai nhiều quá, hộp xáo lại thẻ. Chờ 10 giây nhé',3200)}if(modal&&mFn===f)refreshModal()},900)}})});return f}
+  // xếp hình
+  function tgView(){const sym=P.tgs;
+    const T=ER4_TG.map(([t,p])=>{const A=(sym%4)*Math.PI/2,co=Math.round(Math.cos(A)),si=Math.round(Math.sin(A));return[t,p.map(([x,y])=>{let dx=x-2,dy=y-2;if(sym>=4)dx=-dx;return[2+dx*co-dy*si,2+dx*si+dy*co]})]});
+    const tray=T.map(([t,p],i)=>({t,p,k:P.tg0[i],f:0}));const placed=new Set();let pick=-1;
+    const poly=p=>p.map(([x,y])=>`${(x*20+10).toFixed(2)},${(y*20+10).toFixed(2)}`).join(' ');
+    const shape=(i)=>er4Rot(tray[i].p,tray[i].k,tray[i].f);
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🧩 Bảng xếp hình</div><p class="ermp">Chọn một mảnh, xoay cho đúng hướng rồi chạm vào ô cùng hình trên bảng.</p>
+      <svg class="er4tg" viewBox="0 0 100 100"><rect x="0" y="0" width="100" height="100" rx="6" class="bd"/>${T.map(([t,p],i)=>`<polygon data-r="${i}" points="${poly(p)}" class="${placed.has(i)?'pc c'+i:'sl'}"/>`).join('')}</svg>
+      <div class="er4tray">${tray.map((x,i)=>placed.has(i)?'':`<button data-t="${i}" class="${pick===i?'on':''}"><svg viewBox="-0.6 -0.6 5.2 5.2"><polygon points="${shape(i).map(([a,b])=>{const c=x.p.reduce((s,q)=>[s[0]+q[0]/x.p.length,s[1]+q[1]/x.p.length],[0,0]);return`${(a-c[0]+2).toFixed(2)},${(b-c[1]+2).toFixed(2)}`}).join(' ')}" class="pc c${i}"/></svg></button>`).join('')}</div>
+      ${pick>=0?`<div class="erbtn3"><button id="er4a">⟲ Xoay</button>${tray[pick].t==='G'?'<button id="er4f">⇋ Lật</button>':''}<button id="er4b">Xoay ⟳</button></div>`:''}`,
+      bind:m=>{m.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{pick=+b.dataset.t;ERS.fx.click();refreshModal()});const q=s=>m.querySelector(s);
+        if(q('#er4a'))q('#er4a').onclick=()=>{tray[pick].k=(tray[pick].k+7)%8;ERS.fx.click();refreshModal()};if(q('#er4b'))q('#er4b').onclick=()=>{tray[pick].k=(tray[pick].k+1)%8;ERS.fx.click();refreshModal()};if(q('#er4f'))q('#er4f').onclick=()=>{tray[pick].f=1-tray[pick].f;ERS.fx.click();refreshModal()};
+        m.querySelectorAll('[data-r]').forEach(p=>p.onclick=()=>{const r=+p.dataset.r;if(placed.has(r))return;if(pick<0)return bubble('Chọn một mảnh gỗ bên dưới trước');if(jam('tg'))return;
+          if(tray[pick].t===T[r][0]&&er4Same(shape(pick),T[r][1])){const j=pick;if(j!==r){const tmp=tray[j];tray[j]=tray[r];tray[r]=tmp}placed.add(r);pick=-1;ERS.fx.put();if(placed.size===7&&!op('tg')){ev('op',{s:'tg'});erDing();bubble('Khớp cả bảy mảnh! Một ngăn nhỏ dưới bảng bật ra.',3200);setTimeout(()=>{if(modal&&mFn===f){mFn=()=>({html:pickList('tg','🧩 Bảng xếp hình','<p class="ermp">Ngăn nhỏ dưới bảng đã mở.</p>')});refreshModal()}},600)}refreshModal()}
+          else{erBuzz();cd('tg',6,15);bubble(tray[pick].t===T[r][0]?'Đúng hình rồi nhưng chưa đúng hướng':'Mảnh này không vừa chỗ đó')}})}});return f}
+  // bưu thiếp: tìm chỗ khác
+  function dfView(){const found=new Set();const f=()=>({cls:'er3wide',html:`<div class="ermh">💌 Tấm bưu thiếp</div><p class="ermp">Bưu thiếp in lại bức tranh trên giường, nhưng có 5 chỗ khác. Chạm vào chỗ khác nhau.</p>
+      <div class="er4pc post" id="er4df"><img src="assets/er4-z1.jpg" alt="">${P.df.map(k=>{const[x,y,w,h,t]=ER4_DF[k];const src=t==='bird'?[x+5,y+6]:[x,y];return`<div class="er4dp ${t}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%;background-size:${10000/w}% ${10000/h}%;background-position:${src[0]/(100-w)*100}% ${src[1]/(100-h)*100}%"></div>`}).join('')}${[...found].map(k=>{const[x,y,w,h]=ER4_DF[k];return`<i class="er4fd" style="left:${x+w/2}%;top:${y+h/2}%"></i>`}).join('')}</div>
+      <p class="ermp">Đã tìm được ${found.size}/5</p>${op('df')?pickList('df','','<p class="ermp">Mặt sau bưu thiếp có dán một huy hiệu!</p>'):''}`,
+    bind:m=>{const el=m.querySelector('#er4df');el.onclick=e=>{if(op('df'))return;if(jam('df'))return;const rc=el.getBoundingClientRect(),px=(e.clientX-rc.left)/rc.width*100,py=(e.clientY-rc.top)/rc.height*100;
+      const k=P.df.find(k=>{const[x,y,w,h]=ER4_DF[k];return px>=x-3&&px<=x+w+3&&py>=y-3&&py<=y+h+3});if(k==null){erBuzz();cd('df',5,15);return}if(found.has(k))return;found.add(k);ERS.fx.ok();if(found.size===5){ev('op',{s:'df'});erDing();bubble('Tìm đủ 5 chỗ khác! Mặt sau bưu thiếp có dán một huy hiệu.',3200)}refreshModal()}}});f.live=1;return f}
+  // cửa toa ăn: 3 chỗ lõm
+  function plateView(){const f=()=>({cls:'er3wide',html:`<div class="ermh">🚪 Cửa cuối toa ăn</div><p class="ermp">Tấm đồng tròn trên cửa có 3 chỗ lõm: hình mặt trăng, ngôi sao và đoàn tàu.</p><div class="er4plate">${[0,1,2].map(i=>`<button data-pl="${i}">${S.plate['pl'+i]?`<img src="assets/er4-${['i-hmt','i-hss','i-htn'][i]}.png" alt="">`:`<span>${['🌙','⭐','🚂'][i]}</span>`}</button>`).join('')}</div>`,
+    bind:m=>m.querySelectorAll('[data-pl]').forEach(b=>b.onclick=()=>{const i=+b.dataset.pl;if(S.plate['pl'+i])return;if(!sel||!/^h/.test(sel))return bubble('Chọn một huy hiệu trong túi rồi chạm vào chỗ lõm');if(ERI4[sel][1]!==['i-hmt','i-hss','i-htn'][i]){erBuzz();return bubble('Huy hiệu này không vừa chỗ lõm đó')}
+      const it=sel;sel=null;ev('us',{i:it,s:'pl'+i});ERS.fx.put();if(op('dB')){erDing();closeModal();bubble('Đủ ba huy hiệu! Cửa toa mở ra, tàu kéo còi chuyển bánh…',3500);return}refreshModal()})});f.live=1;return f}
+  // đẩy vali
+  function skView(){const L=ER4_SK[P.sk],W=L[0].length;let p,B=[],T=[],hist=[];const wl=new Set();L.forEach((row,y)=>[...row].forEach((ch,x)=>{const i=y*W+x;if(ch==='#')wl.add(i);if(ch==='@')p=i;if(ch==='$')B.push(i);if(ch==='.')T.push(i)}));const p0=p,B0=B.slice();
+    const mv=d=>{const D=[-W,1,W,-1][d],n=p+D;if(wl.has(n))return;const k=B.indexOf(n);if(k>=0){const n2=n+D;if(wl.has(n2)||B.includes(n2))return;hist.push([p,B.slice()]);B[k]=n2;ERS.fx.put()}else{hist.push([p,B.slice()]);ERS.fx.step()}p=n;
+      if(B.every(b=>T.includes(b))&&!op('sok')){ev('op',{s:'sok'});erDing();closeModal();bubble('Ba vali vào đúng chỗ! Nghe cạch một tiếng, cửa lồng thư bật mở.',3500);return}refreshModal()};
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🧳 Sàn ô vuông</div><p class="ermp">Đẩy cả ba vali vào các ô đánh dấu ✕. Vali chỉ đẩy được, không kéo được.</p><div class="er4sk" style="grid-template-columns:repeat(${W},1fr)">${L.join('').split('').map((ch,i)=>`<div class="${wl.has(i)?'w':''} ${T.includes(i)?'t':''}">${B.includes(i)?`<b class="vl c${B.indexOf(i)} ${T.includes(i)?'in':''}"></b>`:i===p?'<span class="me">🧍</span>':''}</div>`).join('')}</div>
+      <div class="er4pad"><button data-d="0">⬆</button><div><button data-d="3">⬅</button><button data-d="2">⬇</button><button data-d="1">➡</button></div></div><div class="erbtn3"><button id="er4u">↶ Lùi lại</button><button id="er4r">⟲ Làm lại</button></div>`,
+      bind:m=>{m.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>mv(+b.dataset.d));m.querySelector('#er4u').onclick=()=>{const h=hist.pop();if(h){p=h[0];B=h[1];refreshModal()}};m.querySelector('#er4r').onclick=()=>{p=p0;B=B0.slice();hist=[];refreshModal()}}});return f}
+  // đường hầm tối
+  function mazeView(){const M=P.mz,N=M.N;let pos=Array.isArray(myU().mz)?myU().mz[0]:0;
+    const f=()=>{const lit=has('den'),x=pos%N,y=Math.floor(pos/N),cells=[];for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const cx=x+dx,cy=y+dy;cells.push(cx<0||cy<0||cx>=N||cy>=N?null:cy*N+cx)}
+      const wallsOf=c=>M.W[c],cell=(c,k)=>{if(c==null)return`<div class="rk"></div>`;const W=wallsOf(c);const dm={1:0,3:3,5:1,7:2},vis=lit&&(k===4||(dm[k]!=null&&!M.W[pos][dm[k]]));return`<div class="${vis?'cl':'dkc'}" style="${vis?`border-top-width:${W[0]?4:0}px;border-right-width:${W[1]?4:0}px;border-bottom-width:${W[2]?4:0}px;border-left-width:${W[3]?4:0}px`:''}">${k===4?'<span>🧍</span>':vis&&c===M.g&&S.loc.da4==='c'?'<span>✨</span>':''}</div>`};
+      return{cls:'er3wide',html:`<div class="ermh">🕳️ Đường hầm dưới sàn</div>${lit?'<p class="ermp">Đèn pin chỉ soi được ô ngay cạnh. Ai cầm bản đồ thì chỉ đường giúp nhé.</p>':'<p class="ermp">Tối om, chẳng thấy gì cả. Cần một thứ để soi đường.</p>'}
+        <div class="er4mz">${cells.map((c,k)=>cell(c,k)).join('')}</div>${pos===M.g?(S.loc.da4==='c'?pickList('mzg','✨ Cuối đường hầm',''):'<p class="ermp">Cuối đường hầm, chẳng còn gì nữa.</p>'):''}
+        ${lit?`<div class="er4pad"><button data-d="0">⬆</button><div><button data-d="3">⬅</button><button data-d="2">⬇</button><button data-d="1">➡</button></div></div>`:''}${has('bd')?'<button class="btn sec w" id="er4map">🗺️ Xem bản đồ</button>':''}<button class="btn w" id="er4out">⬆ Bò ra ngoài</button>`,
+        bind:m=>{m.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(M.W[pos][d]){ERS.fx.jam();return bubble('Vách đá chắn mất rồi')}pos+=[-N,1,N,-1][d];ERS.fx.step();setU({mz:[pos]});refreshModal()});
+          m.querySelector('#er4out').onclick=()=>{setU({mz:null});closeModal()};const mp=m.querySelector('#er4map');if(mp)mp.onclick=()=>{const back=mFn;openModal(mapView(back))}}}};f.live=1;f.onClose=()=>{};setTimeout(()=>{if(myU().mz==null)setU({mz:[pos]})},0);return f}
+  function mapView(back){const M=P.mz,N=M.N;const f=()=>{const who=players().map(u=>[u,uState(u).mz]).filter(x=>Array.isArray(x[1]));return{cls:'er3wide',html:`<div class="ermh">🗺️ Bản đồ đường hầm</div><p class="ermp">Lối vào ở góc trên bên trái. ✨ là chỗ giấu đồ.${who.length?' 🧍 là bạn đang bò trong hầm.':''}</p>
+      <div class="er4map" style="grid-template-columns:repeat(${N},1fr)">${M.W.map((W,c)=>`<div style="border-top-width:${W[0]?3:0}px;border-right-width:${W[1]?3:0}px;border-bottom-width:${W[2]?3:0}px;border-left-width:${W[3]?3:0}px">${who.filter(x=>x[1][0]===c).map(x=>`<img src="${por(Math.max(0,uState(x[0]).c))}" alt="">`).join('')}${c===M.g&&S.loc.da4==='c'?'✨':c===0?'🚪':''}</div>`).join('')}</div>${back?'<button class="btn w" id="er4bk">Quay lại đường hầm</button>':''}`,
+      bind:m=>{const b=m.querySelector('#er4bk');if(b)b.onclick=()=>openModal(back)}}};f.live=1;return f}
+  // ô chữ
+  function cwView(){const rows=P.cw.map(i=>ER4_CW[i]);const val=rows.map(()=>'');const f=()=>({cls:'er3wide',html:`<div class="ermh">🔤 Bảng ô chữ</div><p class="ermp">Mỗi hàng là một câu hỏi. Gõ có dấu hay không dấu đều được.</p>${rows.map((r,i)=>`<div class="er4cw"><small>${i+1}. ${esc(r[1])}</small><div><input data-c="${i}" value="${esc(val[i])}" maxlength="${r[0].length+4}" autocomplete="off" autocapitalize="characters"><span>${r[0].length} chữ cái</span></div></div>`).join('')}<button class="btn w" id="er4cwok">Kiểm tra ô chữ</button>`,
+    bind:m=>{m.querySelectorAll('[data-c]').forEach(inp=>inp.oninput=()=>{val[+inp.dataset.c]=inp.value});m.querySelector('#er4cwok').onclick=()=>{if(jam('cw'))return;const bad=rows.filter((r,i)=>er4Norm(val[i])!==r[0]).length;if(!bad){ev('op',{s:'cw'});erDing();bubble('Ô chữ đúng hết! Bảng trượt sang bên, lộ ra một cái hốc.',3200);mFn=()=>({html:pickList('cw','🔤 Sau bảng ô chữ','')});refreshModal()}else{erBuzz();cd('cw',3,30);bubble('Còn '+bad+' hàng chưa đúng')}}}});return f}
+  // hành khách
+  function kView(i){const K=ER4_K[i];const f=()=>{const ok=S.happy[i];return{html:`<div class="erhd"><img src="assets/er4-${K[1]}.png" alt=""><div><b>${K[0]}</b><small>${ok?'Đã tìm lại đồ':'Hành khách lên ở '+ER4_GA[i]}</small></div></div>
+      <div class="erpaper">${ok?'Cảm ơn các cháu nhiều lắm! Viên Đá Sao này tặng các cháu để nạp lò nhé.':`${['Ôi, tớ làm rơi mất một món đồ trên tàu rồi…','Bà lẫn quá, chẳng nhớ để món đồ ở đâu nữa…','Hu hu, tớ đánh rơi đồ của tớ rồi…'][i]}<br>${P.lc[i].map(t=>'• '+esc(t)).join('<br>')}`}</div>
+      ${ok?'':sel?`<button class="btn w" id="er4gv">Đưa ${esc(ERI4[sel][0])}</button>`:'<p class="ermp">Chọn một món trong túi rồi bấm đưa.</p>'}`,bind:m=>{const b=m.querySelector('#er4gv');if(b)b.onclick=()=>{if(jam('k'+i))return;const it=sel;if(P.lost[i]!==it){erBuzz();cd('k'+i,3,20);return bubble(K[0]+': «Không phải cái này đâu…»')}sel=null;ev('gp',{i:it,p:i});erDing();bubble(K[0]+' vui quá, tặng bạn một viên Đá Sao!',3200);refreshModal()}}}};f.live=1;return f}
+  // lò Đá Sao
+  function furnView(){const f=()=>({html:`<div class="ermh">🔥 Lò Đá Sao</div><p class="ermp">Tàu cần 4 viên Đá Sao để chạy tới ga lễ hội.</p><div class="er4fuel">${[0,1,2,3].map(i=>`<i class="${i<S.fuel?'on':''}">${i<S.fuel?im('da1'):''}</i>`).join('')}</div>${S.fuel>=4?'<p class="ermp"><b>Lò cháy rực! Lên bảng lái thôi.</b></p>':sel&&/^da/.test(sel)?'<button class="btn w" id="er4fu">Bỏ Đá Sao vào lò</button>':'<p class="ermp">Chọn Đá Sao trong túi để bỏ vào lò.</p>'}`,
+    bind:m=>{const b=m.querySelector('#er4fu');if(b)b.onclick=()=>{const it=sel;sel=null;ev('us',{i:it,s:'lo'});ERS.fx.combine();bubble(S.fuel>=4?'Đủ 4 viên! Lò cháy rực, đầu máy rung lên.':'Lửa trong lò bùng lên ('+S.fuel+'/4)',3000);refreshModal()}}});f.live=1;return f}
+  // lái tàu
+  function driveView(){let run=0,D=1000,sp=0,thr=0,brk=0,last=0,t0=0,af=0,fail='';v._er.dv=()=>({D,sp,run,fail});
+    const gauge=(val,max,lab,marks)=>{const a=-120+240*Math.min(1,Math.max(0,val/max));return`<svg viewBox="0 0 100 100" class="er4ga"><circle cx="50" cy="50" r="44" class="fc"/>${marks}<line x1="50" y1="50" x2="${50+36*Math.sin(a*Math.PI/180)}" y2="${50-36*Math.cos(a*Math.PI/180)}" class="nd"/><circle cx="50" cy="50" r="5" class="hb"/><text x="50" y="86" text-anchor="middle" class="lb">${lab}</text></svg>`};
+    const arc=(v0,v1,max,col,inv)=>{const ang=v=>(-120+240*(inv?1-v/max:v/max))*Math.PI/180,a0=ang(v0),a1=ang(v1),p=a=>`${50+40*Math.sin(a)} ${50-40*Math.cos(a)}`;const s=Math.min(a0,a1),e=Math.max(a0,a1);return`<path d="M ${p(s)} A 40 40 0 ${e-s>Math.PI?1:0} 1 ${p(e)}" stroke="${col}" stroke-width="7" fill="none" opacity=".9"/>`};
+    const f=()=>{const wo=worn();const sm=wo==='kr'?arc(P.lim,10,10,'#ef4444'):'',dm=(wo==='kb'?arc(P.st-25,P.st+25,1000,'#3b82f6',1):'')+(wo==='kg'?arc(P.c1,P.c0,1000,'#22c55e',1):'');
+      return{cls:'er3wide',html:`<div class="ermh">🚂 Bảng lái</div><div class="er4dv"><div class="er4road ${run&&sp>0?'go':''}" style="--sp:${Math.max(.2,2.4-sp*.2)}s"></div>${wo?`<div class="er4tint on" style="background:${ER4_GL[wo][1]}"></div>`:''}</div>
+        <div class="er4gs">${gauge(sp,10,'Tốc độ',sm)}${gauge(1000-D,1000,'Quãng đường',dm)}${gauge(4+Math.sin(Date.now()/400)*.6+sp*.3,10,'Hơi nước','')}</div>
+        ${fail?`<p class="ermp" style="color:#b91c1c"><b>${fail}</b></p>`:''}
+        ${run?`<div class="er4thr">${[0,1,2,3].map(k=>`<button data-th="${k}" class="${thr===k?'on':''}">${['Nhả ga','Ga 1','Ga 2','Ga 3'][k]}</button>`).join('')}</div><button class="btn w er4brk ${brk?'on':''}" id="er4brk">🛑 ${brk?'Đang phanh (chạm để nhả)':'Phanh'}</button>`:`<button class="btn w" id="er4go">${S.fuel>=4?'▶ Khởi hành':'Lò chưa đủ Đá Sao'}</button>`}`,
+        bind:m=>{const g0=m.querySelector('#er4go');if(g0)g0.onclick=()=>{if(S.fuel<4)return bubble('Lò còn thiếu Đá Sao, tàu không chạy được');if(jam('dv'))return;const all=players().every(u=>(u===me?myU():uState(u)).r===3);if(!all)return bubble('Cả đội phải cùng có mặt ở đầu máy!',3000);run=1;D=1000;sp=0;thr=0;brk=0;fail='';last=performance.now();t0=Date.now();tick();refreshModal()};
+          m.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{thr=+b.dataset.th;ERS.fx.click();refreshModal()});const bk=m.querySelector('#er4brk');if(bk)bk.onclick=()=>{brk=1-brk;ERS.fx.jam();refreshModal()}}}};
+    const stop=msg=>{run=0;fail=msg;erBuzz();cd('dv',1,8);refreshModal()};
+    const tick=()=>{cancelAnimationFrame(af);const step=now=>{if(!run||!modal||mFn!==f)return;const dt=Math.min(.1,(now-last)/1000);last=now;sp=Math.max(0,Math.min(10,sp+(thr*.9-(brk?3.2:0)-.15)*dt));D-=sp*9*dt;
+        if(D<=P.c0&&D>=P.c1&&sp>P.lim+.05)return stop('Vào khúc cua quá nhanh, tàu lắc mạnh! Phanh khẩn cấp, lùi về chạy lại.');
+        if(D<=0)return stop('Tàu chạy quá sân ga mất rồi! Lùi về chạy lại.');
+        if(sp===0&&Date.now()-t0>3000&&D<P.c1){if(Math.abs(D-P.st)<=25){run=0;ev('op',{s:'win'});ERS.fx.win();closeModal();return}}
+        if(Math.floor(now/120)!==step.k){step.k=Math.floor(now/120);refreshModal()}af=requestAnimationFrame(step)};af=requestAnimationFrame(step)};
+    f.live=1;return f}
+  function examine(k){if(k==='ve'&&has('kbm'))return openModal(punchView());if(k==='bt')return openModal(dfView());if(k==='bd')return openModal(mapView());
+    const T={ve:'Tấm vé tàu trắng, chưa bấm lỗ nào'+(S.ve?' (đã bấm vài lỗ)':'')+'. Cần kìm bấm vé.',kbm:'Kìm bấm lỗ vé của Bác Cú Mèo.',den:'Đèn pin sáng rõ.',bxe:'Chiếc chìa có đầu hình bánh lái tàu.',da1:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da2:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da3:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da4:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',kr:'Kính tròn tròng đỏ.',kb:'Kính tròn tròng xanh dương.',kg:'Kính tròn tròng xanh lá.'};
+    openModal({html:`<div class="ermh">${ERI4[k][0]}</div><div class="ermap">${im(k,'big')}${T[k]?`<p>${T[k]}</p>`:''}</div>`})}
+  // gợi ý
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er4-u-cu.png" alt=""><div><b>Bác Cú Mèo nói qua loa${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>Gợi ý ${S.hints.findIndex(h=>h.n===n)+1}/3</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){if(S.win)return;if(players().length<2)return bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);const left=3-S.hints.length;if(left<=0)return bubble('Cả đội đã dùng hết 3 gợi ý rồi');
+    openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er4-u-cu.png" alt=""><div><b>Gọi Bác Cú Mèo qua loa tàu?</b><small>Cả đội còn ${left} gợi ý</small></div></div><p class="ermp">Bác sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.</p><button class="btn w" id="erhok">📢 Gọi Bác (dùng 1 gợi ý)</button>`,
+      bind:m=>m.querySelector('#erhok').onclick=()=>{const n=er4Hint(S,P);ev('ht',{n});seenHints=S.hints.length;showHint(n,me)}})}
+  function peekPick(){if(S.win)return;const O=players().filter(u=>u!==me);if(!O.length)return bubble('Chơi một mình thì không có ai để ngó');
+    openModal({html:`<div class="ermh">👀 Bạn bè đang nhìn gì?</div>${O.map(u=>{const x=uState(u),R=ER4_R[x.r||0],w=x.w||0,k=(x.r||0)===0&&w===0&&op('dA')?'d1':(x.r||0)===2&&w===2&&op('dC')?'d2':R.w[w];return`<div class="er3pk"><b>${esc(nameOf(u))}</b><small>${Array.isArray(x.mz)?'Đang bò trong đường hầm':R.n}</small><div class="er3pv" style="background-image:url(assets/er4-${k}.jpg)"></div></div>`}).join('')}<p class="ermp">Chỉ xem được thôi, không chạm vào được.</p>`})}
+  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),best=LS.get('erbest4',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest4',best)}
+    openModal({cls:'erwin er3win',html:`<div class="er4wf"><img class="bg" src="assets/er4-g4.jpg" alt=""><div>${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div></div><h2>🌠 Tới Lễ Hội Sao Băng rồi!</h2><p>Cả đội lái tàu vào đúng sân ga sau <b>${used} phút</b>, dùng ${hn} gợi ý. Bác Cú Mèo được giải cứu, mời cả đội lên khán đài xem mưa sao băng.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
+    if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er4-u-cu.png" alt="" style="width:110px"><h2>🌑 Lễ hội đã tàn mất rồi!</h2><p>Tàu hết Đá Sao, trôi chậm về xưởng. Bác Cú Mèo đưa cả đội về nhà: lần sau mình đi tiếp nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er4State(g,P);
+      if(wasWait&&g.st==='play'){lastStage=S.stage;build();return}if(g.st==='wait')return lobby();draw()}catch(e){}}
+  timer=setInterval(poll,g.st==='wait'?2500:2000);
+  v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,turn,sel:k=>{sel=k;draw()},wear:k=>{wear=k;draw()},me:()=>myU(),modal:()=>modal,closeModal,refreshModal};
   if(g.st==='wait')lobby();else build()}
 window.openEr=openEr;
 

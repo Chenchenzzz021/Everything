@@ -811,6 +811,7 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er4wf .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .er4wf div{position:absolute;left:0;right:0;bottom:2%;display:flex;justify-content:center;flex-wrap:wrap}
 .er4wf .ch{width:30%;max-width:120px}
+.gpls{display:block;margin-top:3px;padding:0;border:0;background:none;color:var(--pk);font-size:13px;font-weight:600;text-decoration:underline}.gph>div{display:flex;justify-content:space-between;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(0,0,0,.08)}.gph small{display:block;font-size:12px;opacity:.6}.gph b{color:#16a34a;white-space:nowrap}.gph b.neg{color:#dc2626}.erbon{margin:6px auto 4px;padding:8px 12px;border-radius:12px;background:#fef3c7;color:#92400e;font-size:15px;max-width:320px}.erbon small{display:block;margin-top:2px;font-size:12px;opacity:.85}
 </style>
 </head>
 <body>
@@ -923,7 +924,7 @@ const MOCK=(()=>{const db=()=>LS.get('mock',{c:{},loc:{},pl:{}}),sv=d=>LS.set('m
 const API=DEMO?MOCK:REAL;
 
 // ===== Trạng thái =====
-const S={gw:LS.get('gw',{}),hide:LS.get('hide',[]),frz:LS.get('frz',null),nick:LS.get('nick',{}),bg:LS.get('bg','xanh'),showBat:LS.get('showbat',true),approx:LS.get('approx',false),user:LS.get('user',''),name:LS.get('name',''),em:LS.get('em',''),av:LS.get('av',''),vf:'all',code:LS.get('code',''),sharing:LS.get('sharing',true),tab:'map',
+const S={gw:LS.get('gw',{}),gx:LS.get('gx',{}),gxi:LS.get('gxi',{}),hide:LS.get('hide',[]),frz:LS.get('frz',null),nick:LS.get('nick',{}),bg:LS.get('bg','xanh'),showBat:LS.get('showbat',true),approx:LS.get('approx',false),user:LS.get('user',''),name:LS.get('name',''),em:LS.get('em',''),av:LS.get('av',''),vf:'all',code:LS.get('code',''),sharing:LS.get('sharing',true),tab:'map',
   me:null,ptn:null,couple:null,places:LS.get('places_cache',[]),filter:'all',sort:'new',lastSent:0,lastSentPos:null,pos:null,bat:null,err:null,pick:null};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1009,7 +1010,7 @@ function renderSetup(step){
       if(reg&&!n)return toast('Nhập tên hiển thị');if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
       e.target.disabled=true;
       try{if(reg){await API.register(u,p);S.name=n;LS.set('name',n);S.user=u;LS.set('user',u);await API.saveProfile({name:n,user:u,code:S.code||''})}
-        else{await API.login(u,p);S.user=u;LS.set('user',u);const pr=await API.getProfile();S.name=pr.name||u;if(pr.nickj)try{S.nick=JSON.parse(pr.nickj);LS.set('nick',S.nick)}catch(e){}if(pr.hidej)try{S.hide=JSON.parse(pr.hidej);LS.set('hide',S.hide)}catch(e){}mergeGw(pr.gwj);mergeTd(pr.tdj);mergeDv(pr.dvj);mergeDk(pr.dicej);LS.set('name',S.name);if(pr.em){S.em=pr.em;LS.set('em',pr.em)}if(pr.av){S.av=pr.av;LS.set('av',pr.av)}
+        else{await API.login(u,p);S.user=u;LS.set('user',u);const pr=await API.getProfile();S.name=pr.name||u;if(pr.nickj)try{S.nick=JSON.parse(pr.nickj);LS.set('nick',S.nick)}catch(e){}if(pr.hidej)try{S.hide=JSON.parse(pr.hidej);LS.set('hide',S.hide)}catch(e){}mergeGw(pr.gwj);mergeGx(pr.gxj,pr.gxij);mergeTd(pr.tdj);mergeDv(pr.dvj);mergeDk(pr.dicej);LS.set('name',S.name);if(pr.em){S.em=pr.em;LS.set('em',pr.em)}if(pr.av){S.av=pr.av;LS.set('av',pr.av)}
           if(pr.code&&!S.invite){const c=await API.getCouple(pr.code).catch(()=>null);if(c&&(c.members||[]).includes(NET.uid)){S.code=pr.code;LS.set('code',S.code);toast('Chào '+S.name+' 💞');return renderMain()}}}
         renderSetup(S.invite?'join':'choose')}catch(er){e.target.disabled=false;toast(errMsg(er),4500)}};return}
   if(step==='choose'){A.innerHTML=`<div class="page"><div class="scroll">
@@ -1138,7 +1139,7 @@ const nickOf=uid=>uid&&uid!==NET.uid?(S.nick||{})[uid]||'':'';
 const dn=(p,d)=>{const n=(p&&p.name)||d||'Thành viên',k=p&&nickOf(p.id);return k?n+' ('+k+')':n};
 const BOTS={bot1:{name:'Máy',em:'🤖'},bot2:{name:'Máy Mập',em:'👾'},bot3:{name:'Máy Gầy',em:'🦾'}};
 const nameOf=uid=>BOTS[uid]?BOTS[uid].name:uid===NET.uid?S.name:dn({id:uid,name:((S.locs||[]).find(l=>l.id===uid)||{}).name});
-async function syncNick(){try{const pr=await API.getProfile();if(pr.nickj){S.nick=JSON.parse(pr.nickj);LS.set('nick',S.nick)}if(mergeGw(pr.gwj))pushId();mergeTd(pr.tdj);mergeDv(pr.dvj);mergeDk(pr.dicej)}catch(e){}}
+async function syncNick(){try{const pr=await API.getProfile();if(pr.nickj){S.nick=JSON.parse(pr.nickj);LS.set('nick',S.nick)}if(mergeGw(pr.gwj)|mergeGx(pr.gxj,pr.gxij))pushId();mergeTd(pr.tdj);mergeDv(pr.dvj);mergeDk(pr.dicej)}catch(e){}}
 function editNick(uid,done){const p=personOf(uid);const sh=document.createElement('div');sh.className='sheet';sh.style.zIndex=2000;sh.innerHTML=`<div>
   <div class="row"><div class="grow"><h2 style="margin:0">Biệt danh</h2><div class="mut">cho ${esc(p.name||'Thành viên')} · chỉ mình bạn thấy</div></div><button class="ib" id="x">${I.x}</button></div>
   <div style="height:10px"></div><input class="t" id="nk" maxlength="20" value="${esc(nickOf(uid))}" placeholder="Ví dụ: Bé Mít, Sếp, Vợ yêu…">
@@ -1505,7 +1506,7 @@ const myTurn=g=>g.type!=='ks'&&g.type!=='dv'&&g.type!=='er'&&g.st==='play'&&(g.p
 const gInvited=g=>g.st==='wait'&&(g.inv||[]).includes(NET.uid)&&!(g.pl||[]).includes(NET.uid);
 // ván không ai chơi tiếp quá 24 giờ thì bị huỷ (ẩn đi, người tạo xoá hẳn)
 const G_TTL=864e5;
-async function loadGames(){if(!S.code)return;let L=[];try{L=await API.listSub(gPath(),'upd',40)}catch(e){L=[]}const LG0=Object.values(lgAll());LG0.forEach(award);const gmv=$('.gm'),openId=gmv?gmv.dataset.id:'',A0=lgAll();let ch=0;const stale=g=>g.st!=='end'&&g.id!==openId&&(g.upd||g.t||0)<Date.now()-G_TTL;LG0.forEach(g=>{if((g.st==='end'||stale(g))&&g.id!==openId){delete A0[g.id];ch=1}});if(ch)LS.set('lgames',A0);const LG=Object.values(A0);
+async function loadGames(){if(!S.code)return;let L=[];try{L=await API.listSub(gPath(),'upd',40)}catch(e){L=[]}const LG0=Object.values(lgAll());LG0.forEach(award);erBackfill(L.concat(LG0));const gmv=$('.gm'),openId=gmv?gmv.dataset.id:'',A0=lgAll();let ch=0;const stale=g=>g.st!=='end'&&g.id!==openId&&(g.upd||g.t||0)<Date.now()-G_TTL;LG0.forEach(g=>{if((g.st==='end'||stale(g))&&g.id!==openId){delete A0[g.id];ch=1}});if(ch)LS.set('lgames',A0);const LG=Object.values(A0);
   L.filter(g=>g.by===NET.uid&&(g.st==='end'?(g.upd||0)<Date.now()-2*864e5:stale(g))).forEach(g=>API.del(gPath(g.id)).catch(()=>{}));L=L.filter(g=>!stale(g));L.forEach(award);GW=L.filter(g=>g.st==='play'&&!(g.pl||[]).includes(NET.uid));L=L.filter(g=>g.st!=='end'||g.id===openId);GM=L.filter(g=>(g.pl||[]).includes(NET.uid)||(g.inv||[]).includes(NET.uid));GM.concat(LG).forEach(award);
   const n=GM.filter(g=>gInvited(g)||myTurn(g)).length,b=$('#gbadge');GM=GM.concat(LG).sort((a,b)=>(b.upd||0)-(a.upd||0));if(b){b.textContent=n;b.classList.toggle('hide',!n)}
   const seen=LS.get('ginvseen',{}),nw=GM.filter(g=>gInvited(g)&&!seen[g.id]);if(nw.length&&!$('.gm')){nw.forEach(g=>seen[g.id]=1);LS.set('ginvseen',seen);toast('🎮 '+nameOf(g0(nw).by)+' mời bạn chơi '+gTitle(g0(nw)),4000)}
@@ -1534,12 +1535,12 @@ function drawGames(){const e=$('#game');if(!e)return;const inv=GM.filter(gInvite
   const who=g=>(g.pl||[]).map(id=>`<span title="${esc(nameOf(id))}">${emOf(id)||'🙂'}</span>`).join(' ');
   const row=(g,btn)=>`<div class="grow2"><div class="gi">${GT[g.type].e}</div><div class="grow" style="min-width:0"><b>${gTitle(g)}</b><div class="mut" style="font-size:13px">${who(g)} · ${g.st==='wait'?'đang chờ người vào':g.st==='end'?(g.win?'🏆 '+esc(nameOf(g.win))+' thắng':'đã kết thúc'):(g.type==='ks'||g.type==='er')?'đang chơi':myTurn(g)?'<b style="color:var(--pk)">đến lượt bạn</b>':'lượt của '+esc(nameOf(g.pl[g.turn||0]))} · ${ago(g.upd)}</div></div>${btn}</div>`;
   const rk=[{id:NET.uid,gp:myPts()}].concat((S.locs||[]).filter(l=>l.id!==NET.uid&&((S.couple&&S.couple.members)||[]).includes(l.id)).map(l=>({id:l.id,gp:+l.gp||0}))).sort((a,b)=>b.gp-a.gp);
-  e.innerHTML=`<h1>Trò chơi</h1>${inv.length?`<div class="card ginv" style="padding:4px 12px;border:2px solid var(--pk)"><div class="gch2">💌 Lời mời chơi</div>${inv.map(g=>row(g,`<button class="btn" data-join="${g.id}" style="min-height:36px;padding:6px 12px">Vào chơi</button><button class="btn gh" data-no="${g.id}" style="min-height:36px;padding:6px 8px">✕</button>`)).join('')}</div>`:''}${act.length?`<div class="card gcont"><div class="gch2">▶️ Ván đang chơi dở</div>${act.map(g=>row(g,`<button class="btn" data-open="${g.id}" style="min-height:38px;padding:6px 12px">▶️ Chơi tiếp</button>`)).join('')}</div>`:''}${GW.length?`<div class="card gcont gwl"><div class="gch2">👀 Nhóm đang chơi</div>${GW.map(g=>row(g,`<button class="btn sec" data-open="${g.id}" style="min-height:38px;padding:6px 12px">👀 Xem</button>`)).join('')}</div>`:''}<div class="card gpcard"><div class="gpme"><span>⭐</span><div><b>${myPts().toLocaleString('vi')} điểm</b><small>Mỗi ván thắng +${PTS} điểm</small></div><button class="gpdk" id="gpdk">🎲 Đổi xúc xắc</button></div>
+  e.innerHTML=`<h1>Trò chơi</h1>${inv.length?`<div class="card ginv" style="padding:4px 12px;border:2px solid var(--pk)"><div class="gch2">💌 Lời mời chơi</div>${inv.map(g=>row(g,`<button class="btn" data-join="${g.id}" style="min-height:36px;padding:6px 12px">Vào chơi</button><button class="btn gh" data-no="${g.id}" style="min-height:36px;padding:6px 8px">✕</button>`)).join('')}</div>`:''}${act.length?`<div class="card gcont"><div class="gch2">▶️ Ván đang chơi dở</div>${act.map(g=>row(g,`<button class="btn" data-open="${g.id}" style="min-height:38px;padding:6px 12px">▶️ Chơi tiếp</button>`)).join('')}</div>`:''}${GW.length?`<div class="card gcont gwl"><div class="gch2">👀 Nhóm đang chơi</div>${GW.map(g=>row(g,`<button class="btn sec" data-open="${g.id}" style="min-height:38px;padding:6px 12px">👀 Xem</button>`)).join('')}</div>`:''}<div class="card gpcard"><div class="gpme"><span>⭐</span><div><b>${myPts().toLocaleString('vi')} điểm</b><small>Thắng +${PTS} · Escape Room +500 mỗi gợi ý chưa dùng</small><button class="gpls" id="gpls">📜 Xem lịch sử điểm</button></div><button class="gpdk" id="gpdk">🎲 Đổi xúc xắc</button></div>
     <div class="gprk">${rk.map((x,i)=>`<div class="${x.id===NET.uid?'me':''}"><i>${['🥇','🥈','🥉'][i]||i+1}</i>${avHtml(personOf(x.id),24)}<span>${esc(x.id===NET.uid?'Bạn':nameOf(x.id))}</span><b>${x.gp.toLocaleString('vi')}</b></div>`).join('')}</div></div>
     <div class="gcards">${Object.keys(GT).map(k=>`<div class="gcard g-${k}"><div class="gchd"><span class="ge">${GT[k].e}</span><b>${GT[k].n}</b></div>${k==='er'&&Date.now()<ER_OPEN?'<div class="mut" style="font-size:12px;text-align:center">🔒 Mở lúc 22:00 tối nay</div>':''}<div class="gbtns">${(()=>{const a=act.find(g=>g.type===k);return a?`<button data-open="${a.id}" class="gcon">▶️ Chơi tiếp</button>`:''})()}<button data-new="${k}">👥 Mời bạn</button><button data-bot="${k}">${k==='dv'?'⛏️ Chơi một mình':k==='er'?'🧁 Chơi một mình':'🤖 Chơi với máy'}</button></div></div>`).join('')}<div class="gcard g-td"><div class="gchd"><span class="ge">🔍</span><b>Tìm đồ</b></div><div class="gbtns"><button id="tdgo">▶️ Chơi${(()=>{const P=LS.get('td',{u:0,s:{}});return' · màn '+(P.u+1)+'/'+TD.length})()}</button></div></div></div>
 
     ${done.length?`<h2>Đã chơi</h2><div class="card" style="padding:4px 12px">${done.map(g=>row(g,`<button class="btn gh" data-open="${g.id}" style="min-height:36px;padding:6px 10px">Xem</button>`)).join('')}</div>`:''}`;
-  e.querySelectorAll('[data-new]').forEach(b=>b.onclick=()=>newGame(b.dataset.new));const tdg=e.querySelector('#tdgo');if(tdg)tdg.onclick=openTd;const gdk=e.querySelector('#gpdk');if(gdk)gdk.onclick=openDice;e.querySelectorAll('[data-bot]').forEach(b=>b.onclick=()=>askBot(b.dataset.bot));
+  e.querySelectorAll('[data-new]').forEach(b=>b.onclick=()=>newGame(b.dataset.new));const tdg=e.querySelector('#tdgo');if(tdg)tdg.onclick=openTd;const gls=e.querySelector('#gpls');if(gls)gls.onclick=openPts;const gdk=e.querySelector('#gpdk');if(gdk)gdk.onclick=openDice;e.querySelectorAll('[data-bot]').forEach(b=>b.onclick=()=>askBot(b.dataset.bot));
   e.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openGame(b.dataset.open));
   e.querySelectorAll('[data-join]').forEach(b=>b.onclick=()=>joinGame(b.dataset.join));
   e.querySelectorAll('[data-no]').forEach(b=>b.onclick=()=>declineGame(b.dataset.no))}
@@ -2000,7 +2001,16 @@ function openDice(){const sh=document.createElement('div');sh.className='sheet';
 window.openDice=openDice;
 function diceHtml(n){const P={1:[5],2:[1,9],3:[1,5,9],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]}[n]||[];return`<span class="pips f${n}">${[1,2,3,4,5,6,7,8,9].map(i=>`<i class="${P.includes(i)?'on':''}"></i>`).join('')}</span>`}
 const TZE=['😂','😭','💸','🤑','😡','👏','🙏','😎'];
-const PTS=100;const myPts=()=>Object.keys(S.gw||{}).length*PTS;
+const PTS=100;const myPts=()=>Object.keys(S.gw||{}).length*PTS+Object.values(S.gx||{}).reduce((a,b)=>a+(+b||0),0);
+function gxSave(){LS.set('gx',S.gx);LS.set('gxi',S.gxi);API.saveProfile({gxj:JSON.stringify(S.gx),gxij:JSON.stringify(S.gxi)}).catch(()=>{})}
+function mergeGx(j,ji){let o={},oi={};try{o=JSON.parse(j||'{}')}catch(e){}try{oi=JSON.parse(ji||'{}')}catch(e){}let add=0;for(const k in o)if(S.gx[k]==null){S.gx[k]=+o[k]||0;add++}for(const k in oi)if(!S.gxi[k])S.gxi[k]=oi[k];LS.set('gx',S.gx);LS.set('gxi',S.gxi);if(Object.keys(S.gx).length>Object.keys(o).length)gxSave();return add>0}
+function gxAdd(k,v,ti,t){if(S.gx[k]!=null)return false;S.gx[k]=v;S.gxi[k]=[ti||'',t||Date.now()];gxSave();try{pushId()}catch(e){}return true}
+// cộng bù điểm thưởng cho các ván Escape Room đã thắng trước khi có tính năng này
+function erBackfill(L){const prev=ERL&&ERL.id;for(const g of L){try{if(!g||g.type!=='er'||!g.id||S.gx['er:'+g.id]!=null)continue;const ps=g.pl||[g.by];if(!ps.includes(NET.uid))continue;const lv=g.lv||1;let s;if(lv===4)s=er4State(g,er4Params(g.sd||1));else if(lv===3)s=er3State(g,er3Params(g.sd||1));else{erUse(lv);s=erState(g)}if(s&&s.win)erBonus(g,ps,s)}catch(e){}}if(prev)erUse(prev)}
+function openPts(){const sh=document.createElement('div');sh.className='sheet';document.body.appendChild(sh);const wins=Object.keys(S.gw||{}).length,E=Object.entries(S.gx||{}).filter(([k,v])=>v).map(([k,v])=>{const i=S.gxi[k]||[];return{v,n:(k.startsWith('erh:')?'Mua 1 gợi ý · ':'Thắng · ')+(i[0]||'Escape Room'),t:i[1]||0}}).sort((a,b)=>b.t-a.t);
+  sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">⭐ Điểm của bạn: ${myPts().toLocaleString('vi')}</h2><button class="ib" id="x">${I.x}</button></div><p class="mut" style="margin:4px 0 10px">Mỗi người có điểm riêng. Thắng các trò chơi thường: +${PTS} điểm mỗi ván. Thắng Escape Room: +500 điểm cho mỗi gợi ý chưa dùng (chơi 1 mình tính là còn đủ 3). Mua thêm 1 gợi ý: −${ER_HB} điểm.</p>
+  <div class="gph"><div><span>🏆 ${wins} ván thắng trò chơi thường</span><b>+${(wins*PTS).toLocaleString('vi')}</b></div>${E.map(x=>`<div><span>${esc(x.n)}${x.t?`<small>${new Date(x.t).toLocaleString('vi',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</small>`:''}</span><b class="${x.v<0?'neg':''}">${x.v>0?'+':''}${x.v.toLocaleString('vi')}</b></div>`).join('')}</div></div>`;
+  const cl=()=>sh.remove();sh.querySelector('#x').onclick=cl;sh.onclick=e=>{if(e.target===sh)cl()}}
 function mergeGw(j){let o={};try{o=JSON.parse(j||'{}')}catch(e){}let add=0;for(const k in o)if(!S.gw[k]){S.gw[k]=1;add++}LS.set('gw',S.gw);if(Object.keys(S.gw).length>Object.keys(o).length)API.saveProfile({gwj:JSON.stringify(S.gw)}).catch(()=>{});return add>0}
 function award(g){if(!g||g.st!=='end'||g.win!==NET.uid||!g.id||S.gw[g.id])return;S.gw[g.id]=1;LS.set('gw',S.gw);API.saveProfile({gwj:JSON.stringify(S.gw)}).catch(()=>{});pushId()}
 function lfx(lb,r,c,e,cls){const d=document.createElement('div');d.className='lfx '+cls;d.textContent=e;d.style.left=(c+.5)/15*100+'%';d.style.top=(r+.5)/15*100+'%';lb.appendChild(d);
@@ -2185,7 +2195,7 @@ function drawSet(){const e=$('#set');const M=(S.couple&&S.couple.members)||[],ow
   <div class="card"><h2>Về vị trí khi tắt app</h2><p class="mut" style="margin-top:0">Đây là ứng dụng web nên điện thoại chỉ cho gửi vị trí <b>khi app đang mở</b>. Mỗi lần mở app là vị trí mới được gửi ngay, và mọi người luôn thấy “cập nhật lúc nào”. Nút 🔔 để nhờ ai đó mở app cập nhật.</p>
     <p class="mut">Nếu muốn vị trí tự cập nhật cả khi đã tắt app, có thể bật thêm <b>Chia sẻ vị trí của Google Maps</b> (Android và iPhone) hoặc <b>Tìm (Find My)</b> nếu mọi người dùng iPhone.</p></div>
   <div class="card"><h2>Rời nhóm</h2><p class="mut" style="margin-top:0">Xoá vị trí của bạn khỏi máy chủ và rời khỏi nhóm này.</p><button class="btn red w" id="lv">Rời nhóm</button></div>
-  <p class="mut" style="text-align:center">Everything · phiên bản 121${DEMO?' · xem thử':''}</p>`;
+  <p class="mut" style="text-align:center">Everything · phiên bản 122${DEMO?' · xem thử':''}</p>`;
   if($('#lo'))$('#lo').onclick=logout;
   if($('#mkacc'))$('#mkacc').onclick=async ev=>{const u=normU($('#us').value),p=$('#pw').value;if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
     ev.target.disabled=true;try{await API.register(u,p);S.user=u;LS.set('user',u);await API.saveProfile({name:S.name,user:u,code:S.code});toast('Đã tạo tài khoản ✅');drawSet()}catch(er){ev.target.disabled=false;toast(errMsg(er),4500)}};
@@ -2817,29 +2827,46 @@ function erState(g){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).for
     case'gv':if(S.loc[e.i]===bag(u)&&pl.includes(e.to))S.loc[e.i]=bag(e.to);break;
     case'cb':{const c=ER_CB.find(x=>x[1]===e.i);if(c&&c[0].every(k=>S.loc[k]===bag(u))){c[0].forEach(k=>{if(!(c[2]&&c[2].includes(k)))S.loc[k]='x'});S.loc[e.i]=bag(u)}break}
     case'us':if(S.loc[e.i]===bag(u)){if(ERL.id===2){if(e.s==='pot'){if(S.pot.length<3&&!S.pot.includes(e.i)){S.pot.push(e.i);S.loc[e.i]='x';if(S.pot.length===3)S.op.pot=1}}else{S.loc[e.i]=ER2_KEEP[e.i]?bag(u):'x';S.op[e.s]=1}}else if(e.s==='bowl'){if(S.bowl.length<4&&!S.bowl.includes(e.i)){S.bowl.push(e.i);S.loc[e.i]='x';if(S.bowl.length===4)S.op.bowl=1}}else{S.loc[e.i]=e.i==='dent'?bag(u):'x';S.op[e.s]=1;if(e.s==='exit'){S.win=1;S.winT=e.t}}}break;
-    case'ht':S.hints.push({u,t:e.t,n:e.n});break;
+    case'ht':S.hints.push({u,t:e.t,n:e.n,b:e.b?1:0});break;
     case'sw':S.sw[e.id]={id:e.id,from:u,to:e.to,r:e.r,x:e.x,t:e.t};break;
     case'swok':if(S.sw[e.id]&&S.sw[e.id].to===u)S.sw[e.id].ok={r:e.r,x:e.x};break;
     case'swno':if(S.sw[e.id]&&S.sw[e.id].to===u)S.sw[e.id].no=1;break}S.last=e});
   return S}
 const erBag=(S,u)=>Object.keys(S.loc).filter(k=>S.loc[k]==='b:'+u);
 // gợi ý của Bà Sáu theo tiến độ cả đội
-function erHint(S){const has=k=>String(S.loc[k]).startsWith('b:');const L=[
-  [!S.op.r2scale,'Cái cân ở Kho bột cần đúng số ký. Tờ giấy trên bảng ghim ở Bếp nói cách tính, phải đếm một thứ ở Quầy bánh. Chỉ chọn đúng vài bao bột thôi nhé.'],
-  [!S.op.r0dr2,'Ngăn kéo giữa ở Quầy khoá 3 bánh xe có hình. Tờ giấy ghim trên tường Kho bột cho biết mỗi hình là số mấy. Nhớ đọc theo hình, đừng theo thứ tự.'],
-  [!S.op.r1fridge,'Chữ trên cửa lò ở Bếp bị ngược. Một món ở Quầy soi được. Chuyển nó qua ô cửa sổ giữa Quầy và Bếp, chọn món đó rồi chạm vào lò.'],
-  [!S.op.dA||!S.op.dB,'Chìa đồng mở cửa giữa Quầy và Bếp. Chìa bạc mở cửa giữa Bếp và Kho bột. Chọn chìa trong túi rồi chạm vào cửa.'],
-  [!S.op.r0reg,'Máy tính tiền cần 4 số. Lá thư trong ngăn kéo trên cùng ở Quầy nói đó là số gì, câu trả lời nằm sau một tấm ảnh.'],
+function erHint(S,P){const has=k=>String(S.loc[k]).startsWith('b:'),IN={trung:'trứng',bo:'bơ',duong:'đường',bot:'bột mì'};const L=[
+  [!S.op.r2scale,'Cái cân ở Kho bột cần đúng số ký. Tờ giấy trên bảng ghim ở Bếp nói cách tính, phải đếm một thứ ở Quầy bánh. Chỉ chọn đúng vài bao bột thôi nhé.',`Cân cần đúng ${P.tg} ký. Đặt lên cân các bao: ${P.sk.filter((x,i)=>P.skm>>i&1).join(' ký, ')} ký.`],
+  [!S.op.r0dr2,'Ngăn kéo giữa ở Quầy khoá 3 bánh xe có hình. Tờ giấy ghim trên tường Kho bột cho biết mỗi hình là số mấy. Nhớ đọc theo hình, đừng theo thứ tự.',`Mã ngăn kéo giữa, theo 3 bánh xe từ trái sang: ${P.wo.map(i=>P.code[i]).join(' - ')}.`],
+  [!S.op.r1fridge,'Chữ trên cửa lò ở Bếp bị ngược. Một món ở Quầy soi được. Chuyển nó qua ô cửa sổ giữa Quầy và Bếp, chọn món đó rồi chạm vào lò.',`Chữ trên cửa lò đọc ra là: TỦ LẠNH, hàng ${P.fr[0]}, ngăn ${P.fr[1]}.`],
+  [!S.op.dA||!S.op.dB,'Chìa đồng mở cửa giữa Quầy và Bếp. Chìa bạc mở cửa giữa Bếp và Kho bột. Chọn chìa trong túi rồi chạm vào cửa.','Chìa khoá cầm trong túi ai thì người đó phải đứng cạnh cửa. Chọn chìa trong túi (nó sáng lên) rồi mới chạm vào cánh cửa.'],
+  [!S.op.r0reg,'Máy tính tiền cần 4 số. Lá thư trong ngăn kéo trên cùng ở Quầy nói đó là số gì, câu trả lời nằm sau một tấm ảnh.',`Máy tính tiền mở bằng năm khai trương tiệm: ${P.year}.`],
   [!has('dent')&&!S.op.dC,'Đèn tím cần pin. Chọn đèn trong túi rồi chạm vào viên pin để lắp.'],
-  [!S.op.dC,'Cửa sang phòng Bà cần 4 chữ. Cầm đèn tím rồi xem bảng thực đơn ở Quầy. Lấy chữ cái đầu tên bánh theo thứ tự số hiện ra.'],
-  [!S.op.r3clock,'Đồng hồ quả lắc: lật sau 3 tấm ảnh ở Quầy, Bếp và Kho bột. Một tấm có kim ngắn, một tấm có kim dài, một tấm cho biết ngày hay đêm.'],
-  [!S.op.r3books,'Tấm ảnh cũ trong ghế bập bênh cho biết cuốn sách nào trên kệ. Đếm tầng từ trên xuống, đếm sách từ trái sang.'],
+  [!S.op.dC,'Cửa sang phòng Bà cần 4 chữ. Cầm đèn tím rồi xem bảng thực đơn ở Quầy. Lấy chữ cái đầu tên bánh theo thứ tự số hiện ra.',`Mã cửa phòng Bà: ${P.menu.map(i=>ER_CAKE[i][1]).join('')}.`],
+  [!S.op.r3clock,'Đồng hồ quả lắc: lật sau 3 tấm ảnh ở Quầy, Bếp và Kho bột. Một tấm có kim ngắn, một tấm có kim dài, một tấm cho biết ngày hay đêm.',`Chỉnh đồng hồ quả lắc: ${P.ck[0]} giờ ${P.ck[1]*5} phút, ${P.ck[2]?'ban đêm (🌙)':'ban ngày (☀️)'}, rồi đánh chuông.`],
+  [!S.op.r3books,'Tấm ảnh cũ trong ghế bập bênh cho biết cuốn sách nào trên kệ. Đếm tầng từ trên xuống, đếm sách từ trái sang.',`Cuốn sách cần rút: tầng ${P.bk[0]} (đếm từ trên xuống), cuốn thứ ${P.bk[1]} (đếm từ trái sang).`],
   [!S.op.mboxu,'Hộp nhạc có lỗ khoá nhỏ. Chìa khoá nhỏ nằm trong một cuốn sách.'],
-  [!S.op.r3mbox,'Giai điệu hộp nhạc có 6 nốt. Mỗi chiếc cupcake ghi nó là nốt thứ mấy. Gom đủ 3 chiếc rồi bấm nút cùng màu theo thứ tự.'],
+  [!S.op.r3mbox,'Giai điệu hộp nhạc có 6 nốt. Mỗi chiếc cupcake ghi nó là nốt thứ mấy. Gom đủ 3 chiếc rồi bấm nút cùng màu theo thứ tự.',`Bấm nút hộp nhạc theo thứ tự: ${P.mel.map(c=>['hồng','xanh dương','vàng'][c]).join(', ')}.`],
   [!S.op.rug,'Ghép 3 mảnh bản đồ: chọn một mảnh rồi chạm vào mảnh khác trong túi. Dấu X giống hoa văn một thứ tròn tròn trong phòng Bà, thử chạm vào góc của nó.'],
-  [!S.op.bowl,'Cả đội cùng xuống hầm. Thẻ công thức ở Bếp cho biết thứ tự 4 nguyên liệu, bắt đầu từ ô trên cùng của tô rồi đi theo chiều kim đồng hồ.'],
-  [!S.op.r4oven,'Sổ công thức cho biết nhiệt độ lò. Cái cân là số ký bột đã đặt đúng ở Kho bột.'],
-  [true,'Chìa khoá vàng hình trái tim mở cánh cửa tròn. Sắp xong rồi!']];return L.find(x=>x[0])[1]}
+  [!S.op.bowl,'Cả đội cùng xuống hầm. Thẻ công thức ở Bếp cho biết thứ tự 4 nguyên liệu, bắt đầu từ ô trên cùng của tô rồi đi theo chiều kim đồng hồ.',`Bỏ vào tô, bắt đầu ô trên cùng rồi theo chiều kim đồng hồ: ${P.ing.map(k=>IN[k]).join(', ')}.`],
+  [!S.op.r4oven,'Sổ công thức cho biết nhiệt độ lò. Cái cân là số ký bột đã đặt đúng ở Kho bột.',`Đặt lò ${P.temp} độ rồi nướng.`],
+  [true,'Chìa khoá vàng hình trái tim mở cánh cửa tròn. Sắp xong rồi!']];return erPickH(L,S)}
+// ===== Điểm thưởng + gợi ý dùng chung mọi màn =====
+const ER_HB=250;
+const erHFree=S=>S.hints.filter(h=>!h.b).length,erHBought=S=>S.hints.some(h=>h.b);
+const erHLeft=(S,solo)=>solo?'🚫':(3-erHFree(S))||(erHBought(S)?0:'+');
+const erHLab=(S,n)=>{const h=S.hints.find(x=>x.n===n);return h&&h.b?'Gợi ý mua thêm':'Gợi ý '+(S.hints.filter(x=>!x.b).findIndex(x=>x.n===n)+1)+'/3'};
+// L: [điều kiện, gợi ý 1, gợi ý cụ thể hơn...]. Không lặp gợi ý đã nói; hỏi lại cùng việc thì nói rõ hơn.
+function erPickH(L,S){const got=new Set(S.hints.map(h=>h.n));let fb=null;for(const x of L){if(!x[0])continue;const t=x.slice(1).filter(Boolean);const nw=t.find(y=>!got.has(y));if(nw)return nw;if(!fb)fb=t[t.length-1]}return fb||L[L.length-1][1]}
+function erAsk(S,o){if(S.win)return;if(o.solo)return o.bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);
+  const left=3-erHFree(S),hd=t=>`<div class="erhd"><img src="assets/${o.img}" alt=""><div><b>${o.head}</b><small>${t}</small></div></div>`;
+  const give=b=>{if(S.win)return;const n=o.hint();if(b){if(erHBought(S))return o.bubble('Cả đội đã mua 1 gợi ý ở ván này rồi');if(myPts()<ER_HB)return o.bubble('Bạn chưa đủ '+ER_HB+' điểm');if(!gxAdd('erh:'+o.id,-ER_HB,o.title))return o.bubble('Bạn đã mua gợi ý ở ván này rồi')}o.ev('ht',b?{n,b:1}:{n});o.show(n)};
+  if(left>0)return o.open({cls:'erhint',html:`${hd('Cả đội còn '+left+' gợi ý')}<p class="ermp">${o.desc}</p><button class="btn w" id="erhok">${o.btn} (dùng 1 gợi ý)</button>`,bind:m=>m.querySelector('#erhok').onclick=()=>give(0)});
+  if(erHBought(S))return o.bubble('Cả đội đã dùng hết 3 gợi ý và 1 gợi ý mua thêm rồi',3000);
+  const p=myPts(),ok=p>=ER_HB;
+  o.open({cls:'erhint',html:`${hd('Đã dùng hết 3 gợi ý miễn phí')}<p class="ermp">Có thể mua thêm <b>1 gợi ý</b> cho cả đội (mỗi ván chỉ 1 lần) với giá <b>${ER_HB} điểm</b>, trừ vào điểm của bạn. Bạn đang có <b>${p.toLocaleString('vi')} điểm</b>.</p>${ok?`<button class="btn w" id="erhok">⭐ Mua 1 gợi ý (−${ER_HB} điểm)</button>`:`<p class="ermp" style="color:#b91c1c">Cần ít nhất ${ER_HB} điểm mới mua được.</p>`}`,bind:m=>{const b=m.querySelector('#erhok');if(b)b.onclick=()=>give(1)}})}
+// thắng: +500 điểm cho mỗi gợi ý miễn phí chưa dùng (chơi 1 mình tính là chưa dùng cả 3)
+function erBonus(g,ps,S){const id=g&&g.id;if(!ps.includes(NET.uid)||!id)return'';const un=ps.length<2?3:Math.max(0,3-erHFree(S)),pt=500*un;gxAdd('er:'+id,pt,gTitle(g),S.winT||Date.now());
+  return`<p class="erbon">${pt?`⭐ <b>+${pt.toLocaleString('vi')} điểm</b> thưởng (${un} gợi ý chưa dùng × 500)`:'Cả đội đã dùng hết gợi ý nên ván này không có điểm thưởng'}<small>Tổng điểm của bạn: ${myPts().toLocaleString('vi')}</small></p>`}
 // ===== Màn 2: Căn Cứ Bí Mật của Hội Áo Choàng Đen =====
 const ER2_R=[{n:'Tiệm đồ chơi',bg:'er2-p1.jpg',fl:90},{n:'Phòng camera',bg:'er2-p2.jpg',fl:90},{n:'Phòng thí nghiệm kẹo',bg:'er2-p3.jpg',fl:90},{n:'Phòng Thủ Lĩnh',bg:'er2-p4.jpg',fl:90},{n:'Sân thượng',bg:'er2-p5.jpg',fl:90}];
 const ER2_HS=[
@@ -2871,26 +2898,26 @@ function er2Params(sd){const R=erRng(sd*7+3),ri=(a,b)=>a+Math.floor(R()*(b-a+1))
   P.stars=[];[0,1,2].forEach(c=>{for(let k=0;k<P.st[c];k++){let x,y;do{x=ri(14,86);y=ri(14,84)}while(Math.hypot(x-50,(y-49)*1.24)>34||P.stars.some(s=>Math.hypot(s[0]-x,s[1]-y)<7));P.stars.push([x,y,c])}});
   return P}
 const er2Bag=(S,k)=>String(S.loc[k]).startsWith('b:');
-function er2Hint(S){const has=k=>er2Bag(S,k),op=s=>!!S.op[s];const L=[
-  [!op('reg'),'Máy tính tiền cần 3 số. Đếm từng loại đồ chơi trên kệ. Cuốn sổ trên quầy cho biết đếm loại nào trước.'],
+function er2Hint(S,P){const has=k=>er2Bag(S,k),op=s=>!!S.op[s],CN=['đỏ','xanh dương','xanh lá','vàng'],KN={kdo:'đỏ',kxanh:'xanh dương',kla:'xanh lá'};const L=[
+  [!op('reg'),'Máy tính tiền cần 3 số. Đếm từng loại đồ chơi trên kệ. Cuốn sổ trên quầy cho biết đếm loại nào trước.',`Mã máy tính tiền: ${P.reg.join(' - ')}.`],
   [S.loc.cot==='c','Góc dưới cầu thang tối om. Ai cầm đèn pin trong túi thì chạm vào góc đó.'],
   [!op('jack'),'Hộp hề có lỗ vặn dây cót. Chọn chìa vặn trong túi rồi chạm vào hộp.'],
-  [!op('dA'),'Mặt sau tấm danh thiếp có vẽ một chiếc đồng hồ. Chỉnh đồng hồ lớn trong tiệm theo đúng giờ đó.'],
+  [!op('dA'),'Mặt sau tấm danh thiếp có vẽ một chiếc đồng hồ. Chỉnh đồng hồ lớn trong tiệm theo đúng giờ đó.',`Chỉnh đồng hồ lớn: ${P.ck[0]} giờ ${P.ck[1]*5} phút rồi đánh chuông.`],
   [!op('vent'),'Giá treo áo ở phòng camera có thứ mở được ốc của lỗ thông gió.'],
-  [!op('vent2'),'Lỗ thông gió quá hẹp, người không chui vừa. Lên dây cót cho robot đồ chơi (chọn robot rồi chạm chìa vặn trong túi), rồi thả nó vào.'],
+  [!op('vent2'),'Lỗ thông gió quá hẹp, người không chui vừa. Lên dây cót cho robot đồ chơi (chọn robot rồi chạm chìa vặn trong túi), rồi thả nó vào.','Robot đã lên dây cót thì chọn robot trong túi rồi chạm vào lỗ thông gió đã tháo ốc.'],
   [!op('pw'),'Bàn điều khiển không có điện vì thiếu cầu chì.'],
-  [!op('files'),'Khi có điện, mỗi màn hình sáng một màu. Bấm 4 nút màu theo thứ tự các màn hình từ trái sang phải.'],
+  [!op('files'),'Khi có điện, mỗi màn hình sáng một màu. Bấm 4 nút màu theo thứ tự các màn hình từ trái sang phải.',`Bấm 4 nút màu theo thứ tự: ${P.col.map(c=>CN[c]).join(', ')}.`],
   [!has('bang')&&!op('dB'),'Ghép 3 mảnh bảng mã: chọn một mảnh rồi chạm vào mảnh khác trong túi.'],
-  [!op('dB'),'Cầm kính lúp trong túi rồi xem kỹ mặt sau danh thiếp. Dùng bảng giải mã đổi ký hiệu ra số: đó là vị trí 3 cần gạt.'],
-  [!op('pot'),'Bảng đen vẽ thứ tự bỏ 3 viên kẹo vào nồi. Cả đội phải có mặt ở phòng thí nghiệm thì mới nấu được.'],
-  [!op('cab'),'Tủ kính khoá bằng 4 ký hiệu. Nhìn các lọ trên kệ thuốc: xếp từ lọ đầy nhất tới lọ vơi nhất.'],
+  [!op('dB'),'Cầm kính lúp trong túi rồi xem kỹ mặt sau danh thiếp. Dùng bảng giải mã đổi ký hiệu ra số: đó là vị trí 3 cần gạt.',`Vị trí 3 cần gạt, từ trái sang: ${P.sl.join(' - ')}.`],
+  [!op('pot'),'Bảng đen vẽ thứ tự bỏ 3 viên kẹo vào nồi. Cả đội phải có mặt ở phòng thí nghiệm thì mới nấu được.',`Bỏ kẹo vào nồi theo thứ tự: ${P.cand.map(k=>KN[k]).join(', ')}.`],
+  [!op('cab'),'Tủ kính khoá bằng 4 ký hiệu. Nhìn các lọ trên kệ thuốc: xếp từ lọ đầy nhất tới lọ vơi nhất.',`Mã tủ kính: ${P.cab.join(' ')}.`],
   [!op('dC'),'Chìa khoá mũ chóp mở cửa sang phòng Thủ Lĩnh.'],
   [S.loc.ma==='c','Bồn rửa tối om, hình như có thứ gì rơi xuống đáy. Cầm đèn pin rồi xem.'],
-  [!op('chess'),'Kệ sách phòng Thủ Lĩnh có một trang kẹp đánh dấu vẽ thế cờ. Chọn quân mã rồi đặt vào đúng ô đó trên bàn cờ.'],
-  [!op('safe'),'Thư mật viết bằng ký hiệu. Đổi ra số bằng bảng giải mã, cứ 2 số là một con số của két.'],
+  [!op('chess'),'Kệ sách phòng Thủ Lĩnh có một trang kẹp đánh dấu vẽ thế cờ. Chọn quân mã rồi đặt vào đúng ô đó trên bàn cờ.',`Đặt quân mã vào hàng ${P.sq[0]+1} (đếm từ trên xuống), ô thứ ${P.sq[1]+1} (đếm từ trái sang).`],
+  [!op('safe'),'Thư mật viết bằng ký hiệu. Đổi ra số bằng bảng giải mã, cứ 2 số là một con số của két.',`Mã két: ${P.sf.join(' - ')}.`],
   [!op('lad'),'Chìa khoá trăng mở cửa sập trên trần, leo thang lên.'],
-  [!op('gate'),'Nhìn qua kính viễn vọng, đếm sao sáng của từng màu. Ổ khoá cổng có 3 bánh xe màu kẹo.'],
-  [true,'Mang đủ bản công thức và lọ thuốc mẫu, cả đội cùng ra cổng sắt nhé!']];return L.find(x=>x[0])[1]}
+  [!op('gate'),'Nhìn qua kính viễn vọng, đếm sao sáng của từng màu. Ổ khoá cổng có 3 bánh xe màu kẹo.',`Ổ khoá cổng: ${P.gord.map(c=>'kẹo '+KN[ER2_CAND[c]]+' '+P.st[c]).join(', ')}.`],
+  [true,'Mang đủ bản công thức và lọ thuốc mẫu, cả đội cùng ra cổng sắt nhé!']];return erPickH(L,S)}
 const ER_L1={id:1,title:'🧁 Tiệm Bánh Bí Mật của Bà Sáu',mus:'banh',sp:'er',himg:'er-u-ba.png',hn:'Bà Sáu',hv:'Bà',start:i=>Math.min(i,2),best:'erbest'};
 const ER_L2={id:2,title:'🎩 Căn Cứ Bí Mật của Hội Áo Choàng Đen',mus:'tham',sp:'er2',himg:'er2-u-nhim.png',hn:'Nhím Mũ Nâu',hv:'Nhím',start:()=>0,best:'erbest2',
   R:ER2_R,HS:ER2_HS,HN:ER2_HN,DR:ER2_DR,I:ERI2,FREE:ER2_FREE,CB:ER2_CB,params:er2Params,hint:er2Hint,
@@ -3029,7 +3056,7 @@ async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.re
   function draw(){if(g.st==='wait')return lobby();if(!st())return build();if(peek&&uState(peek.u).r===myRoom())peek=null;const r=peek?uState(peek.u).r:myRoom(),R=ER_R[r];
     {const pb=v.querySelector('#erpkb');pb.classList.toggle('hide',!peek);st().classList.toggle('erpeek',!!peek);if(peek)pb.innerHTML=`👀 Đang ngó ${esc(R.n)} của ${esc(nameOf(peek.u))} <button id="erback">Quay về</button>`;const bb=pb.querySelector('#erback');if(bb)bb.onclick=e=>{e.stopPropagation();peek=null;draw()}}
     st().querySelector('.erbg').style.backgroundImage=`url(assets/${R.bg})`;v.querySelector('#errn').textContent=R.n;
-    v.querySelector('#erhn').textContent=players().length<2?'🚫':3-S.hints.length;
+    v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
     // điểm chạm
     st().querySelector('.erhs').innerHTML=ER_HS[r].filter(h=>h[0]!=='trap'||S.op.rug).map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('');
     // hiệu ứng phòng: thảm cuộn, cửa đã mở
@@ -3110,10 +3137,8 @@ async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.re
     if(k==='dent')html=`<div class="ermap">${im(k,'big')}<p>Đèn tím đã sáng. Cầm trong túi rồi đi xem những chỗ có thể có chữ giấu kín.</p></div>`;
     openModal({html:`<div class="ermh">${ERI[k][0]}</div>${html||`<div class="ermap">${im(k,'big')}</div>`}`})}
   // gợi ý
-  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/${ERL.himg}" alt=""><div><b>${ERL.hn} gọi${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>Gợi ý ${S.hints.findIndex(h=>h.n===n)+1}/3</small></div></div><div class="erpaper">${esc(n)}</div>`})}
-  function askHint(){if(S.win)return;if(players().length<2)return bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);const left=3-S.hints.length;if(left<=0)return bubble('Cả đội đã dùng hết 3 gợi ý rồi');
-    openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/${ERL.himg}" alt=""><div><b>Gọi cho ${ERL.hn}?</b><small>Cả đội còn ${left} gợi ý</small></div></div><p class="ermp">${ERL.hv} sẽ gợi ý bước tiếp theo cả đội cần làm. Gợi ý hiện cho cả đội.</p><button class="btn w" id="erhok">📞 Gọi ${ERL.hv} (dùng 1 gợi ý)</button>`,
-      bind:m=>m.querySelector('#erhok').onclick=()=>{const n=ERL.hint(S);ev('ht',{n});seenHints=S.hints.length;showHint(n,me)}})}
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/${ERL.himg}" alt=""><div><b>${ERL.hn} gọi${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>${erHLab(S,n)}</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){erAsk(S,{id,title:gTitle(Object.assign({id},g)),solo:players().length<2,img:ERL.himg,head:'Gọi cho '+ERL.hn+'?',desc:ERL.hv+' sẽ gợi ý bước tiếp theo cả đội cần làm. Gợi ý hiện cho cả đội.',btn:'📞 Gọi '+ERL.hv,hint:()=>ERL.hint(S,P),ev,open:openModal,bubble,show:n=>{seenHints=S.hints.length;showHint(n,me)}})}
   const swDone=LS.get('ersw_'+id,{}),swAsk={};
   function swCheck(){if(S.win)return;Object.values(S.sw).forEach(q=>{
       if(q.from===me&&q.ok&&!swDone[q.id]){swDone[q.id]=1;LS.set('ersw_'+id,swDone);peek=null;goRoom(q.ok.r,q.ok.x);bubble('Đã đổi phòng với '+nameOf(q.to)+' 🔄',3000)}
@@ -3130,8 +3155,8 @@ async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.re
     ${ER_R.map((R,i)=>{const known=i<3||(i===3&&op('dC'))||(i===4&&op('rug'));return`<div class="ermr ${i===myRoom()?'cur':''}"><b>${known?R.n:'???'}</b><span>${ps.filter(u=>(u===me?myU():uState(u)).r===i).map(u=>{const c=chOf(u);return c?`<img src="assets/${ERL.sp}-${c[0]}-0.png" alt="">`:''}).join('')}</span></div>`}).join('')}</div>
     <p class="ermp">Cửa đã mở: ${['dA','dB','dC'].filter(op).length}/3${op('rug')?' · đã tìm thấy lối xuống hầm':''}</p>`})}
   function winScreen(){if(ERL.id===2)return winScreen2();const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;Object.values(CH).forEach(c=>c.joy=1);ERS.fx.win();
-    const ps=players();const best=LS.get('erbest',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest',best)}
-    openModal({cls:'erwin',html:`<div class="erframe"><img class="erfr" src="assets/er-u-khung.png" alt=""><div class="erfrin">${ps.map(u=>{const c=chOf(u);return c?`<img src="assets/${ERL.sp}-${c[0]}-3.png" alt="">`:''}).join('')}</div></div><h2>🎉 Thoát khỏi tiệm rồi!</h2><p>Cả đội tìm ra công thức bánh bí mật của Bà Sáu sau <b>${used} phút</b>, dùng ${hn} gợi ý.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,
+    const ps=players(),bon=erBonus(Object.assign({id},g),ps,S);const best=LS.get('erbest',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest',best)}
+    openModal({cls:'erwin',html:`<div class="erframe"><img class="erfr" src="assets/er-u-khung.png" alt=""><div class="erfrin">${ps.map(u=>{const c=chOf(u);return c?`<img src="assets/${ERL.sp}-${c[0]}-3.png" alt="">`:''}).join('')}</div></div><h2>🎉 Thoát khỏi tiệm rồi!</h2><p>Cả đội tìm ra công thức bánh bí mật của Bà Sáu sau <b>${used} phút</b>, dùng ${hn} gợi ý.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,
       bind:m=>m.querySelector('#erend').onclick=close});if(g.st!=='end'&&!loc)API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{});if(loc)lgPut(id,{st:'end'})}
   function loseScreen(){if(ERL.id===2)return loseScreen2();ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er-u-ba.png" alt="" style="width:110px"><h2>⏰ Hết giờ rồi!</h2><p>Bà Sáu đã về và mở cửa cho cả đội. Lần sau nhanh hơn nhé, công thức vẫn đang chờ!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   // ===== Các chỗ trong từng phòng =====
@@ -3290,8 +3315,8 @@ async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.re
   function showMap2(){const ps=players(),kn=[1,op('dA'),op('dB'),op('dC'),op('lad')];openModal({html:`<div class="ermh">🗺️ Sơ đồ căn cứ</div><div class="ermp2">${ER_R.map((R,i)=>`<div class="ermr ${i===myRoom()?'cur':''}"><b>${kn[i]?R.n:'???'}</b><span>${ps.filter(u=>(u===me?myU():uState(u)).r===i).map(u=>{const c=chOf(u);return c?`<img src="assets/${ERL.sp}-${c[0]}-0.png" alt="">`:''}).join('')}</span></div>`).join('')}</div>
     <p class="ermp">Đã mở ${kn.filter(Boolean).length-1}/4 lối đi${S.loc.ct&&String(S.loc.ct).startsWith('b:')?' · 📜 đã có công thức':''}${String(S.loc.thuoc).startsWith('b:')?' · 🧪 đã có lọ thuốc':''}</p>`})}
   function winScreen2(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;Object.values(CH).forEach(c=>c.joy=1);ERS.fx.win();
-    const ps=players();const best=LS.get(ERL.best,{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set(ERL.best,best)}
-    openModal({cls:'erwin',html:`<div class="erframe"><img class="erfr" src="assets/er2-u-khung.png" alt=""><div class="erfrin">${ps.map(u=>{const c=chOf(u);return c?`<img src="assets/er2-${c[0]}-3.png" alt="">`:''}).join('')}</div></div><img class="erballoon" src="assets/er2-u-khinh.png" alt=""><h2>🎉 Nhiệm vụ hoàn thành!</h2><p>Cả đội mang bản công thức và lọ thuốc mẫu về cho thám tử Nhím Mũ Nâu sau <b>${used} phút</b>, dùng ${hn} gợi ý. Khinh khí cầu của Thủ Lĩnh vừa bay ngang trời đêm, nhưng muộn mất rồi!</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,
+    const ps=players(),bon=erBonus(Object.assign({id},g),ps,S);const best=LS.get(ERL.best,{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set(ERL.best,best)}
+    openModal({cls:'erwin',html:`<div class="erframe"><img class="erfr" src="assets/er2-u-khung.png" alt=""><div class="erfrin">${ps.map(u=>{const c=chOf(u);return c?`<img src="assets/er2-${c[0]}-3.png" alt="">`:''}).join('')}</div></div><img class="erballoon" src="assets/er2-u-khinh.png" alt=""><h2>🎉 Nhiệm vụ hoàn thành!</h2><p>Cả đội mang bản công thức và lọ thuốc mẫu về cho thám tử Nhím Mũ Nâu sau <b>${used} phút</b>, dùng ${hn} gợi ý. Khinh khí cầu của Thủ Lĩnh vừa bay ngang trời đêm, nhưng muộn mất rồi!</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,
       bind:m=>m.querySelector('#erend').onclick=close});if(g.st!=='end'&&!loc)API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{});if(loc)lgPut(id,{st:'end'})}
   function loseScreen2(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er2-u-ao.png" alt="" style="width:110px"><h2>⏰ Hội đã về!</h2><p>Cả đội kịp trốn qua cửa sổ, nhưng tay trắng. Lần sau thử lại nhé, Làng Kẹo đang chờ!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   // đồng bộ online
@@ -3386,21 +3411,21 @@ function er3State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).
     case'pl':if(S.loc[e.i]===bag(u)&&S.pet[e.s]==null){S.pet[e.s]=e.i;S.loc[e.i]='x'}break;
     case'dk':S.dk[e.r]=!S.dk[e.r];break;
     case'lv':S.lvT[e.r]=e.t;{const T=[0,1,2].map(r=>S.lvT[r]);if(T.every(x=>x!=null)&&Math.max(...T)-Math.min(...T)<=W)S.op.gai=1}break;
-    case'ht':S.hints.push({u,t:e.t,n:e.n});break}S.last=e});
+    case'ht':S.hints.push({u,t:e.t,n:e.n,b:e.b?1:0});break}S.last=e});
   S.W=W;return S}
-function er3Hint(S){const has=k=>String(S.loc[k]).startsWith('b:'),op=s=>!!S.op[s],L=[
-  [!op('dA'),'Ba chiếc mũ trên móc áo không chỉ để đội đâu. Rễ cây ở cửa trong có một ổ khoá nhỏ.'],
-  [!op('dB'),'Cửa từ xưởng sang thư viện có ổ khoá hình ngôi sao.'],
-  [!op('tbl'),'Sáu bạn thú phải ngồi đúng ghế. Thư mời trong tủ kính chỉ là một phần. Phần còn lại viết bằng mực phát sáng, chỉ hiện khi tắt đèn, ở hai phòng khác nhau.'],
-  [!op('sh'),'Tắt đèn phòng khách rồi nhìn mảng tường trống cạnh lò sưởi. Tìm đúng món đồ, đặt lên đế xoay, xoay và lật cho bóng trùng khít hình phát sáng.'],
-  [!op('pip'),'Nước phải chảy từ thùng gỗ tới chậu, và phải đi qua cả 3 ô có hoa.'],
-  [!op('sill'),'Tắt đèn xưởng: các nụ hoa sẽ sáng lần lượt. Tưới đúng thứ tự bằng thuốc cùng màu. Cách pha thuốc nằm trong một cuốn sổ ở thư viện.'],
-  [!op('mel'),'Chim gỗ chỉ thức dậy khi nghe tiếng còi. Chấm sáng càng cao là nốt càng cao. Nấm to kêu trầm, nấm nhỏ kêu cao.'],
-  [!op('sld'),'Bức tranh trượt cạnh kệ sách giấu một thứ phía sau.'],
-  [!op('gai'),'Ba gốc rễ ở ba phòng nối với nhau. Phải kéo cả ba gần như cùng một lúc.'],
-  [!op('mir'),'Trên đài có một giá gương còn trống. Ánh trăng phải chạm tới viên pha lê.'],
+function er3Hint(S,P){const has=k=>String(S.loc[k]).startsWith('b:'),op=s=>!!S.op[s],PN={1:'cam',3:'xanh lá',6:'tím'},L=[
+  [!op('dA'),'Ba chiếc mũ trên móc áo không chỉ để đội đâu. Rễ cây ở cửa trong có một ổ khoá nhỏ.','Chạm vào từng chiếc mũ trên móc áo, có chiếc giấu chìa khoá chiếc lá. Chọn chìa trong túi rồi chạm vào ổ khoá trên rễ cây.'],
+  [!op('dB'),'Cửa từ xưởng sang thư viện có ổ khoá hình ngôi sao.','Chìa khoá ngôi sao cũng nằm trong một chiếc mũ trên móc áo. Chọn nó trong túi rồi chạm vào cửa xưởng sang thư viện.'],
+  [!op('tbl'),'Sáu bạn thú phải ngồi đúng ghế. Thư mời trong tủ kính chỉ là một phần. Phần còn lại viết bằng mực phát sáng, chỉ hiện khi tắt đèn, ở hai phòng khác nhau.',`Cách xếp đúng: ${P.seat.map((a,i)=>'ghế '+ER3_CC[i][0]+': '+ER3_AN[a][0]).join(', ')}.`],
+  [!op('sh'),'Tắt đèn phòng khách rồi nhìn mảng tường trống cạnh lò sưởi. Tìm đúng món đồ, đặt lên đế xoay, xoay và lật cho bóng trùng khít hình phát sáng.',`Món đồ cần đặt lên đế xoay là ${ERI3[P.shI][0].toLowerCase()}. Cần ${P.shF?'lật ngang 1 lần':'giữ nguyên, không lật'} và xoay nghiêng ${P.shR*45} độ so với lúc đầu. Nhớ tắt đèn phòng khách.`],
+  [!op('pip'),'Nước phải chảy từ thùng gỗ tới chậu, và phải đi qua cả 3 ô có hoa.','Chạm vào ống để xoay. Mẹo: lần ngược từ chậu về thùng gỗ, ô có hoa nào chưa có nước thì nối ống vòng qua nó trước.'],
+  [!op('sill'),'Tắt đèn xưởng: các nụ hoa sẽ sáng lần lượt. Tưới đúng thứ tự bằng thuốc cùng màu. Cách pha thuốc nằm trong một cuốn sổ ở thư viện.',`Pha thuốc (đỏ-vàng-xanh lam): ${['cam','luc','tim'].map(k=>PN[ER3_POT[k]]+' = '+P.mix[k].join('-')+' giọt').join('; ')}. Tưới nụ theo thứ tự: ${P.sq.map(p=>PN[p]).join(', ')}, khi đèn xưởng đã tắt.`],
+  [!op('mel'),'Chim gỗ chỉ thức dậy khi nghe tiếng còi. Chấm sáng càng cao là nốt càng cao. Nấm to kêu trầm, nấm nhỏ kêu cao.',`Dùng dùi gõ đàn nấm theo thứ tự (đếm từ trái sang, nấm 1 to nhất): ${P.mel.map(k=>k+1).join(' - ')}.`],
+  [!op('sld'),'Bức tranh trượt cạnh kệ sách giấu một thứ phía sau.','Chạm vào mảnh nằm cạnh ô trống để trượt nó vào. Xếp lại cho đúng bức tranh, bắt đầu từ hàng trên cùng.'],
+  [!op('gai'),'Ba gốc rễ ở ba phòng nối với nhau. Phải kéo cả ba gần như cùng một lúc.','Mỗi người đứng cạnh một gốc rễ ở một phòng, đếm 3 2 1 qua bộ đàm rồi cùng kéo. Chơi 2 người thì kéo thật nhanh nối nhau.'],
+  [!op('mir'),'Trên đài có một giá gương còn trống. Ánh trăng phải chạm tới viên pha lê.','Đặt gương cầm tay vào giá gương còn trống, rồi chạm vào từng gương để xoay cho tia trăng đi tới viên pha lê.'],
   [Object.keys(S.pet).length<7,'Màu đầu tiên của cầu vồng nằm ở ô gần mặt trăng nhất, rồi đi theo chiều kim đồng hồ.'],
-  [true,'Cả đội cùng lên đài, đặt Hạt Giống Cầu Vồng vào giữa bông hoa.']];return L.find(x=>x[0])[1]}
+  [true,'Cả đội cùng lên đài, đặt Hạt Giống Cầu Vồng vào giữa bông hoa.']];return erPickH(L,S)}
 function er3Guide(){return`<div class="ergdh"><img src="assets/er3-u-ba.png" alt=""><div><b>Phòng chuẩn bị · Màn 3</b><small>Đọc kỹ bảng này trước khi vào nhà cây nhé</small></div></div>
   <h3>🌳 Câu chuyện</h3><p><b>Kì Lân</b>, <b>Bươm Bướm</b> và <b>Rùa</b> được <b>Bà Tiên Nấm</b> mời tới chơi ngôi nhà trên cây cổ thụ. Bà vừa ra ngoài hái nấm thì gió thổi sập hết cửa. Đêm nay trăng tròn: nếu <b>Hạt Giống Cầu Vồng</b> không được đặt về bông hoa trên đài ngắm sao trước khi trăng lên đỉnh, cả khu rừng sẽ mất hết màu sắc.</p>
   <h3>🎯 Mục tiêu</h3><p>Trong <b>60 phút</b>: tìm đủ <b>7 cánh hoa cầu vồng</b> và Hạt Giống, rồi cả đội cùng lên đài ngắm sao.</p>
@@ -3470,7 +3495,7 @@ async function openEr3(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     return h}
   function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER3_R[r];
     st().querySelector('.erbg').style.backgroundImage=`url(assets/er3-${R.w[w]}.jpg)`;v.querySelector('#errn').textContent=R.n+(R.w.length>1?` · ${'①②③④'[w]}`:'');
-    v.querySelector('#erhn').textContent=players().length<2?'🚫':3-S.hints.length;
+    v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
     const dk=dark(r),dkEl=st().querySelector('.er3dk');dkEl.className='er3dk'+(dk?' on':'')+` w${r}${w}`;
     st().querySelector('.er3fx').innerHTML=fxHtml(r,w);st().querySelector('.er3gl').innerHTML=glowHtml(r,w);
     st().querySelector('.erhs').innerHTML=ER3_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+(r===3?`<button class="er3down" data-h="down">⬇ Xuống thư viện</button>`:'');
@@ -3599,14 +3624,12 @@ async function openEr3(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
   function examine(k){const T={dom:'Một chú đom đóm nhỏ, sáng dịu trong hũ.',lo:'Lọ thuỷ tinh rỗng, vừa đựng một ít thuốc.',coi:'Thổi vào nghe như tiếng chim hót.',bua:'Đầu dùi mềm như cây nấm.',guong:'Mặt gương sáng bóng, vừa với một cái giá.',hat:'Hạt giống lấp lánh đủ bảy màu.',tuoi:'Bình tưới nhỏ xinh, trống không.'};
     openModal({html:`<div class="ermh">${ERI3[k][0]}</div><div class="ermap">${im(k,'big')}${T[k]?`<p>${T[k]}</p>`:''}</div>`})}
   // gợi ý
-  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er3-u-ba.png" alt=""><div><b>Bà Tiên Nấm gọi${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>Gợi ý ${S.hints.findIndex(h=>h.n===n)+1}/3</small></div></div><div class="erpaper">${esc(n)}</div>`})}
-  function askHint(){if(S.win)return;if(players().length<2)return bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);const left=3-S.hints.length;if(left<=0)return bubble('Cả đội đã dùng hết 3 gợi ý rồi');
-    openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er3-u-ba.png" alt=""><div><b>Gọi Bà Tiên Nấm qua vỏ ốc?</b><small>Cả đội còn ${left} gợi ý</small></div></div><p class="ermp">Bà sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.</p><button class="btn w" id="erhok">🐚 Gọi Bà (dùng 1 gợi ý)</button>`,
-      bind:m=>m.querySelector('#erhok').onclick=()=>{const n=er3Hint(S);ev('ht',{n});seenHints=S.hints.length;showHint(n,me)}})}
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er3-u-ba.png" alt=""><div><b>Bà Tiên Nấm gọi${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>${erHLab(S,n)}</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){erAsk(S,{id,title:gTitle(Object.assign({id},g)),solo:players().length<2,img:'er3-u-ba.png',head:'Gọi Bà Tiên Nấm qua vỏ ốc?',desc:'Bà sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.',btn:'🐚 Gọi Bà',hint:()=>er3Hint(S,P),ev,open:openModal,bubble,show:n=>{seenHints=S.hints.length;showHint(n,me)}})}
   function peekPick(){if(S.win)return;const O=players().filter(u=>u!==me);if(!O.length)return bubble('Chơi một mình thì không có ai để ngó');
     openModal({html:`<div class="ermh">👀 Bạn bè đang nhìn gì?</div>${O.map(u=>{const x=uState(u),R=ER3_R[x.r||0];return`<div class="er3pk"><b>${esc(nameOf(u))}</b><small>${R.n}</small><div class="er3pv" style="background-image:url(assets/er3-${R.w[x.w||0]}.jpg)"><div class="er3dk ${dark(x.r||0)?'on':''} w${x.r||0}${x.w||0}"></div></div></div>`}).join('')}<p class="ermp">Chỉ xem được thôi, không chạm vào được.</p>`})}
-  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),best=LS.get('erbest3',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest3',best)}
-    openModal({cls:'erwin er3win',html:`<div class="er3wf"><img class="nu" src="assets/er3-o-nu.png" alt="">${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div><h2>🌈 Cả khu rừng bừng sáng!</h2><p>Hạt Giống Cầu Vồng đã về đúng chỗ sau <b>${used} phút</b>, dùng ${hn} gợi ý. Cánh cửa phép mở ra, Bà Tiên Nấm về tới và mời cả đội ăn bánh nấm.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
+  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),bon=erBonus(Object.assign({id},g),ps,S),best=LS.get('erbest3',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest3',best)}
+    openModal({cls:'erwin er3win',html:`<div class="er3wf"><img class="nu" src="assets/er3-o-nu.png" alt="">${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div><h2>🌈 Cả khu rừng bừng sáng!</h2><p>Hạt Giống Cầu Vồng đã về đúng chỗ sau <b>${used} phút</b>, dùng ${hn} gợi ý. Cánh cửa phép mở ra, Bà Tiên Nấm về tới và mời cả đội ăn bánh nấm.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
     if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er3-u-ba.png" alt="" style="width:110px"><h2>🌕 Trăng đã lên đỉnh!</h2><p>Khu rừng tạm hoá xám. Bà Tiên Nấm về mở cửa, xoa đầu cả đội: lần sau mình thử lại nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er3State(g,P);
@@ -3692,21 +3715,21 @@ function er4State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).
         else if(e.s==='dC'&&e.i==='bxe'&&S.op.dB){S.loc[e.i]='x';door('dC',e.t)}
         else if(e.s==='lo'&&/^da/.test(e.i)&&S.op.dC){S.loc[e.i]='x';S.fuel++;if(S.fuel>=4)S.op.fuel=1}}break;
     case'gp':{const k=+e.p;if(S.loc[e.i]===bag(u)&&!S.happy[k]&&P.lost[k]===e.i){S.loc[e.i]='x';S.happy[k]=1;S.loc['da'+(k+1)]=bag(u)}}break;
-    case'ht':S.hints.push({u,t:e.t,n:e.n});break}S.last=e});
+    case'ht':S.hints.push({u,t:e.t,n:e.n,b:e.b?1:0});break}S.last=e});
   S.stage=S.op.dC?3:S.op.dB?2:S.op.dA?1:0;return S}
-function er4Hint(S,P){const op=s=>!!S.op[s],L=[
-  [!op('dA'),'Mỗi người đeo kính của mình rồi nhìn bảng ghim vé. Mỗi màu kính thấy vài lỗ khác nhau. Gộp lại, đục đúng các lỗ ấy lên vé trắng, rồi nhét vé vào hộp đồng cạnh cửa.'],
-  [!op('mem'),'Hộp gỗ có ngôi sao trên bàn toa ăn là trò lật thẻ tìm cặp.'],
-  [!op('tg'),'Bảng xanh ở toa ăn: chọn một mảnh gỗ, xoay cho đúng hướng rồi chạm vào ô cùng hình.'],
-  [!op('df'),'Bánh kem trên quầy giấu một tấm bưu thiếp. So nó với bức tranh treo trên giường ở toa giường nằm: có 5 chỗ khác nhau.'],
-  [!op('dB'),'Cửa cuối toa ăn có 3 chỗ lõm tròn, vừa với 3 huy hiệu.'],
-  [!op('sok'),'Đẩy cả ba vali vào các ô đánh dấu trên sàn toa hành lý thì lồng thư sẽ mở.'],
-  [!op('cw'),'Ô chữ hỏi những gì cả đội đã thấy ngoài cửa sổ ở các ga. Gõ không dấu cũng được.'],
+function er4Hint(S,P){const op=s=>!!S.op[s],hr=r=>{const c=[0,1,2,3].filter(c=>P.ph>>(r*4+c)&1).map(c=>c+1);return'hàng '+(r+1)+': '+(c.length?'chấm '+c.join(', '):'không có')},pc=v=>Math.round((1000-v)/10),L=[
+  [!op('dA'),'Mỗi người đeo kính của mình rồi nhìn bảng ghim vé. Mỗi màu kính thấy vài lỗ khác nhau. Gộp lại, đục đúng các lỗ ấy lên vé trắng, rồi nhét vé vào hộp đồng cạnh cửa.',`Vé có 3 hàng, mỗi hàng 4 chấm, đếm từ trái sang. Cần bấm: ${[0,1,2].map(hr).join('; ')}. Bấm xong thì nhét vé vào hộp đồng.`],
+  [!op('mem'),'Hộp gỗ có ngôi sao trên bàn toa ăn là trò lật thẻ tìm cặp.','Lật hai thẻ một lượt. Nhớ vị trí từng hình rồi kể cho nhau, mở đủ 8 cặp là hộp mở.'],
+  [!op('tg'),'Bảng xanh ở toa ăn: chọn một mảnh gỗ, xoay cho đúng hướng rồi chạm vào ô cùng hình.','Mỗi mảnh gỗ có một chỗ đúng trên bảng. Bắt đầu với 2 mảnh tam giác to nhất, xoay tới khi cạnh mảnh khớp với đường viền ô rồi mới đặt.'],
+  [!op('df'),'Bánh kem trên quầy giấu một tấm bưu thiếp. So nó với bức tranh treo trên giường ở toa giường nằm: có 5 chỗ khác nhau.','Chạm vào từng chỗ khác trên bưu thiếp. Để ý màu sắc, số lượng và những đồ vật nhỏ ở góc tranh.'],
+  [!op('dB'),'Cửa cuối toa ăn có 3 chỗ lõm tròn, vừa với 3 huy hiệu.','Mỗi câu đố ở toa ăn và toa giường nằm cho một huy hiệu. Gom đủ 3 cái, rồi chọn từng huy hiệu trong túi và chạm vào cửa.'],
+  [!op('sok'),'Đẩy cả ba vali vào các ô đánh dấu trên sàn toa hành lý thì lồng thư sẽ mở.','Vali chỉ đẩy được, không kéo được. Đừng đẩy vali sát vào góc tường vì sẽ kẹt. Kẹt rồi thì bấm ↶ Lùi lại.'],
+  [!op('cw'),'Ô chữ hỏi những gì cả đội đã thấy ngoài cửa sổ ở các ga. Gõ không dấu cũng được.',`Đáp án ô chữ: ${P.cw.map((i,k)=>(k+1)+'. '+ER4_CW[i][0]).join(', ')}.`],
   [!op('dC'),'Cửa sắt cần chìa có bánh lái, giấu sau bảng ô chữ.'],
-  [S.loc.da4==='c','Cửa tròn sát sàn ở toa giường nằm dẫn vào đường hầm tối. Cần đèn pin, và nên có một người cầm bản đồ chỉ đường qua bộ đàm.'],
-  [Object.keys(S.happy).length<3,'Mỗi hành khách làm mất một món. Tìm trong giỏ đồ thất lạc ở toa hành lý, rồi đối chiếu với từng lời họ tả.'],
-  [S.fuel<4,'Lò đầu máy cần đủ 4 viên Đá Sao: 3 viên từ hành khách, 1 viên ở cuối đường hầm.'],
-  [true,'Đồng hồ đầu máy không có vạch số. Mỗi màu kính thấy một vạch khác nhau: giới hạn tốc độ, khúc cua và chỗ dừng. Cả đội cùng nhắc người lái.']];return L.find(x=>x[0])[1]}
+  [S.loc.da4==='c','Cửa tròn sát sàn ở toa giường nằm dẫn vào đường hầm tối. Cần đèn pin, và nên có một người cầm bản đồ chỉ đường qua bộ đàm.','Người vào hầm cầm đèn pin. Người cầm bản đồ nhìn vị trí bạn rồi đọc từng bước rẽ trái, phải qua bộ đàm.'],
+  [Object.keys(S.happy).length<3,'Mỗi hành khách làm mất một món. Tìm trong giỏ đồ thất lạc ở toa hành lý, rồi đối chiếu với từng lời họ tả.',`Đồ cần trả: ${P.lost.map((k,i)=>ER4_K[i][0]+': '+ERI4[k][0].toLowerCase()).join('; ')}.`],
+  [S.fuel<4,'Lò đầu máy cần đủ 4 viên Đá Sao: 3 viên từ hành khách, 1 viên ở cuối đường hầm.','Chọn từng viên Đá Sao trong túi rồi chạm vào lò ở đầu máy. Viên thứ tư nằm ở cuối đường hầm dưới toa giường nằm.'],
+  [true,'Đồng hồ đầu máy không có vạch số. Mỗi màu kính thấy một vạch khác nhau: giới hạn tốc độ, khúc cua và chỗ dừng. Cả đội cùng nhắc người lái.',`Kim tốc độ không được vượt ${P.lim}/10 vòng khi vào khúc cua, tức lúc đồng hồ quãng đường đi được khoảng ${pc(P.c0)}% đến ${pc(P.c1)}%. Dừng hẳn tàu khi đã đi được khoảng ${pc(P.st)}%. Mẹo: chạy Ga 1, nhả ga trước khúc cua và phanh sớm.`]];return erPickH(L,S)}
 function er4Guide(){return`<div class="ergdh"><img src="assets/er4-u-cu.png" alt=""><div><b>Phòng chuẩn bị · Màn 4</b><small>Đọc kỹ bảng này trước khi lên tàu nhé</small></div></div>
   <h3>🚂 Câu chuyện</h3><p><b>Rùa</b>, <b>Bươm Bướm</b> và <b>Kì Lân</b> có vé đi <b>Chuyến Tàu Ngân Hà</b> tới <b>Lễ Hội Sao Băng</b>. Giữa đêm cả ba tỉnh dậy thì thấy tàu chạy một mình: <b>Bác Cú Mèo</b> soát vé bị kẹt ở toa cuối, chỉ nói được qua loa tàu.</p>
   <h3>🎯 Mục tiêu</h3><p>Trong <b>60 phút</b>, đưa tàu qua từng ga, nạp đủ <b>Đá Sao</b> cho lò, rồi tự lái tàu dừng đúng sân ga lễ hội.</p>
@@ -3769,7 +3792,7 @@ async function openEr4(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
   function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER4_R[r];
     const bgk=r===0&&w===0&&op('dA')?'d1':r===2&&w===2&&op('dC')?'d2':R.w[w];
     st().querySelector('.erbg').style.backgroundImage=`url(assets/er4-${bgk}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②③④'[w]}`;
-    v.querySelector('#erhn').textContent=players().length<2?'🚫':3-S.hints.length;
+    v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
     st().querySelector('.er4win').innerHTML=winHtml(r,w);st().querySelector('.er3fx').innerHTML=fxHtml(r,w);
     const wo=worn(),tn=st().querySelector('.er4tint');tn.style.background=wo?ER4_GL[wo][1]:'transparent';tn.classList.toggle('on',!!wo);
     st().querySelector('.erhs').innerHTML=ER4_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+ER4_K.map((k,i)=>k[2]===r&&k[3]===w&&kHere(i)?`<div class="erh" data-h="k${i}" style="left:${i===1?70:3}%;top:${i===2?60:53}%;width:27%;height:23%"></div>`:'').join('')+(r>0?`<button class="er3down" data-h="back">⬅ Về ${ER4_R[r-1].n.toLowerCase()}</button>`:'');
@@ -3913,14 +3936,12 @@ async function openEr4(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     const T={ve:'Tấm vé tàu trắng, chưa bấm lỗ nào'+(S.ve?' (đã bấm vài lỗ)':'')+'. Cần kìm bấm vé.',kbm:'Kìm bấm lỗ vé của Bác Cú Mèo.',den:'Đèn pin sáng rõ.',bxe:'Chiếc chìa có đầu hình bánh lái tàu.',da1:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da2:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da3:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',da4:'Viên đá ấm áp, toả sáng như một ngôi sao nhỏ.',kr:'Kính tròn tròng đỏ.',kb:'Kính tròn tròng xanh dương.',kg:'Kính tròn tròng xanh lá.'};
     openModal({html:`<div class="ermh">${ERI4[k][0]}</div><div class="ermap">${im(k,'big')}${T[k]?`<p>${T[k]}</p>`:''}</div>`})}
   // gợi ý
-  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er4-u-cu.png" alt=""><div><b>Bác Cú Mèo nói qua loa${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>Gợi ý ${S.hints.findIndex(h=>h.n===n)+1}/3</small></div></div><div class="erpaper">${esc(n)}</div>`})}
-  function askHint(){if(S.win)return;if(players().length<2)return bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);const left=3-S.hints.length;if(left<=0)return bubble('Cả đội đã dùng hết 3 gợi ý rồi');
-    openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er4-u-cu.png" alt=""><div><b>Gọi Bác Cú Mèo qua loa tàu?</b><small>Cả đội còn ${left} gợi ý</small></div></div><p class="ermp">Bác sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.</p><button class="btn w" id="erhok">📢 Gọi Bác (dùng 1 gợi ý)</button>`,
-      bind:m=>m.querySelector('#erhok').onclick=()=>{const n=er4Hint(S,P);ev('ht',{n});seenHints=S.hints.length;showHint(n,me)}})}
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er4-u-cu.png" alt=""><div><b>Bác Cú Mèo nói qua loa${u&&u!==me?' cho '+esc(nameOf(u)):''}</b><small>${erHLab(S,n)}</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){erAsk(S,{id,title:gTitle(Object.assign({id},g)),solo:players().length<2,img:'er4-u-cu.png',head:'Gọi Bác Cú Mèo qua loa tàu?',desc:'Bác sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.',btn:'📢 Gọi Bác',hint:()=>er4Hint(S,P),ev,open:openModal,bubble,show:n=>{seenHints=S.hints.length;showHint(n,me)}})}
   function peekPick(){if(S.win)return;const O=players().filter(u=>u!==me);if(!O.length)return bubble('Chơi một mình thì không có ai để ngó');
     openModal({html:`<div class="ermh">👀 Bạn bè đang nhìn gì?</div>${O.map(u=>{const x=uState(u),R=ER4_R[x.r||0],w=x.w||0,k=(x.r||0)===0&&w===0&&op('dA')?'d1':(x.r||0)===2&&w===2&&op('dC')?'d2':R.w[w];return`<div class="er3pk"><b>${esc(nameOf(u))}</b><small>${Array.isArray(x.mz)?'Đang bò trong đường hầm':R.n}</small><div class="er3pv" style="background-image:url(assets/er4-${k}.jpg)"></div></div>`}).join('')}<p class="ermp">Chỉ xem được thôi, không chạm vào được.</p>`})}
-  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),best=LS.get('erbest4',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest4',best)}
-    openModal({cls:'erwin er3win',html:`<div class="er4wf"><img class="bg" src="assets/er4-g4.jpg" alt=""><div>${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div></div><h2>🌠 Tới Lễ Hội Sao Băng rồi!</h2><p>Cả đội lái tàu vào đúng sân ga sau <b>${used} phút</b>, dùng ${hn} gợi ý. Bác Cú Mèo được giải cứu, mời cả đội lên khán đài xem mưa sao băng.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div><p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
+  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),bon=erBonus(Object.assign({id},g),ps,S),best=LS.get('erbest4',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest4',best)}
+    openModal({cls:'erwin er3win',html:`<div class="er4wf"><img class="bg" src="assets/er4-g4.jpg" alt=""><div>${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div></div><h2>🌠 Tới Lễ Hội Sao Băng rồi!</h2><p>Cả đội lái tàu vào đúng sân ga sau <b>${used} phút</b>, dùng ${hn} gợi ý. Bác Cú Mèo được giải cứu, mời cả đội lên khán đài xem mưa sao băng.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
     if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er4-u-cu.png" alt="" style="width:110px"><h2>🌑 Lễ hội đã tàn mất rồi!</h2><p>Tàu hết Đá Sao, trôi chậm về xưởng. Bác Cú Mèo đưa cả đội về nhà: lần sau mình đi tiếp nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er4State(g,P);

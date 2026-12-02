@@ -1000,6 +1000,112 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er6fg{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:220px;margin:8px auto;background:#fff;border:2px solid #78350f}
 .er6fg button{aspect-ratio:1;border:1px dashed #cbd5e1;background:#fff;padding:0;position:relative}
 .er6fg button.on::after{content:'';position:absolute;inset:32%;border-radius:50%;background:#422006;animation:erin .2s ease-out}
+
+/* ===== Màn 7: Tàu Ngầm Sao Biển ===== */
+.er7lt{position:absolute;inset:0;pointer-events:none;transition:background-color .6s}
+.er7lt.er7dim{background-color:rgba(4,14,38,.5)}
+.er7lt.er7blk{background-color:rgba(0,0,0,.93)}
+.er7lt.er7tor{background:radial-gradient(ellipse 60% 52% at 50% 55%,rgba(255,244,200,.1),rgba(0,0,0,.12) 45%,rgba(0,0,0,.6) 75%,rgba(0,0,0,.9) 100%)}
+.er7wn,.er7po{position:absolute;border-radius:50%;overflow:hidden;pointer-events:none}
+.er7cr{position:absolute;width:12%;--s:1;transform:translate(-50%,-50%) scaleX(var(--s));animation:er7bob 3.2s ease-in-out infinite;filter:drop-shadow(0 1px 1px rgba(0,0,0,.4))}
+.er7cr.fl{--s:-1}
+.er7cr:nth-child(3n){animation-duration:4s}.er7cr:nth-child(3n+1){animation-delay:-1.3s}
+@keyframes er7bob{50%{transform:translate(-50%,-62%) scaleX(var(--s))}}
+.er7fi{position:absolute;left:0;top:18%;width:66%;transform:translateX(260%);animation:er7par 10.2s linear infinite}
+@keyframes er7par{0%{transform:translateX(260%)}16.6%{transform:translateX(-110%)}100%{transform:translateX(-110%)}}
+.er7gl{position:absolute;pointer-events:none;border-radius:12px;background:radial-gradient(ellipse,rgba(253,230,138,.55),rgba(253,230,138,0) 70%);animation:er6pul 1.8s ease-in-out infinite}
+.er7lp{position:absolute;width:4.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;background:radial-gradient(circle,#fff7cc,#fde047 45%,rgba(253,224,71,0) 72%);box-shadow:0 0 10px #fde047}
+.er7sw{position:absolute;border-radius:50%;overflow:hidden;pointer-events:none}
+.er7sw i{position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(134,239,172,.55),rgba(134,239,172,0) 25%,transparent 100%);animation:er7rot 3s linear infinite}
+@keyframes er7rot{to{transform:rotate(360deg)}}
+.er3o.er7co{width:8%;transform:translateX(-50%);animation:er6pop .35s ease-out}
+.er3o.er7gr{animation:er7rot 6s linear infinite}
+.er7hl{position:absolute;left:24%;top:7%;width:46%;height:22%;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse,rgba(186,230,253,.9),rgba(255,255,255,.4) 40%,rgba(255,255,255,0) 70%);animation:er6pul 1.6s ease-in-out infinite}
+.er7dr{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+/* cận cảnh cửa kính */
+.er7wz{position:relative;width:100%;max-width:380px;aspect-ratio:1.133;margin:6px auto;border-radius:50%;overflow:hidden;border:6px solid #b45309;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.er7wz .er7cr{width:12%}
+.er7pz{position:relative;width:70%;max-width:260px;aspect-ratio:1;margin:8px auto;border-radius:50%;overflow:hidden;border:10px solid #b45309;box-shadow:0 0 0 3px #78350f,0 6px 14px rgba(0,0,0,.4);background:radial-gradient(circle at 50% 40%,#1d4ed8,#0c2a6b 75%)}
+.er7pz .er7fi{top:28%;width:42%}
+/* bản đồ */
+.er7mp{position:relative;width:100%;max-width:400px;aspect-ratio:1.3;margin:6px auto;border-radius:8px;border:6px solid #8b5a2b;background:#f5e6c4 radial-gradient(ellipse at 30% 40%,#e9d3a4 0 18%,transparent 19%),#f5e6c4;box-shadow:inset 0 0 20px rgba(120,80,30,.35)}
+.er7mp svg{position:absolute;inset:0;width:100%;height:100%}
+.er7mp .rt{fill:none;stroke:#92400e;stroke-width:1.4;stroke-dasharray:3 2.5}
+.er7mp img{position:absolute;width:15%;transform:translate(-50%,-50%);filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.er7mp i{position:absolute;transform:translate(-50%,-50%);font-style:normal;font-size:20px;color:#92400e}
+/* khoá số */
+.er7dg{display:flex;gap:14px;justify-content:center;margin:10px 0}
+.er7dg div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.er7dg b{width:52px;height:60px;display:flex;align-items:center;justify-content:center;font-size:32px;background:#1f2937;color:#fde68a;border-radius:8px;border:3px solid #b45309}
+.er7dg button{width:52px;height:34px;border:0;border-radius:8px;background:#fde68a;color:#78350f;font-size:16px}
+/* ô chuỗi */
+.er7sq{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.er7sq i{width:58px;height:58px;border-radius:10px;border:3px dashed #b45309;background:#fffbeb center/cover;display:flex;align-items:center;justify-content:center}
+.er7sq i img{width:86%;animation:erin .2s ease-out}
+.er7sq.lm i.on{border-style:solid;border-radius:50%}
+.er7fb,.er7lb{display:flex;gap:8px;justify-content:center;margin:8px 0}
+.er7fb button{width:66px;height:58px;border-radius:12px;border:3px solid #0e7490;background:#cffafe;padding:4px}
+.er7fb button img{width:100%;height:100%;object-fit:contain}
+.er7lb button{width:66px;height:66px;border-radius:50%;border:3px solid #b45309;background:center/cover;box-shadow:0 2px 4px rgba(0,0,0,.3)}
+/* bảng dây cáp */
+.er7ut svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.er7ut line{stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 .6px .6px rgba(0,0,0,.5))}
+.er7ut circle{fill:#d4a24c;stroke:#78350f;stroke-width:1;cursor:grab}
+.er7ut circle.on{fill:#fde047;stroke-width:1.4}
+/* công tắc */
+.er7pw{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0;padding:12px 8px;background:linear-gradient(#64748b,#334155);border-radius:12px;border:4px solid #a16207}
+.er7pw button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:6px;color:#fff;font-size:11px}
+.er7pw i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#94a3b8,#1e293b);border:2px solid #0f172a;transition:background .3s,box-shadow .3s}
+.er7pw b{width:26px;height:40px;border-radius:6px;background:#0f172a;position:relative}
+.er7pw b::after{content:'';position:absolute;left:4px;right:4px;height:16px;bottom:4px;border-radius:4px;background:#e2e8f0;transition:bottom .25s}
+.er7pw .on i{background:radial-gradient(circle at 40% 35%,#fff7cc,#facc15 55%,#ca8a04);box-shadow:0 0 12px #fde047}
+.er7pw .on b::after{bottom:20px}
+/* kính tiềm vọng */
+.er7pv{position:relative;width:86%;max-width:340px;aspect-ratio:1;margin:8px auto;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 6px #1f2937,0 6px 16px rgba(0,0,0,.5)}
+.er7pi{position:absolute;inset:0;background-size:cover}
+.er7pi.outl{transition:transform .22s ease-in,opacity .22s;transform:translateX(-40%);opacity:0}
+.er7pi.outr{transition:transform .22s ease-in,opacity .22s;transform:translateX(40%);opacity:0}
+.er7pi.inr{animation:er7inr .26s ease-out}.er7pi.inl{animation:er7inl .26s ease-out}
+@keyframes er7inr{from{transform:translateX(40%);opacity:0}}
+@keyframes er7inl{from{transform:translateX(-40%);opacity:0}}
+.er7cmp{position:absolute;right:5%;bottom:5%;width:27%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fffbeb,#fde68a);border:3px solid #b45309;box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.er7cmp i{position:absolute;left:46%;top:10%;width:8%;height:80%;transition:transform .45s ease-in-out;background:linear-gradient(#dc2626 0 50%,#475569 50%);border-radius:4px}
+.er7cmp b{position:absolute;left:50%;top:-22%;transform:translateX(-50%);font-size:11px;color:#fff;text-shadow:0 1px 2px #000;display:none}
+/* sonar */
+.er7sn{position:relative;width:90%;max-width:340px;aspect-ratio:1;margin:8px auto;border-radius:50%;overflow:hidden;background:radial-gradient(circle,#14532d,#052e16 72%);border:8px solid #b45309}
+.er7sn .sw{position:absolute;inset:0;background:conic-gradient(from 0deg,rgba(134,239,172,.45),rgba(134,239,172,0) 22%,transparent);animation:er7rot 4s linear infinite}
+.er7sn .gd,.er7cs .gd{position:absolute;inset:14%;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,1fr)}
+.er7sn .gd span,.er7cs .gd span{border:.5px solid rgba(134,239,172,.35);display:flex;align-items:center;justify-content:center}
+.er7sn img{width:78%}
+.er7sn .rk{width:70%;height:62%;border-radius:45% 55% 40% 60%;background:radial-gradient(circle at 40% 35%,#374151,#030712);box-shadow:0 0 0 1px rgba(134,239,172,.4)}
+.er7sn .dk{font-size:16px}
+.er7cs{position:relative;width:76%;max-width:280px;aspect-ratio:1;margin:8px auto;border-radius:12px;background:#0f172a;border:6px solid #64748b}
+.er7cs .gd{inset:6%}
+.er7cs .sub{position:absolute;width:11%;aspect-ratio:1;border-radius:50%;background:#facc15;border:2px solid #fff;transform:translate(-50%,-50%);transition:left .3s ease-in-out,top .3s ease-in-out,background .2s;left:0;top:0;box-shadow:0 0 8px #facc15}
+.er7cs .gd .sub{position:absolute}
+.er7cs .sub.ok{background:#22c55e;box-shadow:0 0 14px #22c55e}
+.er7cs .sub.bad{background:#ef4444;box-shadow:0 0 14px #ef4444;animation:er7shk .3s 2}
+@keyframes er7shk{25%{margin-left:-3px}75%{margin-left:3px}}
+.er7pg{min-height:26px;margin:6px 0;padding:6px 8px;background:#0f172a;color:#86efac;border-radius:8px;font-size:18px;letter-spacing:2px;word-break:break-all;text-align:center}
+.er7ar{display:flex;gap:8px;justify-content:center;margin:6px 0}
+.er7ar button{width:56px;height:48px;border:0;border-radius:10px;background:#0e7490;color:#fff;font-size:24px}
+/* bể san hô */
+.er7ls{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);padding:7% 6.5% 6% 6.5%;box-sizing:border-box;gap:2.5%}
+.er7ls button{border:0;background:rgba(255,255,255,.08);border-radius:6px;padding:4%;display:flex;align-items:center;justify-content:center}
+.er7ls button img{width:88%;height:88%;object-fit:contain;animation:erin .18s ease-out}
+.er7ls button.fx{background:rgba(253,230,138,.28);box-shadow:inset 0 0 0 2px rgba(180,83,9,.7)}
+/* đoán mã màu */
+.er7mh{display:flex;flex-direction:column;gap:4px;margin:6px auto;max-width:260px;max-height:230px;overflow-y:auto}
+.er7mh div{display:flex;align-items:center;gap:6px;justify-content:center;background:#1f2937;padding:4px 8px;border-radius:8px}
+.er7mh div i{width:22px;height:22px;border-radius:50%;border:2px solid #0f172a}
+.er7mh span{display:grid;grid-template-columns:repeat(2,10px);gap:2px;margin-left:8px}
+.er7mh span b{width:10px;height:10px;border-radius:2px;background:#475569}
+.er7mh span b.bk{background:#020617;box-shadow:0 0 0 1px #94a3b8}
+.er7mh span b.wh{background:#f8fafc}
+.er7mg{display:flex;gap:10px;justify-content:center;margin:10px 0}
+.er7mg i{width:44px;height:44px;border-radius:50%;border:3px solid #b45309;background:#1f2937;transition:background .2s}
+.er7mc{display:flex;gap:10px;justify-content:center;margin:6px 0}
+.er7mc button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,.35)}
 </style>
 </head>
 <body>
@@ -2194,9 +2300,9 @@ function gxSave(){LS.set('gx',S.gx);LS.set('gxi',S.gxi);API.saveProfile({gxj:JSO
 function mergeGx(j,ji){let o={},oi={};try{o=JSON.parse(j||'{}')}catch(e){}try{oi=JSON.parse(ji||'{}')}catch(e){}let add=0;for(const k in o)if(S.gx[k]==null){S.gx[k]=+o[k]||0;add++}for(const k in oi)if(!S.gxi[k])S.gxi[k]=oi[k];LS.set('gx',S.gx);LS.set('gxi',S.gxi);if(Object.keys(S.gx).length>Object.keys(o).length)gxSave();return add>0}
 function gxAdd(k,v,ti,t){if(S.gx[k]!=null)return false;S.gx[k]=v;S.gxi[k]=[ti||'',t||Date.now()];gxSave();try{pushId()}catch(e){}return true}
 // cộng bù điểm thưởng cho các ván Escape Room đã thắng trước khi có tính năng này
-function erBackfill(L){const prev=ERL&&ERL.id;for(const g of L){try{if(!g||g.type!=='er'||!g.id||(S.gx['er:'+g.id]!=null&&S.gx['erw:'+g.id]!=null))continue;const ps=g.pl||[g.by];if(!ps.includes(NET.uid))continue;const lv=g.lv||1;let s;if(lv===6)s=er6State(g,er6Params(g.sd||1));else if(lv===5)s=er5State(g,er5Params(g.sd||1));else if(lv===4)s=er4State(g,er4Params(g.sd||1));else if(lv===3)s=er3State(g,er3Params(g.sd||1));else{erUse(lv);s=erState(g)}if(s&&s.win)erBonus(g,ps,s)}catch(e){}}if(prev)erUse(prev);
+function erBackfill(L){const prev=ERL&&ERL.id;for(const g of L){try{if(!g||g.type!=='er'||!g.id||(S.gx['er:'+g.id]!=null&&S.gx['erw:'+g.id]!=null))continue;const ps=g.pl||[g.by];if(!ps.includes(NET.uid))continue;const lv=g.lv||1;let s;if(lv===7)s=er7State(g,er7Params(g.sd||1));else if(lv===6)s=er6State(g,er6Params(g.sd||1));else if(lv===5)s=er5State(g,er5Params(g.sd||1));else if(lv===4)s=er4State(g,er4Params(g.sd||1));else if(lv===3)s=er3State(g,er3Params(g.sd||1));else{erUse(lv);s=erState(g)}if(s&&s.win)erBonus(g,ps,s)}catch(e){}}if(prev)erUse(prev);
   // ván cũ đã bị xoá khỏi máy chủ: dựa vào kỷ lục lưu trên máy, mỗi màn đã thắng được tính 1 ván
-  ['erbest','erbest2','erbest3','erbest4','erbest5','erbest6'].forEach((bk,i)=>{const lv=i+1,b=LS.get(bk,{}),ti='Escape Room · Màn '+lv;if(!b||b.t==null||S.gx['erb:'+lv]!=null)return;if(Object.keys(S.gx).some(k=>k.startsWith('erw:')&&(S.gxi[k]||[])[0]===ti))return;gxAdd('erb:'+lv,500+500*Math.max(0,3-Math.min(3,+b.h||0)),ti+' (ván cũ)')})}
+  ['erbest','erbest2','erbest3','erbest4','erbest5','erbest6','erbest7'].forEach((bk,i)=>{const lv=i+1,b=LS.get(bk,{}),ti='Escape Room · Màn '+lv;if(!b||b.t==null||S.gx['erb:'+lv]!=null)return;if(Object.keys(S.gx).some(k=>k.startsWith('erw:')&&(S.gxi[k]||[])[0]===ti))return;gxAdd('erb:'+lv,500+500*Math.max(0,3-Math.min(3,+b.h||0)),ti+' (ván cũ)')})}
 function openPts(){const sh=document.createElement('div');sh.className='sheet';document.body.appendChild(sh);const wins=Object.keys(S.gw||{}).length,E=Object.entries(S.gx||{}).filter(([k,v])=>v).map(([k,v])=>{const i=S.gxi[k]||[];return{v,n:(k.startsWith('erh:')?'Mua 1 gợi ý · ':k.startsWith('erw:')||k.startsWith('erb:')?'Thắng · ':'Gợi ý chưa dùng · ')+(i[0]||'Escape Room'),t:i[1]||0}}).sort((a,b)=>b.t-a.t);
   sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">⭐ Điểm của bạn: ${myPts().toLocaleString('vi')}</h2><button class="ib" id="x">${I.x}</button></div><p class="mut" style="margin:4px 0 10px">Mỗi người có điểm riêng. Thắng các trò chơi thường: +${PTS} điểm mỗi ván. Thắng Escape Room: +500 điểm, cộng thêm 500 điểm cho mỗi gợi ý chưa dùng (chơi 1 mình tính là còn đủ 3). Mua thêm 1 gợi ý: −${ER_HB} điểm.</p>
   <div class="gph"><div><span>🏆 ${wins} ván thắng trò chơi thường</span><b>+${(wins*PTS).toLocaleString('vi')}</b></div>${E.map(x=>`<div><span>${esc(x.n)}${x.t?`<small>${new Date(x.t).toLocaleString('vi',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</small>`:''}</span><b class="${x.v<0?'neg':''}">${x.v>0?'+':''}${x.v.toLocaleString('vi')}</b></div>`).join('')}</div></div>`;
@@ -2385,7 +2491,7 @@ function drawSet(){const e=$('#set');const M=(S.couple&&S.couple.members)||[],ow
   <div class="card"><h2>Về vị trí khi tắt app</h2><p class="mut" style="margin-top:0">Đây là ứng dụng web nên điện thoại chỉ cho gửi vị trí <b>khi app đang mở</b>. Mỗi lần mở app là vị trí mới được gửi ngay, và mọi người luôn thấy “cập nhật lúc nào”. Nút 🔔 để nhờ ai đó mở app cập nhật.</p>
     <p class="mut">Nếu muốn vị trí tự cập nhật cả khi đã tắt app, có thể bật thêm <b>Chia sẻ vị trí của Google Maps</b> (Android và iPhone) hoặc <b>Tìm (Find My)</b> nếu mọi người dùng iPhone.</p></div>
   <div class="card"><h2>Rời nhóm</h2><p class="mut" style="margin-top:0">Xoá vị trí của bạn khỏi máy chủ và rời khỏi nhóm này.</p><button class="btn red w" id="lv">Rời nhóm</button></div>
-  <p class="mut" style="text-align:center">Everything · phiên bản 126${DEMO?' · xem thử':''}</p>`;
+  <p class="mut" style="text-align:center">Everything · phiên bản 127${DEMO?' · xem thử':''}</p>`;
   if($('#lo'))$('#lo').onclick=logout;
   if($('#mkacc'))$('#mkacc').onclick=async ev=>{const u=normU($('#us').value),p=$('#pw').value;if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
     ev.target.disabled=true;try{await API.register(u,p);S.user=u;LS.set('user',u);await API.saveProfile({name:S.name,user:u,code:S.code});toast('Đã tạo tài khoản ✅');drawSet()}catch(er){ev.target.disabled=false;toast(errMsg(er),4500)}};
@@ -3167,6 +3273,7 @@ const ERS=(()=>{let ac=null,sfx=null,mus=null,noiseB=null,musOn=false,timer=0,ne
     cay:{bpm:64,ch:[[41,[57,60,65]],[38,[57,62,65]],[46,[58,62,65]],[48,[55,60,64]]],sc:[72,74,77,79,81,84]},
     tranh:{bpm:66,ch:[[43,[55,59,62]],[40,[55,59,64]],[36,[55,60,64]],[38,[54,57,62]]],sc:[71,74,76,79,81,83]},// Son trưởng: bảo tàng đêm trăng
     xuong:{bpm:92,ch:[[48,[60,64,67]],[53,[57,60,65]],[50,[57,62,65]],[43,[55,59,62]]],sc:[72,74,76,77,79,84]},// Đô trưởng: xưởng vui nhộn
+    bien:{bpm:72,ch:[[45,[57,60,64]],[41,[57,60,65]],[43,[55,59,62]],[40,[55,59,64]]],sc:[69,72,74,76,79,81]},// La thứ: biển sâu êm
     tau:{bpm:84,ch:[[38,[57,62,66]],[45,[57,61,64]],[47,[59,62,66]],[43,[55,59,62]]],sc:[74,76,78,81,83,86]}// Fa trưởng: rừng đêm thần tiên
   };
   let rnd=1;const R=()=>(rnd=(rnd*16807)%2147483647)/2147483647;
@@ -3189,7 +3296,7 @@ const ER_NOTE=[523,659,784,587,698];
 // tạo ván
 const erLocked=()=>{if(Date.now()>=ER_OPEN)return false;const m=Math.ceil((ER_OPEN-Date.now())/60000);toast('🔒 Escape Room mở lúc 22:00 tối nay (còn '+(m>=60?Math.floor(m/60)+' giờ '+(m%60)+' phút':m+' phút')+')');return true};
 let ER_NEWLV=0;
-function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3'],[4,'🚂','Chuyến Tàu Ngân Hà','Góc nhìn thứ nhất · đi theo từng ga','erbest4'],[5,'🖼️','Bảo Tàng Tranh Biết Đi','Góc nhìn thứ nhất · bước vào trong tranh','erbest5'],[6,'🔧','Xưởng Phát Minh Tí Hon','Góc nhìn thứ nhất · đổi cỡ To / Tí Hon','erbest6']];
+function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3'],[4,'🚂','Chuyến Tàu Ngân Hà','Góc nhìn thứ nhất · đi theo từng ga','erbest4'],[5,'🖼️','Bảo Tàng Tranh Biết Đi','Góc nhìn thứ nhất · bước vào trong tranh','erbest5'],[6,'🔧','Xưởng Phát Minh Tí Hon','Góc nhìn thứ nhất · đổi cỡ To / Tí Hon','erbest6'],[7,'⚓','Tàu Ngầm Sao Biển','Góc nhìn thứ nhất · điện dùng chung · khó','erbest7']];
   sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">🗝️ Chọn màn chơi</h2><button class="ib" id="x">${I.x}</button></div><p class="mut">Các màn độc lập, chơi màn nào trước cũng được.</p><div class="erlv">${L.map(l=>{const b=LS.get(l[4],{});return`<button data-lv="${l[0]}"><span>${l[1]}</span><div><b>Màn ${l[0]}: ${l[2]}</b><small>${l[0]===3&&er3Locked(1)?'🔒 Mở lúc 22:00 thứ Bảy 28/11':l[3]+(b.t?' · kỷ lục '+b.t+' phút':'')}</small></div></button>`}).join('')}</div></div>`;
   document.body.appendChild(sh);sh.querySelector('#x').onclick=()=>sh.remove();sh.onclick=ev=>{if(ev.target===sh)sh.remove()};sh.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{if(+b.dataset.lv===3&&er3Locked())return;sh.remove();fn(+b.dataset.lv)})}
 function erSolo(lv){if(erLocked())return;if(!lv)return erPick(erSolo);const id='L_er'+Date.now().toString(36),now=Date.now();const o={id,type:'er',lv,by:NET.uid,t:now,upd:now,st:'wait',pl:[NET.uid],inv:[],sd:1+Math.floor(Math.random()*1e9),local:true};lgPut(id,o);loadGames();openEr(id)}
@@ -3203,7 +3310,7 @@ function er2Guide(){return`<div class="ergdh"><img src="assets/er2-u-nhim.png" a
       <h3>💡 Lời khuyên</h3><p>Chia nhau tìm khắp phòng rồi kể cho nhau nghe: con số, ký hiệu, màu sắc. Manh mối ở phòng này thường dùng ở phòng sau.</p>`}
 async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.remove();const gm=$('.gm');if(gm)gm.remove();
   const v=document.createElement('div');v.className='erv';v.dataset.id=id;document.body.appendChild(v);const loc=isLocal(id),me=NET.uid;
-  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);if(g.lv===4)return openEr4(id,v,g);if(g.lv===5)return openEr5(id,v,g);if(g.lv===6)return openEr6(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);if(g.lv===4)return openEr4(id,v,g);if(g.lv===5)return openEr5(id,v,g);if(g.lv===6)return openEr6(id,v,g);if(g.lv===7)return openEr7(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
   const P=ERL.params(g.sd||1);let S=erState(g),myE=(g['e_'+me]||[]).slice(),sel=null,mode='',timer=null,raf=0,modal=null,cool={},seenHints=S.hints.length,lastWin=0,ended=false,peek=null;
   // nhân vật: vị trí hiển thị (mượt) và đích
   const CH={};
@@ -4765,6 +4872,329 @@ async function openEr6(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er6-d2.jpg" alt="" style="width:100%;max-width:260px;border-radius:12px"><h2>🔍 Ông Sóc về mất rồi!</h2><p>Ông Sóc cầm kính lúp lom khom tìm ba bạn tí hon, cười khà khà rồi tự sửa máy giúp. Lần sau thử lại nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
   async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er6State(g,P);
+      if(wasWait&&g.st==='play'){build();return}if(g.st==='wait')return lobby();draw()}catch(e){}}
+  timer=setInterval(poll,g.st==='wait'?2500:2000);
+  v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,turn,sel:k=>{sel=k;draw()},me:()=>myU(),setU,modal:()=>modal,closeModal,refreshModal};
+  if(g.st==='wait')lobby();else build()}
+
+// ===== Màn 7: Tàu Ngầm Sao Biển (góc nhìn thứ nhất, điện dùng chung cả đội) =====
+const ER7_R=[{n:'Buồng lái',w:['c1a','c1b']},{n:'Phòng sonar',w:['c3a','c3b']},{n:'Phòng máy',w:['c2a','c2b']},{n:'Phòng ngủ & bếp',w:['c4a','c4b']},{n:'Khoang lặn',w:['c5a','c5b']}];
+const ER7_NB={0:[1,3],1:[0,2],2:[1],3:[0,4],4:[3]};// khoang kề nhau
+const ER7_PWN=['Buồng lái','Phòng sonar','Phòng ngủ & bếp','Khoang lặn'],ER7_PWR=[0,1,3,4];// 4 công tắc điện
+const ER7_HS=[
+ [[['win',30,24,40,29],['pl',0,27,9,30],['pr',90,27,10,30],['per',73,4,22,40],['scr',69,50,15,14],['dial',16,58,50,7],['wheel',40,60,20,11],['thr',67,63,8,10],['tu',2,77,22,21],['tu2',77,77,21,21]],
+  [['map',0,32,20,26],['door',32,27,36,48],['hat',70,33,12,30],['lb',73,63,14,9],['cp',83,70,11,9],['cay',93,58,7,14]]],
+ [[['son',27,17,56,46],['hp',20,70,22,18],['mic',48,66,10,16],['knob',60,68,25,7],['lamp',2,17,18,12]],
+  [['door',0,20,35,60],['tube',40,3,24,56],['con',15,62,40,27],['ch',61,68,39,28]]],
+ [[['sw',1,28,37,24],['gen',40,38,60,50],['hose',0,64,20,25],['box',17,79,22,14],['box2',79,84,21,16]],
+  [['door',0,25,13,65],['cab',22,27,22,43],['door',51,28,25,52],['po',80,30,18,16],['thung',79,60,21,28]]],
+ [[['po',32,45,21,19],['goi',0,26,30,13],['goi2',3,59,22,12],['khung',81,21,16,38],['ruong',69,75,31,25],['den',42,0,12,25]],
+  [['be',27,24,48,34],['tu',0,8,27,28],['noi',0,37,20,18],['bep',0,55,30,38],['coc',2,74,40,15],['door',82,26,18,62]]],
+ [[['nap',22,7,50,23],['thang',38,30,22,60],['pan',2,43,30,22],['mu',68,40,31,27]],
+  [['door',32,27,32,47],['binh',0,32,22,30],['tu',72,32,26,62],['vay',13,65,18,24],['luoi',2,65,13,30]]]];
+// đồ: [tên, ảnh, nơi chứa]
+const ERI7={fu:['Cầu chì thuỷ tinh','i-fu','tu'],r:['San hô đỏ','i-r','tu'],vit:['Vịt cao su','i-vit','tu'],
+  wr:['Cờ lê','i-wr','ruong'],to:['Đèn pin lặn','i-to','ruong'],b:['San hô xanh dương','i-b','ruong'],pe:['Ngọc trai','i-pe','ruong'],
+  lb:['Nhật ký thuyền trưởng','i-lb','lb'],cp:['La bàn','i-cp','cp'],hp:['Tai nghe','i-hp','hp'],ch:['Hải đồ cũ','i-ch','ch'],
+  bo:['Chai có thư','i-bo','khoa'],y:['San hô vàng','i-y','khoa'],g:['San hô xanh lá','i-g','tauc'],ks:['Chìa khoá sao biển','i-ks','tauc'],gr:['Bánh răng đồng','i-gr','be']};
+const ER7_FREE={lb:1,cp:1,hp:1,ch:1};
+const ER7_GATE={tu:'tu',ruong:'ruong',khoa:'khoa',tauc:'tauc',be:'be'};
+const ER7_CR=['r','b','y','g'],ER7_CRC={r:'#ef4444',b:'#3b82f6',y:'#facc15',g:'#22c55e'};
+const ER7_MMC=['r','b','y','g','p'],ER7_MMH={r:'#ef4444',b:'#3b82f6',y:'#facc15',g:'#22c55e',p:'#a855f7'},ER7_MMN={r:'đỏ',b:'xanh dương',y:'vàng',g:'xanh lá',p:'tím'};
+const ER7_CRE=['cua','s1','sh1','nga','sua','s2'],ER7_CREN={cua:'cua',s1:'sao biển hồng',sh1:'ốc xoắn',nga:'cá ngựa',sua:'sứa',s2:'sao biển tím'};
+const ER7_FISH=['f1','f2','f3','f4'],ER7_DIR=['Bắc','Đông','Nam','Tây'],ER7_LMN=['ngọn hải đăng','vòm đá','đảo cá voi','cột buồm tàu đắm'];
+const ER7_WIN=[31,25,38,27];// ô cửa kính lớn ở buồng lái (x,y,w,h %)
+const ER7_PO=[37.4,48.3,12.6,12.4];// ô cửa tròn giữa hai giường
+function er7Cross(a,b,c,d){const o=(p,q,r)=>Math.sign((q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]));return o(a,b,c)*o(a,b,d)<0&&o(c,d,a)*o(c,d,b)<0}
+function er7Crossings(pos,E){let n=0;for(let i=0;i<E.length;i++)for(let j=i+1;j<E.length;j++){const[a,b]=E[i],[c,d]=E[j];if(a===c||a===d||b===c||b===d)continue;if(er7Cross(pos[a],pos[b],pos[c],pos[d]))n++}return n}
+function er7LsCount(g,lim){let n=0;const a=g.slice();const go=k=>{if(n>=lim)return;if(k===16){n++;return}if(a[k]>=0)return go(k+1);const r=k>>2,c=k&3;for(let v=0;v<4;v++){let ok=true;for(let i=0;i<4;i++)if(a[r*4+i]===v||a[i*4+c]===v){ok=false;break}if(ok){a[k]=v;go(k+1);a[k]=-1}}};go(0);return n}
+const ER7_MD=(a,b)=>Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]);
+function er7MmFb(code,g){let bl=0,wh=0;const cc={},gc={};for(let i=0;i<4;i++){if(g[i]===code[i])bl++;else{cc[code[i]]=(cc[code[i]]||0)+1;gc[g[i]]=(gc[g[i]]||0)+1}}for(const k in gc)wh+=Math.min(gc[k],cc[k]||0);return[bl,wh]}
+function er7Params(sd){const R=erRng(sd*53+7),ri=(a,b)=>a+Math.floor(R()*(b-a+1)),sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const P={};
+  // bản đồ + sinh vật ngoài cửa kính
+  const cr=sh(ER7_CRE);P.mp=cr.slice(0,3);P.dec=cr.slice(3,5);P.cn={};P.mp.forEach(k=>P.cn[k]=ri(1,4));P.dec.forEach(k=>P.cn[k]=ri(1,3));P.code=P.mp.map(k=>P.cn[k]).join('');
+  const all=[];[...P.mp,...P.dec].forEach(k=>{for(let i=0;i<P.cn[k];i++)all.push(k)});const pos=[];
+  sh(all).forEach(k=>{for(let t=0;t<400;t++){const a=R()*Math.PI*2,rr=Math.sqrt(R())*.8,x=50+Math.cos(a)*rr*42,y=50+Math.sin(a)*rr*40;if(pos.every(p=>Math.hypot(p.x-x,(p.y-y)*.9)>13)){pos.push({k,x,y,f:R()<.5});return}}pos.push({k,x:50,y:50,f:false})});P.cp=pos;
+  // cá bơi qua ô cửa tròn
+  P.fp=sh(ER7_FISH);
+  // bảng dây cáp: đồ thị phẳng 8 chốt rồi xáo vị trí
+  for(let t=0;t<200;t++){const pts=[...Array(8)].map(()=>[12+R()*76,12+R()*76]);if(pts.some((p,i)=>pts.some((q,j)=>j<i&&Math.hypot(p[0]-q[0],p[1]-q[1])<16)))continue;
+    const E=[];const pairs=[];for(let i=0;i<8;i++)for(let j=i+1;j<8;j++)pairs.push([i,j]);sh(pairs).forEach(([i,j])=>{if(E.length>=12)return;if(E.every(([a,b])=>a===i||a===j||b===i||b===j||!er7Cross(pts[a],pts[b],pts[i],pts[j])))E.push([i,j])});
+    if(E.length<11)continue;const deg=[...Array(8)].map((_,i)=>E.filter(e=>e.includes(i)).length);if(deg.some(d=>d<2))continue;
+    const ord=sh([...Array(8).keys()]),cpos=[];ord.forEach((n,k)=>{const a=k/8*Math.PI*2-Math.PI/2;cpos[n]=[50+Math.cos(a)*36,50+Math.sin(a)*36]});
+    if(er7Crossings(cpos,E)<4)continue;P.ut={E,pos:cpos,sol:pts};break}
+  if(!P.ut){const E=[[0,1],[1,2],[2,3],[3,0],[0,4],[1,5],[2,6],[3,7],[4,5],[5,6],[6,7],[7,4]],cpos=[];[0,5,2,7,4,1,6,3].forEach((n,k)=>{const a=k/8*Math.PI*2;cpos[n]=[50+Math.cos(a)*36,50+Math.sin(a)*36]});P.ut={E,pos:cpos}}
+  // kính tiềm vọng + nhật ký
+  P.lm=sh([0,1,2,3]);P.ld=sh([0,1,2,3]);
+  // bản đồ sonar 6x6
+  for(let t=0;t<500;t++){const cells=[];for(let r=0;r<6;r++)for(let c=0;c<6;c++)cells.push([r,c]);const dock=[5,0];const free=sh(cells.filter(x=>!(x[0]===5&&x[1]===0)));
+    const tg=free[0],bu=free.slice(1,4),rocks=free.slice(4,4+ri(7,9));if(ER7_MD(tg,dock)<5)continue;
+    const ds=bu.map(b=>ER7_MD(b,tg));if(cells.filter(x=>bu.every((b,i)=>ER7_MD(b,x)===ds[i])).length!==1)continue;
+    const blk=new Set([...rocks,...bu].map(x=>x[0]*6+x[1]));const D={30:0},Q=[30];while(Q.length){const k=Q.shift(),r=Math.floor(k/6),c=k%6;[[1,0],[-1,0],[0,1],[0,-1]].forEach(([dr,dc])=>{const nr=r+dr,nc=c+dc,nk=nr*6+nc;if(nr<0||nr>5||nc<0||nc>5||blk.has(nk)||D[nk]!=null)return;D[nk]=D[k]+1;Q.push(nk)})}
+    const L=D[tg[0]*6+tg[1]];if(L==null||L<6||L>11)continue;P.son={tg,bu,ds,rocks,dock,len:L};break}
+  if(!P.son)P.son={tg:[0,4],bu:[[0,0],[3,5],[2,2]],ds:[4,4,4],rocks:[[4,1],[3,1],[1,3],[2,4],[4,3]],dock:[5,0],len:9};
+  // bể san hô: hình vuông Latin 4x4
+  {const base=[0,1,2,3],pr=sh(base),rows=sh(base),cols=sh(base),sol=[];for(let r=0;r<4;r++)for(let c=0;c<4;c++)sol.push(pr[(rows[r]+cols[c])%4]);
+    let gv=sol.slice();sh([...Array(16).keys()]).forEach(k=>{const v=gv[k];gv[k]=-1;if(er7LsCount(gv,2)!==1)gv[k]=v});P.ls={sol,gv}}
+  // ổ khoá nắp tàu: đoán mã màu
+  P.mm=sh(ER7_MMC).slice(0,4);
+  return P}
+function er7State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
+  const S={op:{},loc:{},hints:[],win:0,winT:0,pw:[],cr:{},mm:[],last:null};Object.keys(ERI7).forEach(k=>S.loc[k]='c');
+  const bag=u=>'b:'+u,avail=k=>{const c=ERI7[k][2];return S.loc[k]==='c'&&(ER7_FREE[k]||S.op[ER7_GATE[c]])};
+  E.forEach(e=>{const u=e.u;switch(e.a){
+    case'op':{const s=e.s;
+      if(s==='win'){if(S.op.hatch&&!S.win){S.win=1;S.winT=e.t;S.op.win=1}}
+      else if(s==='eng'){if(S.loc.wr===bag(u))S.op.eng=1}
+      else if(s==='fuse'){if(S.loc.fu===bag(u)){S.loc.fu='x';S.op.fuse=1;if(S.op.cab)S.op.gen=1}}
+      else if(s==='cab'){S.op.cab=1;if(S.op.fuse)S.op.gen=1}
+      else if(s==='gear'){if(S.loc.gr===bag(u)&&S.pw.includes(3)){S.loc.gr='x';S.op.gear=1}}
+      else if(s==='mm'){if(S.op.gear)S.op.mm=1}
+      else if(s==='hatch'){if(S.op.mm&&S.loc.ks===bag(u)){S.loc.ks='x';S.op.hatch=1}}
+      else S.op[s]=1;break}
+    case'pk':if(avail(e.i))S.loc[e.i]=bag(u);break;
+    case'gv':if(S.loc[e.i]===bag(u)&&pl.includes(e.to))S.loc[e.i]=bag(e.to);break;
+    case'pw':{const i=+e.i;if(!S.op.gen)break;if(e.on){if(!S.pw.includes(i)&&S.pw.length<2)S.pw.push(i)}else S.pw=S.pw.filter(x=>x!==i)}break;
+    case'cr':if(ER7_CR.includes(e.i)&&S.loc[e.i]===bag(u)&&S.pw.includes(2)){S.loc[e.i]='x';S.cr[e.i]=1}break;
+    case'mm':if(S.op.gear&&!S.op.mm&&S.pw.includes(3)&&typeof e.g==='string'&&e.g.length===4){S.mm.push(e.g);if(e.g===P.mm.join('')){S.op.mm=1}}break;
+    case'ht':S.hints.push({u,t:e.t,n:e.n,b:e.b?1:0});break}S.last=e});
+  return S}
+function er7Hint(S,P){const op=s=>!!S.op[s],pw=i=>S.pw.includes(i),ls=P.ls,cn=k=>'hàng '+(Math.floor(k/4)+1)+' ô '+(k%4+1);
+  const lsFree=[...Array(16).keys()].filter(k=>ls.gv[k]<0).slice(0,4).map(k=>cn(k)+': '+['đỏ','xanh dương','vàng','xanh lá'][ER7_CR.indexOf(ER7_CR[ls.sol[k]])]).join('; ');
+  const son=P.son,mv=(()=>{const blk=new Set([...son.rocks,...son.bu].map(x=>x[0]*6+x[1]));const D={30:null},Q=[30];while(Q.length){const k=Q.shift(),r=Math.floor(k/6),c=k%6;for(const[dr,dc,ch]of[[-1,0,'↑'],[1,0,'↓'],[0,-1,'←'],[0,1,'→']]){const nr=r+dr,nc=c+dc,nk=nr*6+nc;if(nr<0||nr>5||nc<0||nc>5||blk.has(nk)||nk in D)continue;D[nk]=[k,ch];Q.push(nk)}}let k=son.tg[0]*6+son.tg[1],s='';while(D[k]){s=D[k][1]+s;k=D[k][0]}return s})();
+  const L=[
+  [!op('tu'),'Tấm bản đồ trên tường buồng lái có vẽ một đường đi qua mấy con vật. Những con vật đó đang bơi ngoài cửa kính lớn.',`Đếm số ${P.mp.map(k=>ER7_CREN[k]).join(', ')} ngoài cửa kính lớn, theo đúng thứ tự trên bản đồ. Mã tủ trái: ${P.code}.`],
+  [!op('ruong'),'Rương ở phòng ngủ có 4 nút hình cá. Ngắm thật lâu ô cửa tròn giữa hai giường, bắt đầu từ lúc có bong bóng.',`Bấm cá theo thứ tự: ${P.fp.map(f=>({f1:'cá hề cam',f2:'cá xanh đuôi vàng',f3:'cá sọc vàng đen',f4:'cá nóc hồng'})[f]).join(' → ')}.`],
+  [!op('eng'),'Cửa vào phòng máy ở phòng sonar bị kẹt tay quay. Cần một dụng cụ vặn.','Cầm cờ lê (trong rương phòng ngủ) rồi chạm cửa phòng sonar, chọn Phòng máy.'],
+  [!op('cab'),'Phòng máy tối om, cần đèn pin. Bảng dây cáp chằng chịt: kéo các chốt sao cho không dây nào cắt dây nào.','Kéo từng chốt ra rìa bảng trước, rồi dời từng chốt vào giữa nhóm các chốt nối với nó. Không cần dây thẳng hàng, chỉ cần không cắt nhau.'],
+  [!op('gen'),'Máy phát còn thiếu một món nhỏ bằng thuỷ tinh.','Lắp cầu chì (trong tủ trái buồng lái) vào máy phát, sau khi gỡ rối bảng dây.'],
+  [op('gen')&&!S.pw.length,'Bảng công tắc phòng máy chỉ cho bật 2 khoang cùng lúc.','Bật điện cho buồng lái trước để dùng kính tiềm vọng.'],
+  [!op('khoa'),'Tủ khoá ở khoang lặn có 4 hình phong cảnh. Nhật ký thuyền trưởng kể thứ tự các hướng; kính tiềm vọng cho biết hướng nào có gì, nhưng phải cầm la bàn mới biết mình đang nhìn hướng nào.',`Thứ tự đúng: ${P.ld.map(d=>ER7_LMN[P.lm[d]]).join(' → ')}.`],
+  [!op('tauc'),'Thư trong chai nói chỗ giấu đồ, tính số ô tới 3 cái phao trên màn hình sonar. Rồi lập trình tàu con ở bàn điều khiển phía sau, không được đâm vào đá.',`Chỗ giấu ở hàng ${son.tg[0]+1}, cột ${son.tg[1]+1}. Lệnh cho tàu con: ${mv}.`],
+  [!op('be'),'Bể kính phòng bếp cần đủ 4 nhánh san hô và phải có điện. Mỗi hàng, mỗi cột có đủ 4 màu, không màu nào lặp lại.',`Vài ô trống: ${lsFree}.`],
+  [!op('gear'),'Bảng khoá cạnh thang ở khoang lặn thiếu một bánh răng, và khoang lặn phải có điện.','Bánh răng đồng ở đáy bể san hô sau khi xếp xong.'],
+  [!op('mm'),'Bảng khoá nắp tàu: đoán 4 màu. Chấm đen là đúng màu đúng chỗ, chấm trắng là đúng màu sai chỗ.',`Mã đúng: ${P.mm.map(c=>ER7_MMN[c]).join(' - ')}.`],
+  [true,'Mở nắp tàu bằng chìa khoá sao biển, rồi cả đội vào khoang lặn và leo lên thang.']];return erPickH(L,S)}
+function er7Guide(){return`<div class="ergdh"><img src="assets/er7-u-tt.png" alt=""><div><b>Phòng chuẩn bị · Màn 7</b><small>Đọc kỹ bảng này trước khi lặn nhé</small></div></div>
+  <h3>⚓ Câu chuyện</h3><p><b>Rùa</b>, <b>Bươm Bướm</b> và <b>Kì Lân</b> theo <b>Thuyền trưởng Hải Cẩu</b> lặn ngắm san hô trên tàu ngầm <b>Sao Biển</b>. Bỗng máy phát kêu "bụp", tàu chìm xuống đáy biển, đèn tắt hết. Thuyền trưởng đang ở ngoài, chỉ còn chú bạch tuộc máy <b>Tám Tua</b> ở lại.</p>
+  <h3>🎯 Mục tiêu</h3><p>Khởi động lại tàu, mở nắp khoang lặn và cả đội cùng leo lên trước khi <b>bình dưỡng khí hết sau 60 phút</b>.</p>
+  <h3>🎒 Đồ mang theo</h3><ul><li><img src="assets/er-u-bd.png" alt=""> <b>Bộ đàm</b>: nói chuyện với cả đội (nút 📻 ở góc trên).</li><li><img src="assets/er7-u-tt.png" alt=""> <b>Tám Tua</b>: 3 gợi ý dùng chung cả đội. Chơi một mình thì không có gợi ý.</li><li>🎒 <b>Túi đồ</b>: đồ nhặt được nằm trong túi của người nhặt.</li></ul>
+  <h3>🕹️ Cách chơi (khác các màn trước)</h3><ul><li>Nhìn bằng <b>mắt của bạn</b>: bấm ◀ ▶ để quay người, chạm cửa để sang khoang khác, chạm đồ vật để xem hoặc dùng.</li><li><b>Điện là của chung cả đội</b>: khi máy phát chạy lại, điện chỉ đủ cho <b>2 khoang cùng lúc</b>. Ai bật tắt ở phòng máy là cả đội cùng bị ảnh hưởng. Khoang không có điện thì máy móc đứng im.</li><li>Mỗi khoang là một <b>chuỗi manh mối liên hoàn</b>: món này chỉ sang món kia. Quan sát thật kỹ, có cả đồ đánh lừa.</li><li>Đưa đồ cho bạn cùng khoang: chọn đồ rồi chạm vào ảnh của bạn ở góc dưới.</li><li>3 bạn như nhau, <b>không ai có khả năng đặc biệt</b>.</li></ul>
+  <h3>💡 Lời khuyên</h3><p>Chia nhau mỗi người một khoang, kể cho nhau nghe mình thấy gì, và bàn trước khi bật tắt điện.</p>`}
+async function openEr7(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add('erv3','erv7');ERS.start('bien');const unl=()=>{ERS.unlock();ERS.start('bien')};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  const P=er7Params(g.sd||1);let S=er7State(g,P),myE=(g['e_'+me]||[]).slice(),sel=null,timer=null,raf=0,modal=null,mFn=null,cool={},seenHints=S.hints.length,ended=false,mates='';
+  const save=async o=>{o.upd=Date.now();if(loc){lgPut(id,o);g=Object.assign(g,JSON.parse(JSON.stringify(o)));return}Object.assign(g,o);try{await API.put(gPath(id),o,true)}catch(e){toast(errMsg(e))}};
+  const uState=u=>g['u_'+u]||{},myU=()=>Object.assign({c:-1,rd:0,r:0,w:0},uState(me)),nm=u=>u===me?'Bạn':nameOf(u);
+  const ev=(a,o)=>{const e=Object.assign({t:Date.now(),a},o||{});myE.push(e);g['e_'+me]=myE;S=er7State(g,P);save({['e_'+me]:myE});draw();return e};
+  const setU=o=>{const u=Object.assign(myU(),o,{at:Date.now()});g['u_'+me]=u;save({['u_'+me]:u})};
+  const players=()=>g.st==='wait'?(g.pl||[g.by]).filter(u=>u===g.by||g['u_'+u]):(g.pl||[g.by]);
+  const close=()=>{cancelAnimationFrame(raf);clearInterval(timer);v.remove();ERS.stop();loadGames()};
+  const op=s=>!!S.op[s],bag=u=>Object.keys(S.loc).filter(k=>S.loc[k]==='b:'+u),has=k=>S.loc[k]==='b:'+me;
+  const pwr=r=>r===2?op('gen'):op('gen')&&S.pw.includes(ER7_PWR.indexOf(r));
+  const im=(k,cls)=>`<img class="eri ${cls||''}" src="assets/er7-${ERI7[k][1]}.png" alt="">`,por=c=>`assets/er3-u-c${c}.png`,chn=c=>ER3_CH[c]?ER3_CH[c][0]:'';
+  const dk=k=>`assets/er7-d-${k}.png`;
+  const sdBtn=()=>`<button class="tdb ersd" id="ersd" title="Âm thanh">${ERS.icon()}</button>`,bindSd=()=>{const b=v.querySelector('#ersd');if(b)b.onclick=e=>{e.stopPropagation();const p=ERS.cycle();b.textContent=ERS.icon();bubble(['🔇 Đã tắt âm thanh','🔉 Chỉ bật tiếng động','🔊 Bật nhạc nền và tiếng động'][p])}};
+  function bubble(t,ms){const m=v.querySelector('.ermsg');if(!m)return toast(t);m.textContent=t;m.classList.remove('hide');clearTimeout(bubble.t);bubble.t=setTimeout(()=>m.classList.add('hide'),ms||2800)}
+  // ===== Phòng chuẩn bị =====
+  function lobby(){const ps=players(),mine=myU(),isHost=g.by===me,taken=ps.filter(u=>u!==me).map(u=>uState(u).c).filter(c=>c>=0),allRd=ps.every(u=>{const x=u===me?mine:uState(u);return x.c>=0&&x.rd});
+    v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><b>⚓ Tàu Ngầm Sao Biển</b>${sdBtn()}</div>
+    <div class="erlob"><div class="ergd">${er7Guide()}<button class="btn sec w" id="ercp">📋 Chép bảng hướng dẫn để gửi bạn bè</button></div>
+    <div class="erps"><b>👥 Cả đội (${ps.length}/3)</b>${ps.map(u=>{const x=u===me?mine:uState(u);return`<div class="erpr">${avHtml(personOf(u),30)}<span>${esc(nm(u))}${u===g.by?' 👑':''}<small>${x.c>=0?chn(x.c):'chưa chọn nhân vật'}</small></span>${x.c>=0?`<img src="${por(x.c)}" alt="">`:''}<i>${x.rd?'✅':'⏳'}</i></div>`}).join('')}
+      ${(g.inv||[]).filter(u=>!ps.includes(u)).map(u=>`<div class="erpr off">${avHtml(personOf(u),30)}<span>${esc(nameOf(u))}<small>chưa vào phòng</small></span></div>`).join('')}</div>
+    <div class="erpick"><b>Chọn nhân vật của bạn</b><div>${ER3_CH.map((c,i)=>`<button data-c="${i}" class="${mine.c===i?'on':''}" ${taken.includes(i)?'disabled':''}><img src="${por(i)}" alt=""><span>${c[0]}</span></button>`).join('')}</div></div>
+    <button class="btn w" id="errd" ${mine.c<0?'disabled':''}>${mine.rd?'✅ Đã sẵn sàng (chạm để huỷ)':'Sẵn sàng'}</button>
+    ${isHost?`<button class="btn w ergo" id="ergo" ${allRd?'':'disabled'}>⚓ Xuống tàu (${allRd?'cả đội đã sẵn sàng':'chờ cả đội sẵn sàng'})</button>`:'<p class="mut" style="text-align:center;color:#cbd5e1">Chờ chủ phòng bấm xuống tàu…</p>'}</div>`;
+    v.querySelector('#erx').onclick=close;bindSd();
+    v.querySelector('#ercp').onclick=()=>{const t=v.querySelector('.ergd').innerText.replace('📋 Chép bảng hướng dẫn để gửi bạn bè','').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Đã chép, dán gửi bạn bè nhé 📋')).catch(()=>toast('Máy không cho chép, chụp màn hình gửi nhé'))};
+    v.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{setU({c:+b.dataset.c,rd:0});lobby()});
+    v.querySelector('#errd').onclick=()=>{setU({rd:mine.rd?0:1});lobby()};
+    const go=v.querySelector('#ergo');if(go)go.onclick=()=>{const pl=players(),o={st:'play',t0:Date.now(),pl};pl.forEach(u=>{const x=Object.assign({},u===me?mine:uState(u),{r:0,w:0,at:Date.now()+1});o['u_'+u]=x;g['u_'+u]=x});save(o);g=Object.assign(g,o);S=er7State(g,P);build();setTimeout(()=>bubble('Bụp! Máy phát tắt ngấm, tàu chìm xuống đáy biển. Chỉ còn đèn khẩn cấp lờ mờ…',3800),400)}}
+  // ===== Màn chơi =====
+  const st=()=>v.querySelector('.erst');
+  function build(){v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><div class="ertm"><img src="assets/er3-u-dh.png" alt=""><b id="ertm">60:00</b></div><b class="errn" id="errn"></b><button class="tdb erhb" id="erh"><img src="assets/er7-u-tt.png" alt=""><small id="erhn">3</small></button>${sdBtn()}<button class="tdb" id="erpk">👀</button></div>
+      <div class="erst er3st"><div class="erbg"></div><div class="er3fx"></div><div class="er7lt"></div><div class="erhs"></div><button class="er3ar l" id="er3l" aria-label="Quay trái"></button><button class="er3ar r" id="er3r" aria-label="Quay phải"></button><div class="er3mt"></div><div class="ermsg hide"></div></div>
+      <div class="erbag"><span>🎒</span><div id="erbg"></div><small id="erbt"></small></div><div class="eract" id="eract"></div>`;
+    v.querySelector('#erx').onclick=close;v.querySelector('#erh').onclick=askHint;v.querySelector('#erpk').onclick=peekPick;bindSd();
+    v.querySelector('#er3l').onclick=e=>{e.stopPropagation();turn(-1)};v.querySelector('#er3r').onclick=e=>{e.stopPropagation();turn(1)};
+    st().addEventListener('click',onStage);
+    if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
+    draw();loop()}
+  const room=()=>myU().r,wall=()=>myU().w||0;
+  function turn(d){const r=room(),n=ER7_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();erTurnFx(st(),d);draw()}
+  function goRoom(r,w){ERS.fx.door();setU({r,w});const s=st();clearTimeout(s.__ft);s.classList.remove('erfade');void s.offsetWidth;s.classList.add('erfade');s.__ft=setTimeout(()=>s.classList.remove('erfade'),350);draw()}
+  // ===== Lớp hình phủ (đo theo ảnh tường 720×894) =====
+  const T0=Date.now()/1000,SYNC=(i,per,cyc)=>`animation-delay:${(i*per-T0%cyc).toFixed(2)}s`;
+  const parade=()=>['bot',...P.fp].map((k,i)=>`<img class="er7fi" src="${dk(k)}" alt="" style="${SYNC(i,1.7,10.2)}">`).join('');
+  const crea=()=>P.cp.map(c=>`<img class="er7cr ${c.f?'fl':''}" src="${dk(c.k)}" alt="" style="left:${c.x}%;top:${c.y}%">`).join('');
+  function fxHtml(r,w){let h='';
+    if(r===0&&w===0){h+=`<div class="er7wn" style="left:${ER7_WIN[0]}%;top:${ER7_WIN[1]}%;width:${ER7_WIN[2]}%;height:${ER7_WIN[3]}%">${crea()}</div>`;if(pwr(0))h+='<i class="er7gl" style="left:70.5%;top:51.5%;width:12%;height:9%"></i>'}
+    if(r===3&&w===0)h+=`<div class="er7po" style="left:${ER7_PO[0]}%;top:${ER7_PO[1]}%;width:${ER7_PO[2]}%;height:${ER7_PO[3]}%">${parade()}</div>`;
+    if(r===2&&w===0&&op('gen')){[9.3,18.5,26.5,33.3].forEach((x,i)=>{if(S.pw.includes(i))h+=`<i class="er7lp" style="left:${x}%;top:35.3%"></i>`});h+='<i class="er7gl" style="left:85%;top:28%;width:13%;height:10%"></i>'}
+    if(r===1&&w===0&&pwr(1))h+='<div class="er7sw" style="left:33.2%;top:21.5%;width:43.6%;height:35%"><i></i></div>';
+    if(r===1&&w===1&&op('tauc'))h+='<i class="er7gl" style="left:43%;top:28%;width:18%;height:22%"></i>';
+    if(r===3&&w===1){const d=ER7_CR.filter(k=>S.cr[k]);d.forEach((k,i)=>h+=`<img class="er3o er7co" src="assets/er7-i-${k}.png" alt="" style="left:${31+i*10.5}%;top:45.5%">`);if(op('be'))h+='<i class="er7gl" style="left:28%;top:25%;width:46%;height:32%"></i>'}
+    if(r===4&&w===0){if(op('gear'))h+='<img class="er3o er7gr" src="assets/er7-i-gr.png" alt="" style="left:13%;top:57%;width:7%">';if(op('mm'))h+='<i class="er7gl" style="left:2%;top:43%;width:30%;height:22%"></i>';if(op('hatch'))h+='<i class="er7hl"></i>'}
+    if(r===4&&w===1&&op('khoa'))h+='<i class="er7gl" style="left:72%;top:32%;width:26%;height:62%"></i>';
+    return h}
+  function light(r){if(r===2)return op('gen')?'':has('to')?'er7tor':'er7blk';return pwr(r)?'':'er7dim'}
+  function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER7_R[r];
+    st().querySelector('.erbg').style.backgroundImage=`url(assets/er7-${R.w[w]}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②'[w]}`+(r!==2&&!pwr(r)?' · 🔌 không có điện':'');
+    const L=light(r),lt=st().querySelector('.er7lt');if(lt.className!=='er7lt '+L)lt.className='er7lt '+L;
+    v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
+    erSetH(st().querySelector('.er3fx'),fxHtml(r,w));
+    erSetH(st().querySelector('.erhs'),ER7_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join(''));
+    const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}</span></button>`}).join('')}
+    const B=bag(me);if(sel&&!B.includes(sel))sel=null;{const nOp=Object.keys(S.op).length+S.pw.join(),mine=Date.now()-(myE.length?myE[myE.length-1].t:0)<1500;if(draw.nOp!=null&&nOp!==draw.nOp&&!mine)ERS.fx.team();if(draw.bag&&B.some(k=>!draw.bag.includes(k))&&!mine)ERS.fx.get();draw.nOp=nOp;draw.bag=B.slice()}
+    erSetH(v.querySelector('#erbg'),B.map(k=>`<button data-i="${k}" class="${sel===k?'on':''}">${im(k)}</button>`).join(''));
+    v.querySelector('#erbt').textContent=sel?ERI7[sel][0]:B.length?'Chạm để chọn':'Túi đang trống';
+    v.querySelectorAll('#erbg [data-i]').forEach(b=>b.onclick=()=>{sel=sel===b.dataset.i?null:b.dataset.i;draw()});
+    const A=v.querySelector('#eract');erSetH(A,sel?`<button data-a="see">🔍 Xem kỹ</button><button data-a="drop">✋ Bỏ chọn</button>`:'');
+    A.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='see')examine(sel);else{sel=null;draw()}});
+    if(S.hints.length>seenHints){const h=S.hints[S.hints.length-1];seenHints=S.hints.length;if(h.u!==me)showHint(h.n,h.u)}
+    if(modal&&mFn&&mFn.live){if(mFn.upd&&modal.__h)mFn.upd(modal);else refreshModal()}
+    if(S.win&&!ended){ended=true;setTimeout(winScreen,1400)}}
+  function loop(){const step=()=>{if(!v.isConnected)return;
+      const tm=v.querySelector('#ertm');if(tm&&g.t0){const left=60*60000-((S.win?S.winT:Date.now())-g.t0),s=Math.max(0,Math.ceil(left/1000));tm.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');tm.parentNode.classList.toggle('low',s<300);if(!S.win&&s!==loop.ls){if(loop.ls!=null&&s>0&&s<=60)ERS.fx.tick(s<=10);if(loop.ls!=null&&s===300)ERS.fx.notify();loop.ls=s}if(s<=0&&!S.win&&!ended){ended=true;loseScreen()}}
+      raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+  function onStage(e){if(modal||S.win)return;const mt=e.target.closest('.er3mt [data-u]');if(mt){const u=mt.dataset.u;if(sel){const i=sel;sel=null;ev('gv',{i,to:u});ERS.fx.give();bubble('Đã đưa '+ERI7[i][0]+' cho '+nameOf(u))}else bubble('Chọn một món trong túi rồi chạm vào '+nameOf(u)+' để đưa');return}
+    const h=e.target.closest('[data-h]');if(h)act(h.dataset.h)}
+  // ===== Hành động =====
+  const cd=(k,n,sec)=>{cool[k]=(cool[k]||0)+1;if(cool[k]>=n){cool[k]=0;cool[k+'T']=Date.now()+sec*1000;bubble('Bị kẹt rồi, chờ '+sec+' giây nhé',3000)}},jam=k=>{const t=(cool[k+'T']||0)-Date.now();if(t>0){bubble('Còn kẹt '+Math.ceil(t/1000)+' giây nữa');ERS.fx.jam();return true}return false};
+  const noPw='Khoang này không có điện, máy móc đứng im.';
+  function doors(){const r=room();openModal(()=>({html:`<div class="ermh">🚪 Đi sang khoang khác</div><div class="er7dr">${ER7_NB[r].map(n=>`<button class="btn w ${n===2&&!op('eng')?'sec':''}" data-go="${n}">${ER7_R[n].n}${n===2&&!op('eng')?' 🔒':''}</button>`).join('')}</div>`,
+    bind:m=>m.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const n=+b.dataset.go;if(n===2&&!op('eng')){if(has('wr')){ev('op',{s:'eng'});erDing();bubble('Bạn dùng cờ lê vặn tay quay kẹt. Kẹt… kẹt… cửa mở!',3000)}else return bubble('Tay quay cửa phòng máy kẹt cứng, tay không vặn nổi.',3000)}closeModal();goRoom(n,0)})}))}
+  function act(h){const r=room(),w=wall();
+    if(h==='door')return doors();
+    if(r===2&&!op('gen')&&!has('to'))return bubble('Tối om, chẳng thấy gì cả. Cần một cái đèn.',2600);
+    if(r===0){
+      if(h==='win')return openModal(winView());
+      if(h==='map')return openModal(mapView());
+      if(h==='tu'){if(op('tu'))return openModal(()=>({html:pickList('tu','🗄️ Tủ trái bàn lái','<p class="ermp">Cánh tủ đã mở.</p>')}));if(jam('tu'))return;return openModal(digitView())}
+      if(h==='lb'||h==='cp')return openModal(()=>({html:pickList(h,h==='lb'?'📘 Kệ gỗ':'🧭 Kệ gỗ','')}));
+      if(h==='per'){if(!pwr(0))return bubble('Kính tiềm vọng không có điện, không nâng lên được.',2800);return openModal(perView())}
+      if(h==='scr'){if(!pwr(0))return bubble(noPw);return bubble(op('hatch')?'Màn hình: NẮP KHOANG LẶN ĐÃ MỞ.':'Màn hình hiện hình tàu ngầm, khoang lặn nhấp nháy.',3000)}
+      if(h==='tu2')return bubble('Tủ phải chỉ có mấy cuộn dây thừng và áo phao.');
+      const T={pl:'Ô cửa nhỏ, nước biển tối xanh.',pr:'Ô cửa nhỏ bị kính tiềm vọng che mất một nửa.',dial:'Mấy đồng hồ đo, kim nằm im.',wheel:'Bánh lái nặng trịch. Tàu đang nằm yên dưới đáy.',thr:'Cần ga kéo không nhúc nhích.',hat:'Mũ và áo khoác của Thuyền trưởng. Túi áo trống trơn.',cay:'Chậu rong biển nhỏ xinh.'};return bubble(T[h]||'')}
+    if(r===1){
+      if(h==='son'){if(!pwr(1))return bubble('Màn hình sonar tối đen. '+noPw,2800);return openModal(sonView())}
+      if(h==='con'){if(!pwr(1))return bubble('Bàn điều khiển tàu con tắt ngấm. '+noPw,2800);if(op('tauc'))return bubble('Tàu con đã về, nằm gọn trong ống kính.');return openModal(conView())}
+      if(h==='tube'){if(op('tauc'))return openModal(()=>({html:pickList('tauc','🟡 Tàu con','<p class="ermp">Tàu con mang về mấy món đồ.</p>')}));return bubble('Chiếc tàu con màu vàng nằm trong ống kính, sẵn sàng ra khơi.',2800)}
+      if(h==='hp'||h==='ch')return openModal(()=>({html:pickList(h,h==='hp'?'🎧 Bàn sonar':'🗺️ Bàn hải đồ','')}));
+      const T={mic:'Micro im lặng.',knob:'Mấy núm vặn âm lượng.',lamp:'Đèn tín hiệu tắt.'};return bubble(T[h]||'')}
+    if(r===2){
+      if(h==='sw'){if(!op('gen'))return bubble('Bảng công tắc chết lặng. Máy phát chưa chạy.',2800);return openModal(pwView())}
+      if(h==='gen'){if(op('gen'))return bubble('Máy phát chạy ro ro, kim đồng hồ rung rung.');if(!op('fuse')){if(sel==='fu'){sel=null;ev('op',{s:'fuse'});ERS.fx.put();return bubble(op('gen')?'Lắp cầu chì xong, máy phát nổ máy!':'Cầu chì vừa khít. Nhưng máy phát vẫn chưa nhận điện từ bảng dây.',3400)}return bubble('Máy phát có một hốc tròn trống, chỗ để lắp một món nhỏ bằng thuỷ tinh.',3200)}return bubble('Cầu chì đã lắp. Máy chưa nhận điện từ bảng dây cáp.',3000)}
+      if(h==='cab'){if(op('cab'))return bubble('Dây cáp đã gọn gàng, không dây nào cắt nhau.');return openModal(utView())}
+      const T={hose:'Cuộn ống nước.',box:'Hộp đồ nghề, toàn ốc vít.',box2:'Hộp đồ nghề trống.',po:'Một chú sứa bơi lững lờ ngoài cửa.',thung:'Thùng gỗ đựng giẻ lau.'};return bubble(T[h]||'')}
+    if(r===3){
+      if(h==='po')return openModal(poView());
+      if(h==='ruong'){if(op('ruong'))return openModal(()=>({html:pickList('ruong','🧰 Rương gỗ','<p class="ermp">Nắp rương đã bật mở.</p>')}));if(jam('ruong'))return;return openModal(fishView())}
+      if(h==='be'){if(op('be'))return openModal(()=>({html:pickList('be','🐠 Bể san hô','<p class="ermp">Đáy bể trượt ra một ngăn nhỏ.</p>')}));
+        if(ER7_CR.includes(sel)){if(!pwr(3))return bubble('Bể không có điện, máy bơm đứng im, không thả san hô được.',3000);const k=sel;sel=null;ev('cr',{i:k});ERS.fx.put();return bubble('Đã thả '+ERI7[k][0].toLowerCase()+' vào bể ('+Object.keys(S.cr).length+'/4).',2600)}
+        if(!pwr(3))return bubble('Bể kính tối om. '+noPw,2800);if(Object.keys(S.cr).length<4)return bubble('Bể có 16 ô kính. Đáy bể có 4 lỗ cắm, mới cắm '+Object.keys(S.cr).length+'/4 nhánh san hô.',3200);return openModal(lsView())}
+      const T={goi:'Gối êm. Dưới gối chẳng có gì.',goi2:'Gối êm.',khung:'Khung ảnh trống trơn.',den:'Đèn treo đung đưa nhè nhẹ.',tu:'Tủ bếp toàn bát đĩa.',noi:'Chảo treo trên móc.',bep:'Bếp nguội ngắt, ấm nước đã nguội.',coc:'Ba chiếc cốc, cốc nào cũng cạn.'};return bubble(T[h]||'')}
+    if(r===4){
+      if(h==='pan'){if(!pwr(4))return bubble('Bảng khoá tắt ngấm. '+noPw,2800);if(!op('gear')){if(sel==='gr'){sel=null;ev('op',{s:'gear'});ERS.fx.put();return bubble('Bánh răng khớp vào trục. Bảng khoá sáng lên!',3000)}return bubble('Bảng khoá có một trục trống, thiếu bánh răng nên không chạy.',3000)}if(op('mm'))return bubble('Bảng khoá đã sáng xanh.');return openModal(mmView())}
+      if(h==='nap'||h==='thang'){if(op('hatch')){const all=players().every(u=>(u===me?myU():uState(u)).r===4);if(!all)return bubble('Nắp đã mở! Cả đội phải vào khoang lặn rồi mới cùng leo lên.',3200);ev('op',{s:'win'});return}
+        if(!op('mm'))return bubble('Nắp tàu khoá chặt. Bánh xe không quay được.',2800);if(sel==='ks'){sel=null;ev('op',{s:'hatch'});erDing();return bubble('Chìa khoá sao biển vừa khít! Bánh xe nắp tàu quay tít.',3500)}return bubble('Bảng khoá đã mở, nhưng nắp tàu còn một ổ khoá hình ngôi sao.',3000)}
+      if(h==='tu'){if(op('khoa'))return openModal(()=>({html:pickList('khoa','🔐 Tủ khoá','<p class="ermp">Cửa tủ đã mở.</p>')}));if(jam('khoa'))return;return openModal(lmView())}
+      const T={mu:'Hai chiếc mũ lặn bằng đồng.',binh:'Ba bình khí trống rỗng.',vay:'Đôi chân vịt lặn.',luoi:'Chiếc vợt lưới.'};return bubble(T[h]||'')}}
+  function pickList(c,title,extra){const items=Object.keys(ERI7).filter(k=>ERI7[k][2]===c&&S.loc[k]==='c');
+    return`<div class="ermh">${title}</div>${extra||''}${items.length?`<div class="erpk">${items.map(k=>`<button data-pk="${k}">${im(k)}<span>${ERI7[k][0]}</span></button>`).join('')}</div>`:'<p class="erem">Không còn gì ở đây.</p>'}`}
+  // ===== Cửa sổ cận cảnh =====
+  function openModal(fn){if(modal)modal.remove();else ERS.fx.open();mFn=fn;modal=document.createElement('div');modal.className='erm';v.appendChild(modal);refreshModal()}
+  function refreshModal(){if(!modal)return;const o=typeof mFn==='function'?mFn():mFn;if(!o)return closeModal();const key=(o.cls||'')+'|'+o.html;if(modal.__h===key)return;modal.__h=key;const sc=modal.querySelector('.ermb');const top=sc?sc.scrollTop:0;modal.innerHTML=`<div class="ermb ${o.cls||''}"><button class="erx" id="ermx">✕</button>${o.html}</div>`;modal.querySelector('.ermb').scrollTop=top;modal.querySelector('#ermx').onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
+    modal.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{const k=b.dataset.pk;ev('pk',{i:k});ERS.fx.pick();bubble('Đã nhặt: '+ERI7[k][0]);refreshModal()});if(o.bind)o.bind(modal)}
+  function closeModal(){if(modal){modal.remove();ERS.fx.close()}if(mFn&&mFn.onClose)mFn.onClose();modal=null;mFn=null;draw()}
+  const done=(s,msg,c,title,extra)=>{ev('op',{s});erDing();bubble(msg,3500);mFn=()=>({html:pickList(c,title,extra||'')});refreshModal()};
+  // cửa kính lớn (phóng to để đếm)
+  function winView(){return{cls:'er3wide',html:`<div class="ermh">🪟 Cửa kính lớn</div><div class="er7wz" style="background-image:url(assets/er7-c1a.jpg);background-size:${(100/ER7_WIN[2]*100).toFixed(1)}% ${(100/ER7_WIN[3]*100).toFixed(1)}%;background-position:${(ER7_WIN[0]/(100-ER7_WIN[2])*100).toFixed(2)}% ${(ER7_WIN[1]/(100-ER7_WIN[3])*100).toFixed(2)}%">${crea()}</div><p class="ermp">Ngoài kia, đủ thứ sinh vật biển đang lượn lờ.</p>`}}
+  function mapView(){const pts=[[18,70],[44,38],[70,62]];return{cls:'er3wide',html:`<div class="ermh">🗺️ Bản đồ trên tường</div><div class="er7mp"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M6 86 Q12 74 ${pts[0][0]} ${pts[0][1]} T ${pts[1][0]} ${pts[1][1]} T ${pts[2][0]} ${pts[2][1]} L 92 30" class="rt"/></svg>${P.mp.map((k,i)=>`<img src="${dk(k)}" alt="" style="left:${pts[i][0]}%;top:${pts[i][1]}%">`).join('')}<i class="st" style="left:6%;top:86%">⚓</i><i class="ed" style="left:92%;top:30%">✖</i></div>`}}
+  function digitView(){let d=[0,0,0];const f=()=>({cls:'er3wide',html:`<div class="ermh">🗄️ Tủ trái bàn lái</div><p class="ermp">Ổ khoá có 3 vòng số.</p><div class="er7dg">${d.map((x,i)=>`<div><button data-up="${i}">▲</button><b id="er7d${i}">${x}</b><button data-dn="${i}">▼</button></div>`).join('')}</div><button class="btn w" id="er7dk">🔓 Mở tủ</button>`,
+    bind:m=>{const sh=i=>{m.querySelector('#er7d'+i).textContent=d[i]};m.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const i=+b.dataset.up;d[i]=(d[i]+1)%10;ERS.fx.click();sh(i)});m.querySelectorAll('[data-dn]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dn;d[i]=(d[i]+9)%10;ERS.fx.click();sh(i)});
+      m.querySelector('#er7dk').onclick=()=>{if(jam('tu'))return;if(d.join('')===P.code)return done('tu','Cạch! Cánh tủ bật mở.','tu','🗄️ Tủ trái bàn lái');erBuzz();cd('tu',4,10);bubble('Ổ khoá không nhúc nhích.')}}});return f}
+  // ô cửa tròn với cá bơi qua
+  function poView(){return{cls:'er3wide',html:`<div class="ermh">🔵 Ô cửa tròn giữa hai giường</div><div class="er7pz">${parade()}</div><p class="ermp">Nước biển xanh thẳm. Thỉnh thoảng lại có gì đó bơi ngang qua.</p>`}}
+  function fishView(){let seq=[];const f=()=>({cls:'er3wide',html:`<div class="ermh">🧰 Rương gỗ</div><p class="ermp">Nắp rương có 4 ô trống và 4 nút hình cá.</p><div class="er7sq" id="er7sq">${[0,1,2,3].map(i=>`<i>${seq[i]?`<img src="${dk(seq[i])}" alt="">`:''}</i>`).join('')}</div><div class="er7fb">${ER7_FISH.map(k=>`<button data-fi="${k}"><img src="${dk(k)}" alt=""></button>`).join('')}</div><button class="btn sec w" id="er7fr">↺ Xoá</button>`,
+    bind:m=>{const paint=()=>m.querySelectorAll('#er7sq i').forEach((e,i)=>e.innerHTML=seq[i]?`<img src="${dk(seq[i])}" alt="">`:'');
+      m.querySelectorAll('[data-fi]').forEach(b=>b.onclick=()=>{if(seq.length>=4)return;seq.push(b.dataset.fi);ERS.fx.click();paint();if(seq.length===4){if(seq.join()===P.fp.join())return setTimeout(()=>{if(modal&&mFn===f)done('ruong','Tách! Nắp rương bật lên.','ruong','🧰 Rương gỗ')},350);setTimeout(()=>{if(!(modal&&mFn===f))return;erBuzz();bubble('Nắp rương vẫn đóng chặt.');seq=[];paint();cd('ruong',4,10)},450)}});
+      m.querySelector('#er7fr').onclick=()=>{seq=[];ERS.fx.click();paint()}}});return f}
+  // bảng dây cáp: kéo chốt cho hết dây cắt nhau
+  function utView(){const E=P.ut.E,pos=P.ut.pos.map(p=>p.slice());let drag=-1,busy=0;const cols=['#ef4444','#3b82f6','#eab308','#22c55e','#a855f7','#f97316'];
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🔌 Bảng dây cáp</div><p class="ermp">Dây cáp chằng chịt, máy phát không nhận điện. Kéo các chốt đồng để sắp lại.</p>
+      <div class="er5z sq er7ut" style="background-image:url(assets/er7-z1.jpg)"><svg viewBox="0 0 100 100">${E.map(([a,b],k)=>`<line data-l="${k}" x1="${pos[a][0]}" y1="${pos[a][1]}" x2="${pos[b][0]}" y2="${pos[b][1]}" stroke="${cols[k%cols.length]}"/>`).join('')}${pos.map((p,i)=>`<circle data-n="${i}" cx="${p[0]}" cy="${p[1]}" r="4.2"/>`).join('')}</svg></div><p class="ermp" id="er7un"></p>`,
+      bind:m=>{const svg=m.querySelector('svg');const cnt=()=>er7Crossings(pos,E);
+        const paint=()=>{E.forEach(([a,b],k)=>{const l=svg.querySelector(`[data-l="${k}"]`);l.setAttribute('x1',pos[a][0]);l.setAttribute('y1',pos[a][1]);l.setAttribute('x2',pos[b][0]);l.setAttribute('y2',pos[b][1])});pos.forEach((p,i)=>{const c=svg.querySelector(`[data-n="${i}"]`);c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.classList.toggle('on',i===drag)});m.querySelector('#er7un').textContent='Chỗ dây cắt nhau: '+cnt()};paint();
+        const pt=e=>{const r=svg.getBoundingClientRect();return[Math.max(4,Math.min(96,(e.clientX-r.left)/r.width*100)),Math.max(4,Math.min(96,(e.clientY-r.top)/r.height*100))]};
+        svg.addEventListener('pointerdown',e=>{if(busy)return;const t=e.target.closest('[data-n]');if(!t)return;drag=+t.dataset.n;svg.setPointerCapture(e.pointerId);ERS.fx.pick();paint();e.preventDefault()});
+        svg.addEventListener('pointermove',e=>{if(drag<0)return;pos[drag]=pt(e);paint()});
+        const up=()=>{if(drag<0)return;drag=-1;ERS.fx.put();paint();if(!cnt()){busy=1;setTimeout(()=>{if(!(modal&&mFn===f))return;ev('op',{s:'cab'});erDing();bubble(op('gen')?'Dây cáp gọn gàng! Máy phát nổ máy ro ro, đèn trong phòng máy bật sáng.':'Dây cáp gọn gàng rồi! Giờ máy phát chỉ còn thiếu một món nhỏ.',3800);closeModal()},500)}};
+        svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+        m.__set=(i,x,y)=>{pos[i]=[x,y];drag=i;up()}}});return f}
+  // bảng công tắc điện
+  function pwView(){const f=()=>({cls:'er3wide',html:`<div class="ermh">⚡ Bảng công tắc điện</div><p class="ermp">Máy phát yếu, chỉ bật được <b>2 khoang cùng lúc</b>. Bật tắt ở đây là cả đội cùng bị ảnh hưởng.</p>
+      <div class="er7pw">${ER7_PWN.map((n,i)=>`<button data-pw="${i}" class="${S.pw.includes(i)?'on':''}"><i></i><b></b><span>${n}</span></button>`).join('')}</div>`,
+    bind:m=>m.querySelectorAll('[data-pw]').forEach(b=>b.onclick=()=>{const i=+b.dataset.pw,on=!S.pw.includes(i);if(on&&S.pw.length>=2)return bubble('Máy phát chỉ đủ cho 2 khoang. Tắt bớt một công tắc trước đã.',3000);ERS.fx.click();ev('pw',{i,on:on?1:0});bubble((on?'Đã bật điện: ':'Đã tắt điện: ')+ER7_PWN[i])})});
+    f.live=1;f.upd=m=>m.querySelectorAll('[data-pw]').forEach(b=>b.classList.toggle('on',S.pw.includes(+b.dataset.pw)));return f}
+  // kính tiềm vọng
+  function perView(){let d=Math.floor(Math.random()*4),busy=0;const f=()=>({cls:'er3wide',html:`<div class="ermh">🔭 Kính tiềm vọng</div><div class="er7pv"><div class="er7pi" id="er7pi" style="background-image:url(assets/er7-k${P.lm[d]+1}.jpg)"></div>${has('cp')?`<div class="er7cmp"><i id="er7nd" style="transform:rotate(${-d*90}deg)"></i><b>B</b></div>`:''}</div>
+      <div class="erbtn3"><button id="er7pl">⟲ Xoay trái</button><button id="er7pr">Xoay phải ⟳</button></div><p class="ermp">${has('cp')?'Kim la bàn trong tay bạn luôn chỉ về hướng Bắc.':'Biển trời bao la, chẳng biết đang nhìn về hướng nào.'}</p>`,
+    bind:m=>{const pi=m.querySelector('#er7pi'),nd=m.querySelector('#er7nd');let rot=-d*90;
+      const go=s=>{if(busy)return;busy=1;ERS.fx.step();pi.classList.add(s>0?'outl':'outr');setTimeout(()=>{if(!(modal&&mFn===f))return;d=(d+s+4)%4;rot-=s*90;pi.style.backgroundImage=`url(assets/er7-k${P.lm[d]+1}.jpg)`;pi.classList.remove('outl','outr');void pi.offsetWidth;pi.classList.add(s>0?'inr':'inl');if(nd)nd.style.transform=`rotate(${rot}deg)`;setTimeout(()=>{pi.classList.remove('inr','inl');busy=0},260)},220)};
+      m.querySelector('#er7pl').onclick=()=>go(-1);m.querySelector('#er7pr').onclick=()=>go(1)}});return f}
+  // tủ khoá 4 phong cảnh
+  function lmView(){let seq=[];const f=()=>({cls:'er3wide',html:`<div class="ermh">🔐 Tủ khoá khoang lặn</div><p class="ermp">Cửa tủ có 4 ô trống và 4 nút khắc hình phong cảnh.</p><div class="er7sq lm" id="er7sq">${[0,1,2,3].map(i=>`<i></i>`).join('')}</div><div class="er7lb">${[0,1,2,3].map(k=>`<button data-lm="${k}" style="background-image:url(assets/er7-k${k+1}.jpg)"></button>`).join('')}</div><button class="btn sec w" id="er7lr">↺ Xoá</button>`,
+    bind:m=>{const paint=()=>m.querySelectorAll('#er7sq i').forEach((e,i)=>{e.style.backgroundImage=seq[i]!=null?`url(assets/er7-k${seq[i]+1}.jpg)`:'';e.classList.toggle('on',seq[i]!=null)});
+      m.querySelectorAll('[data-lm]').forEach(b=>b.onclick=()=>{if(seq.length>=4)return;seq.push(+b.dataset.lm);ERS.fx.click();paint();if(seq.length===4){const ok=seq.join()===P.ld.map(x=>P.lm[x]).join();if(ok)return setTimeout(()=>{if(modal&&mFn===f)done('khoa','Cạch! Cửa tủ khoá bật mở.','khoa','🔐 Tủ khoá')},350);setTimeout(()=>{if(!(modal&&mFn===f))return;erBuzz();bubble('Tủ vẫn khoá chặt.');seq=[];paint();cd('khoa',4,10)},450)}});
+      m.querySelector('#er7lr').onclick=()=>{seq=[];ERS.fx.click();paint()}}});return f}
+  // màn hình sonar
+  function sonView(){const s=P.son,ic=(r,c)=>{if(r===s.dock[0]&&c===s.dock[1])return'<b class="dk">🟡</b>';const bi=s.bu.findIndex(x=>x[0]===r&&x[1]===c);if(bi>=0)return`<img src="${dk(['neo','phao','chai'][bi])}" alt="">`;if(s.rocks.some(x=>x[0]===r&&x[1]===c))return'<i class="rk"></i>';return''};
+    return{cls:'er3wide',html:`<div class="ermh">📡 Màn hình sonar</div><div class="er7sn"><div class="sw"></div><div class="gd">${[...Array(36).keys()].map(k=>`<span>${ic(Math.floor(k/6),k%6)}</span>`).join('')}</div></div><p class="ermp">🟡 là chỗ tàu con xuất phát. Đốm đen là đá ngầm.</p>`}}
+  // bàn điều khiển tàu con
+  function conView(){let prog=[],busy=0;const AR={u:'↑',d:'↓',l:'←',r:'→'},DV={u:[-1,0],d:[1,0],l:[0,-1],r:[0,1]};
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🕹️ Bàn điều khiển tàu con</div><p class="ermp">Mỗi lệnh đưa tàu con đi 1 ô. Màn hình nhỏ này không nhìn thấy đá ngầm.</p>
+      <div class="er7cs"><div class="gd">${[...Array(36).keys()].map(k=>`<span></span>`).join('')}<i class="sub" id="er7sb"></i></div></div>
+      <div class="er7pg" id="er7pg"></div><div class="er7ar">${['l','u','d','r'].map(k=>`<button data-ar="${k}">${AR[k]}</button>`).join('')}</div>
+      <div class="erbtn3"><button id="er7pb">⌫ Xoá 1</button><button id="er7pc">↺ Xoá hết</button><button id="er7pgo">▶ Chạy</button></div>`,
+    bind:m=>{const sb=m.querySelector('#er7sb'),W=t=>new Promise(r=>setTimeout(r,t)),alive=()=>modal&&mFn===f;
+      const place=([r,c])=>{sb.style.left=(c*100/6+100/12)+'%';sb.style.top=(r*100/6+100/12)+'%'};
+      sb.style.transition='none';place(P.son.dock);void sb.offsetWidth;sb.style.transition='';
+      const paint=()=>{m.querySelector('#er7pg').textContent=prog.length?prog.map(k=>AR[k]).join(' '):'(chưa có lệnh)'};paint();
+      m.querySelectorAll('[data-ar]').forEach(b=>b.onclick=()=>{if(busy||prog.length>=16)return;prog.push(b.dataset.ar);ERS.fx.click();paint()});
+      m.querySelector('#er7pb').onclick=()=>{if(busy)return;prog.pop();paint()};m.querySelector('#er7pc').onclick=()=>{if(busy)return;prog=[];paint()};
+      m.querySelector('#er7pgo').onclick=async()=>{if(busy||!prog.length)return;busy=1;const s=P.son,blk=new Set([...s.rocks,...s.bu].map(x=>x[0]*6+x[1]));let p=s.dock.slice(),bad='';
+        for(const k of prog){await W(60);if(!alive())return;const n=[p[0]+DV[k][0],p[1]+DV[k][1]];if(n[0]<0||n[0]>5||n[1]<0||n[1]>5){bad='edge';break}p=n;place(p);ERS.fx.step();await W(330);if(blk.has(p[0]*6+p[1])){bad='rock';break}}
+        if(!alive())return;if(!bad&&p[0]===s.tg[0]&&p[1]===s.tg[1]){sb.classList.add('ok');ERS.fx.ok();await W(700);if(!alive())return;ev('op',{s:'tauc'});erDing();bubble('Tàu con gắp được một hộp nhỏ rồi chạy về ống kính!',3500);closeModal();return}
+        erBuzz();sb.classList.add('bad');bubble(bad==='rock'?'Bụp! Tàu con va vào thứ gì đó, phải quay về.':bad==='edge'?'Tàu con ra khỏi vùng sóng, phải quay về.':'Tàu con dò quanh, chẳng thấy gì, đành quay về.',3000);await W(800);if(!alive())return;sb.classList.remove('bad');sb.style.transition='none';place(s.dock);void sb.offsetWidth;sb.style.transition='';busy=0}}});return f}
+  // bể san hô (hình vuông Latin)
+  function lsView(){const gv=P.ls.gv;let cur=gv.slice();const f=()=>({cls:'er3wide',html:`<div class="ermh">🐠 Bể san hô</div><p class="ermp">Mười sáu ô kính, vài ô đã có san hô cắm chặt. Chạm ô trống để đổi màu san hô.</p>
+      <div class="er5z sq er7ls" style="background-image:url(assets/er7-z2.jpg)">${[...Array(16).keys()].map(k=>`<button data-ls="${k}" class="${gv[k]>=0?'fx':''}">${cur[k]>=0?`<img src="assets/er7-i-${ER7_CR[cur[k]]}.png" alt="">`:''}</button>`).join('')}</div><button class="btn w" id="er7lo">💡 Bật đèn bể</button>`,
+    bind:m=>{m.querySelectorAll('[data-ls]').forEach(b=>b.onclick=()=>{const k=+b.dataset.ls;if(gv[k]>=0)return;cur[k]=cur[k]>=3?-1:cur[k]+1;ERS.fx.click();b.innerHTML=cur[k]>=0?`<img src="assets/er7-i-${ER7_CR[cur[k]]}.png" alt="">`:''});
+      m.querySelector('#er7lo').onclick=()=>{if(jam('be'))return;if(cur.join()===P.ls.sol.join())return done('be','Bể sáng rực bảy màu! Đáy bể trượt ra một ngăn nhỏ.','be','🐠 Bể san hô');erBuzz();cd('be',4,10);bubble(cur.includes(-1)?'Bể còn ô trống.':'Đèn chớp tắt. Có gì đó chưa ổn.')}}});return f}
+  // bảng khoá nắp tàu (đoán mã màu)
+  function mmView(){let gs=[];const f=()=>({cls:'er3wide',html:`<div class="ermh">🎛️ Bảng khoá nắp tàu</div><p class="ermp">Bốn lỗ tròn chờ bốn viên đèn màu. Bốn ô vuông nhỏ bên dưới sẽ sáng sau mỗi lần thử.</p>
+      <div class="er7mh" id="er7mh"></div><div class="er7mg" id="er7mg"></div><div class="er7mc">${ER7_MMC.map(c=>`<button data-mc="${c}" style="background:${ER7_MMH[c]}"></button>`).join('')}</div><div class="erbtn3"><button id="er7mb">⌫ Xoá</button><button id="er7mo">✔ Thử</button></div>`,
+    bind:m=>{const hist=()=>{m.querySelector('#er7mh').innerHTML=S.mm.slice(-8).map(gu=>{const[bl,wh]=er7MmFb(P.mm,gu.split(''));return`<div>${gu.split('').map(c=>`<i style="background:${ER7_MMH[c]}"></i>`).join('')}<span>${'<b class="bk"></b>'.repeat(bl)}${'<b class="wh"></b>'.repeat(wh)}${'<b></b>'.repeat(4-bl-wh)}</span></div>`}).join('')||'<p class="ermp">Chưa ai thử lần nào.</p>'};
+      const paint=()=>{m.querySelector('#er7mg').innerHTML=[0,1,2,3].map(i=>`<i style="${gs[i]?'background:'+ER7_MMH[gs[i]]:''}"></i>`).join('');hist()};paint();m.__u=hist;
+      m.querySelectorAll('[data-mc]').forEach(b=>b.onclick=()=>{if(gs.length>=4)return;gs.push(b.dataset.mc);ERS.fx.click();paint()});
+      m.querySelector('#er7mb').onclick=()=>{gs.pop();paint()};
+      m.querySelector('#er7mo').onclick=()=>{if(gs.length<4)return bubble('Cần đủ 4 màu.');const g4=gs.join('');gs=[];ev('mm',{g:g4});ERS.fx.put();paint();if(op('mm')){erDing();bubble('Bốn ô vuông sáng xanh cả! Bảng khoá mở.',3500);setTimeout(()=>{if(modal&&mFn===f)closeModal()},900)}}}});
+    f.live=1;f.upd=m=>{if(m.__u)m.__u()};return f}
+  function examine(k){const lbT=()=>{const t=P.ld.map(d=>ER7_DIR[d]);return`Ngày 12: Sáng nay mình lần lượt ngắm 4 hướng qua kính tiềm vọng: <b>${t.join('</b>, rồi <b>')}</b>. Cảnh hướng nào cũng đẹp, mình khắc theo đúng thứ tự đó lên cửa tủ khoá ở khoang lặn.<br><br>Ngày 13: Tám Tua lại giấu vịt cao su. Ngày 14: Nhớ mua thêm cá khô.`};
+    const boT=()=>{const s=P.son,nm=['phao neo','phao cứu sinh','cái chai nổi'];return`Hộp quà cho Tám Tua giấu dưới đáy biển. Từ chỗ giấu, đi tới ${nm.map((n,i)=>`<b>${n}</b> mất <b>${s.ds[i]}</b> ô`).join(', ')}. Chỉ được đi ngang hoặc dọc, không đi chéo. — Thuyền trưởng`};
+    const T={fu:'Cầu chì thuỷ tinh, sợi dây bên trong còn sáng.',r:'Nhánh san hô đỏ, chân có chốt cắm.',b:'Nhánh san hô xanh dương, chân có chốt cắm.',y:'Nhánh san hô vàng, chân có chốt cắm.',g:'Nhánh san hô xanh lá, chân có chốt cắm.',vit:'Vịt cao su kêu chít chít.',wr:'Cờ lê to, vặn được tay quay kẹt.',to:'Đèn pin lặn, sáng lắm.',pe:'Viên ngọc trai tròn bóng. Đẹp, nhưng hình như chẳng để làm gì.',cp:'La bàn đồng. Kim luôn chỉ hướng Bắc.',hp:'Tai nghe sonar. Không có tiếng gì.',ch:'Hải đồ cũ, toàn những vùng biển xa lắc.',ks:'Chìa khoá đầu hình sao biển.',gr:'Bánh răng đồng có lỗ ở giữa.'};
+    openModal({html:`<div class="ermh">${ERI7[k][0]}</div><div class="ermap">${im(k,'big')}<p>${k==='lb'?lbT():k==='bo'?boT():T[k]||''}</p></div>`})}
+  // gợi ý
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er7-u-tt.png" alt=""><div><b>Tám Tua vẫy tua${u&&u!==me?' với '+esc(nameOf(u)):''}</b><small>${erHLab(S,n)}</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){erAsk(S,{id,title:gTitle(Object.assign({id},g)),solo:players().length<2,img:'er7-u-tt.png',head:'Hỏi bạch tuộc máy Tám Tua?',desc:'Tám Tua sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.',btn:'🐙 Hỏi Tám Tua',hint:()=>er7Hint(S,P),ev,open:openModal,bubble,show:n=>{seenHints=S.hints.length;showHint(n,me)}})}
+  function peekPick(){if(S.win)return;const O=players().filter(u=>u!==me);if(!O.length)return bubble('Chơi một mình thì không có ai để ngó');
+    openModal({html:`<div class="ermh">👀 Bạn bè đang nhìn gì?</div>${O.map(u=>{const x=uState(u),r=x.r||0,w=x.w||0;return`<div class="er3pk"><b>${esc(nameOf(u))}</b><small>${ER7_R[r].n}</small><div class="er3pv" style="background-image:url(assets/er7-${ER7_R[r].w[w]}.jpg)"></div></div>`}).join('')}<p class="ermp">Chỉ xem được thôi, không chạm vào được.</p>`})}
+  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),bon=erBonus(Object.assign({id},g),ps,S),best=LS.get('erbest7',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest7',best)}
+    openModal({cls:'erwin er3win',html:`<div class="er5wf"><img class="bg" src="assets/er7-d1.jpg" alt=""><div>${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div></div><h2>🌊 Tàu Sao Biển nổi lên rồi!</h2><p>Cả đội khởi động lại tàu và mở nắp khoang lặn sau <b>${used} phút</b>, dùng ${hn} gợi ý. Thuyền trưởng Hải Cẩu chèo thuyền tới, vẫy tay chào thật to.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
+    if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er7-d2.jpg" alt="" style="width:100%;max-width:260px;border-radius:12px"><h2>🐬 Hết dưỡng khí rồi!</h2><p>Ba chú cá heo kéo tàu Sao Biển lên mặt nước. Cả đội ngượng ngùng vẫy tay qua ô cửa. Lần sau thử lại nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er7State(g,P);
       if(wasWait&&g.st==='play'){build();return}if(g.st==='wait')return lobby();draw()}catch(e){}}
   timer=setInterval(poll,g.st==='wait'?2500:2000);
   v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,turn,sel:k=>{sel=k;draw()},me:()=>myU(),setU,modal:()=>modal,closeModal,refreshModal};

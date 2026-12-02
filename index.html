@@ -658,8 +658,8 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er3pet{animation:er3tw 1.4s ease-in-out infinite}
 @keyframes er3tw{0%,100%{filter:drop-shadow(0 0 4px #fff)}50%{filter:drop-shadow(0 0 14px #fff) brightness(1.25)}}
 .er3glow{filter:drop-shadow(0 0 14px #fde68a)}
-.er3turnl .erbg{animation:er3tl .26s ease-out}
-.er3turnr .erbg{animation:er3tr .26s ease-out}
+.er3turnl :is(.erbg,.er3fx,.er3gl,.er4win,.erhs){animation:er3tl .26s ease-out}
+.er3turnr :is(.erbg,.er3fx,.er3gl,.er4win,.erhs){animation:er3tr .26s ease-out}
 @keyframes er3tl{from{transform:translateX(-10%);opacity:.35}}
 @keyframes er3tr{from{transform:translateX(10%);opacity:.35}}
 .ermb.er3wide{max-width:500px}
@@ -812,7 +812,7 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er4wf div{position:absolute;left:0;right:0;bottom:2%;display:flex;justify-content:center;flex-wrap:wrap}
 .er4wf .ch{width:30%;max-width:120px}
 .gpls{display:block;margin-top:3px;padding:0;border:0;background:none;color:var(--pk);font-size:13px;font-weight:600;text-decoration:underline}.gph>div{display:flex;justify-content:space-between;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(0,0,0,.08)}.gph small{display:block;font-size:12px;opacity:.6}.gph b{color:#16a34a;white-space:nowrap}.gph b.neg{color:#dc2626}.erbon{margin:6px auto 4px;padding:8px 12px;border-radius:12px;background:#fef3c7;color:#92400e;font-size:15px;max-width:320px}.erbon small{display:block;margin-top:2px;font-size:12px;opacity:.85}
-.erv5 .er5in .erbg{animation:er5in .5s ease-out}
+.erv5 .er5in :is(.erbg,.er3fx,.erhs){animation:er5in .5s ease-out}
 @keyframes er5in{from{transform:scale(1.35);filter:brightness(1.6) blur(2px)}to{transform:none;filter:none}}
 .er5dr{position:absolute;right:-2px;bottom:-2px;font-size:13px;font-style:normal}
 #erbg button{position:relative}
@@ -874,6 +874,132 @@ body:has(.erv .erlob) .gcmf{display:none}
 .er5wf .bg{width:100%;border-radius:12px;display:block}
 .er5wf>div{position:absolute;left:0;right:0;bottom:4%;display:flex;justify-content:center;gap:2px}
 .er5wf .ch{height:90px}
+
+/* ===== Màn 6: Xưởng Phát Minh Tí Hon ===== */
+.erv6 .erst.er6tiny{border-color:#7c3aed;box-shadow:0 0 0 2px #c4b5fd,0 8px 24px rgba(0,0,0,.5)}
+.er6fl{position:absolute;inset:0;pointer-events:none;opacity:0;border-radius:50%;z-index:3}
+.erst.er6shr{animation:er6fls .7s ease-out}
+.erst.er6gro{animation:er6flg .7s ease-out}
+.erst.er6shr .er6fl{background:radial-gradient(circle,transparent 30%,rgba(196,181,253,.85) 45%,transparent 62%);animation:er6rgi .7s ease-in forwards}
+.erst.er6gro .er6fl{background:radial-gradient(circle,transparent 30%,rgba(253,230,138,.85) 45%,transparent 62%);animation:er6rgo .7s ease-out forwards}
+@keyframes er6fls{0%{filter:none}35%{filter:brightness(1.6) saturate(1.3)}100%{filter:none}}
+@keyframes er6flg{0%{filter:none}35%{filter:brightness(1.8) saturate(1.3)}100%{filter:none}}
+@keyframes er6rgi{0%{opacity:1;transform:scale(1.8)}100%{opacity:0;transform:scale(.15)}}
+@keyframes er6rgo{0%{opacity:1;transform:scale(.15)}100%{opacity:0;transform:scale(1.8)}}
+/* lớp phủ trên tường */
+.er6bt{position:absolute;width:3%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;transition:background .25s,box-shadow .25s}
+.er6bt.off{background:radial-gradient(circle at 40% 35%,#64748b,#1e293b);box-shadow:inset 0 -1px 2px rgba(0,0,0,.5)}
+.er6bt.on,.er6bt.ok{background:radial-gradient(circle at 40% 35%,#dcfce7,#22c55e 55%,#15803d);box-shadow:0 0 6px #4ade80}
+.er3o.er6sk{width:4.6%;transform:translate(-50%,-50%);animation:er6pop .35s ease-out}
+@keyframes er6pop{from{transform:translate(-50%,-50%) scale(.4);opacity:0}}
+.er6pf{position:absolute;left:57%;top:78%;width:32%;height:11%;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse,rgba(254,240,138,.95),rgba(253,224,71,.5) 45%,rgba(253,224,71,0) 72%);animation:er6pul 1.6s ease-in-out infinite}
+.er6lk{position:absolute;left:49.5%;top:57.5%;width:18%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,251,235,1),rgba(253,224,71,.75) 30%,rgba(253,224,71,0) 66%);animation:er6pul 1.6s ease-in-out infinite}
+@keyframes er6pul{0%,100%{opacity:.55}50%{opacity:1}}
+.er3o.er6tn{width:6%;aspect-ratio:1;transform:translate(-50%,-100%);border-radius:50%;border:1.5px solid #c4b5fd;background:#fff8;animation:er6bob 1.6s ease-in-out infinite}
+@keyframes er6bob{50%{transform:translate(-50%,-108%)}}
+.er6td{position:absolute;left:47.3%;top:49.6%;width:9.4%;height:9.8%;border-radius:50% 50% 0 0/38% 38% 0 0;pointer-events:none;background:radial-gradient(ellipse at 50% 70%,#fff7cc,#fbbf24 45%,#92400e);box-shadow:0 0 12px rgba(251,191,36,.8);animation:erin .4s ease-out}
+.er6td::after{content:'';position:absolute;left:-34%;top:6%;width:36%;height:94%;background:linear-gradient(90deg,#5b3410,#8b5a2b);border-radius:4px 0 0 0;transform:skewY(-12deg);box-shadow:-2px 2px 3px rgba(0,0,0,.4)}
+.er6bd{position:absolute;pointer-events:none}
+.er6bd .gl{position:absolute;inset:0;border-radius:6px;background:linear-gradient(135deg,rgba(186,230,253,.45),rgba(186,230,253,.12) 40%,rgba(255,255,255,.4) 48%,rgba(186,230,253,.12) 56%);border:2px solid rgba(203,213,225,.9)}
+.er6bd .gl::before,.er6bd .gl::after{content:'';position:absolute;width:5%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f1f5f9,#64748b);top:2%;left:2%;box-shadow:0 0 0 0 transparent}
+.er6bd .gl::after{left:auto;right:2%;top:auto;bottom:2%}
+.er6eu{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.er6eu line{stroke:#b45309;stroke-width:1.6;stroke-linecap:round;opacity:.75;transition:stroke .25s}
+.er6eu line.on{stroke:#fde047;opacity:1;filter:drop-shadow(0 0 1.5px #fde047)}
+.er6eu circle{fill:#78350f;stroke:#fbbf24;stroke-width:.8;transition:fill .25s}
+.er6eu circle.on,.er6eu circle.vis{fill:#fde047}
+.er6eu circle.cur{fill:#fff;animation:er6pul .9s ease-in-out infinite}
+.er6eu.big line{stroke-width:2.2}
+.er6eu.big circle{cursor:pointer;stroke-width:1}
+.er6eb{position:relative;width:72%;max-width:280px;aspect-ratio:.725;margin:8px auto;border-radius:10px;background:radial-gradient(circle at 50% 40%,#166534,#052e16);border:4px solid #a16207;box-shadow:inset 0 0 14px rgba(0,0,0,.6)}
+.er6eb .er6eu{inset:6%;width:88%;height:88%;left:6%;top:6%}
+.er3mt button.er6sm img{width:26px;height:26px;margin:6px 0}
+.eri.er6kb{filter:sepia(.6) saturate(2.2) hue-rotate(-12deg) brightness(.95) drop-shadow(0 0 3px #f59e0b)}
+/* tráo tách */
+.er6cz{overflow:hidden}
+.er6bl{position:absolute;left:38%;top:27%;width:24%;pointer-events:none;animation:er5bob 2s ease-in-out infinite}
+.er6ball{position:absolute;bottom:30%;width:7%;transform:translateX(-50%);opacity:0;transition:opacity .2s;pointer-events:none}
+.er6ball.on{opacity:1}
+.er6cup{position:absolute;bottom:29%;width:21%;border:0;background:transparent;padding:0;transform:translateX(-50%);transition:left .4s ease-in-out,transform .3s ease-out;z-index:2}
+.er6cup img{width:100%;display:block;transform:scaleY(-1);filter:drop-shadow(0 -3px 3px rgba(0,0,0,.3))}
+.er6cup.up{transform:translate(-50%,-55%)}
+.er6cup.arcu img{animation:er6au var(--d,.4s) ease-in-out}
+.er6cup.arcd img{animation:er6ad var(--d,.4s) ease-in-out}
+.er6cup.arcd{z-index:3}
+@keyframes er6au{50%{transform:scaleY(-1) translateY(18%) scale(.92)}}
+@keyframes er6ad{50%{transform:scaleY(-1) translateY(-10%) scale(1.06)}}
+.er6rd{display:flex;gap:8px;justify-content:center;margin:6px 0}
+.er6rd i{width:14px;height:14px;border-radius:50%;background:#e7d3b5;border:2px solid #a16207;transition:background .3s}
+.er6rd i.ok{background:#22c55e;border-color:#15803d}
+/* đường lăn bi */
+.er6ch{position:absolute;top:0;width:9%;height:7%;transform:translateX(-50%);background:linear-gradient(90deg,#94a3b8,#e2e8f0 40%,#64748b);border:2px solid #334155;border-top:0;border-radius:0 0 6px 6px}
+.er6cp{position:absolute;top:92%;width:12%;height:7%;transform:translateX(-50%);background:linear-gradient(#dc2626,#991b1b);border:2px solid #450a0a;border-radius:2px 2px 10px 10px}
+.er6hl{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:transparent;border-radius:50%}
+.er6hl:active{background:rgba(255,255,255,.35)}
+.er6hl .rp{position:absolute;left:-12%;top:38%;width:124%;height:24%;border-radius:4px;display:none;pointer-events:none;background:linear-gradient(#e6b877,#a86a2c);border:1.5px solid #5b3410;box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.er6hl .rp.rt{display:block;transform:rotate(32deg)}
+.er6hl .rp.lt{display:block;transform:rotate(-32deg)}
+.er6hl.fx .rp{background:linear-gradient(#78716c,#44403c);border-color:#1c1917}
+.er6mb{position:absolute;width:7.5%;transform:translate(-50%,-50%);opacity:0;pointer-events:none;transition:left .23s ease-in,top .23s ease-in;z-index:3}
+.er6mb.on{opacity:1}
+/* bảng 20 nút */
+.er6pn{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:290px;margin:10px auto;padding:14px;background:linear-gradient(#64748b,#334155);border:4px solid #a16207;border-radius:14px}
+.er6pn button{aspect-ratio:1;border-radius:50%;border:3px solid #0f172a;background:radial-gradient(circle at 40% 35%,#64748b,#1e293b);transition:background .2s,box-shadow .2s}
+.er6pn button.on{background:radial-gradient(circle at 40% 35%,#dcfce7,#22c55e 55%,#15803d);box-shadow:0 0 10px #4ade80}
+/* 4 hốc */
+.er6sks{display:flex;gap:10px;justify-content:center;margin:12px 0}
+.er6sks button{width:62px;height:62px;border-radius:50%;border:4px solid #a16207;background:radial-gradient(circle,#1f2937,#4b5563);padding:6px}
+.er6sks button img{width:100%;height:100%;object-fit:contain;animation:erin .3s ease-out}
+/* thước đo */
+.er6st{position:relative;width:110px;height:320px;margin:10px auto;background:linear-gradient(90deg,#d6a96b,#e9c48f 50%,#c99558);border:3px solid #7c4a12;border-radius:6px}
+.er6st i{position:absolute;left:0;width:34%;border-top:2px solid #422006;font-style:normal}
+.er6st i b{position:absolute;left:115%;top:-9px;font-size:13px;color:#422006}
+.er6st .mk{position:absolute;left:190%;top:-3px;width:26px;height:3px;border-radius:2px;background:#475569;transform:rotate(-10deg);box-shadow:0 0 0 5px rgba(253,224,71,.55);animation:er6pul 1.4s ease-in-out infinite}
+.er6st .lens{position:absolute;right:-66px;width:56px;pointer-events:none;animation:erin .4s ease-out}
+/* bệ phóng to */
+.er6gw{display:flex;align-items:center;gap:14px;justify-content:center;margin:10px 0}
+.er6ky{width:150px;height:150px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#fef9c3,#fde68a 50%,#d97706);box-shadow:0 0 18px #fde68a;overflow:visible}
+.er6ky img{width:34px;transition:transform .8s cubic-bezier(.3,1.5,.5,1);filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.er6sl{display:flex;flex-direction:column;align-items:center;gap:6px}
+.er6sl input{writing-mode:vertical-lr;direction:rtl;height:140px;width:28px;accent-color:#d97706}
+.er6sl b{font-size:14px}
+/* que diêm */
+.er6ms button{position:absolute;border:0;padding:0;background:transparent}
+.er6ms button.h{width:22%;height:7%;transform:translateY(-50%)}
+.er6ms button.v{width:7%;height:22%;transform:translateX(-50%)}
+.er6ms button i{position:absolute;border-radius:3px;background:linear-gradient(#f3d9a4,#d4a464);border:1px solid #7c4a12;opacity:.08;transition:opacity .2s,transform .2s}
+.er6ms button.h i{left:6%;right:6%;top:36%;height:28%}
+.er6ms button.v i{top:6%;bottom:6%;left:36%;width:28%}
+.er6ms button i::after{content:'';position:absolute;width:9px;height:9px;border-radius:50%;background:#dc2626;border:1px solid #7f1d1d}
+.er6ms button.h i::after{right:-4px;top:50%;transform:translateY(-50%)}
+.er6ms button.v i::after{top:-4px;left:50%;transform:translateX(-50%)}
+.er6ms button.on i{opacity:1}
+.er6ms button.pk i{opacity:.75;transform:scale(1.08);box-shadow:0 0 8px #fde047;background:#fde68a}
+.er6ms button:not(.on):not(.pk) i::after{display:none}
+/* xếp khối */
+.er6scs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+.er6lb{text-align:center}
+.er6lb .sc{position:relative;aspect-ratio:1;background-size:100% 100%;border-radius:6px}
+.er6lb .sc i{position:absolute;width:22%;height:24%;box-sizing:border-box}
+.er6lb .sc i.tg{border:2px dashed #475569}
+.er6lb .sc i.cu{background:rgba(30,41,59,.6)}
+.er6lb .sc i.tg.cu{background:rgba(22,101,52,.65);border-color:#15803d}
+.er6lb small{font-size:11px;color:#78350f}
+.er6mat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:230px;margin:8px auto;padding:10px;background:repeating-linear-gradient(45deg,#e9c46a 0 6px,#d4a84b 6px 12px);border-radius:10px;border:3px solid #92400e}
+.er6mat small{grid-column:1/-1;text-align:center;font-size:11px;color:#422006}
+.er6mat button{position:relative;aspect-ratio:1;border:2px solid #92400e;border-radius:6px;background:rgba(255,247,237,.6);padding:0;overflow:hidden}
+.er6mat button i{position:absolute;left:18%;width:64%;height:24%;background:linear-gradient(#fca5a5,#ef4444);border:1.5px solid #7f1d1d;border-radius:3px;animation:erin .2s ease-out}
+/* giấy gấp */
+.er6fs{display:flex;align-items:center;justify-content:center;gap:4px;margin:6px 0}
+.er6fs svg{width:70px;height:70px}
+.er6fs b{color:#a16207}
+.er6fs .pp{fill:#fff;stroke:#78350f;stroke-width:1}
+.er6fs .cr{stroke:#94a3b8;stroke-width:.8;stroke-dasharray:2 1.5}
+.er6fs .ar{fill:none;stroke:#d97706;stroke-width:1.4;stroke-linecap:round}
+.er6fs .hl{fill:#422006}
+.er6fg{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:220px;margin:8px auto;background:#fff;border:2px solid #78350f}
+.er6fg button{aspect-ratio:1;border:1px dashed #cbd5e1;background:#fff;padding:0;position:relative}
+.er6fg button.on::after{content:'';position:absolute;inset:32%;border-radius:50%;background:#422006;animation:erin .2s ease-out}
 </style>
 </head>
 <body>
@@ -2068,9 +2194,9 @@ function gxSave(){LS.set('gx',S.gx);LS.set('gxi',S.gxi);API.saveProfile({gxj:JSO
 function mergeGx(j,ji){let o={},oi={};try{o=JSON.parse(j||'{}')}catch(e){}try{oi=JSON.parse(ji||'{}')}catch(e){}let add=0;for(const k in o)if(S.gx[k]==null){S.gx[k]=+o[k]||0;add++}for(const k in oi)if(!S.gxi[k])S.gxi[k]=oi[k];LS.set('gx',S.gx);LS.set('gxi',S.gxi);if(Object.keys(S.gx).length>Object.keys(o).length)gxSave();return add>0}
 function gxAdd(k,v,ti,t){if(S.gx[k]!=null)return false;S.gx[k]=v;S.gxi[k]=[ti||'',t||Date.now()];gxSave();try{pushId()}catch(e){}return true}
 // cộng bù điểm thưởng cho các ván Escape Room đã thắng trước khi có tính năng này
-function erBackfill(L){const prev=ERL&&ERL.id;for(const g of L){try{if(!g||g.type!=='er'||!g.id||(S.gx['er:'+g.id]!=null&&S.gx['erw:'+g.id]!=null))continue;const ps=g.pl||[g.by];if(!ps.includes(NET.uid))continue;const lv=g.lv||1;let s;if(lv===5)s=er5State(g,er5Params(g.sd||1));else if(lv===4)s=er4State(g,er4Params(g.sd||1));else if(lv===3)s=er3State(g,er3Params(g.sd||1));else{erUse(lv);s=erState(g)}if(s&&s.win)erBonus(g,ps,s)}catch(e){}}if(prev)erUse(prev);
+function erBackfill(L){const prev=ERL&&ERL.id;for(const g of L){try{if(!g||g.type!=='er'||!g.id||(S.gx['er:'+g.id]!=null&&S.gx['erw:'+g.id]!=null))continue;const ps=g.pl||[g.by];if(!ps.includes(NET.uid))continue;const lv=g.lv||1;let s;if(lv===6)s=er6State(g,er6Params(g.sd||1));else if(lv===5)s=er5State(g,er5Params(g.sd||1));else if(lv===4)s=er4State(g,er4Params(g.sd||1));else if(lv===3)s=er3State(g,er3Params(g.sd||1));else{erUse(lv);s=erState(g)}if(s&&s.win)erBonus(g,ps,s)}catch(e){}}if(prev)erUse(prev);
   // ván cũ đã bị xoá khỏi máy chủ: dựa vào kỷ lục lưu trên máy, mỗi màn đã thắng được tính 1 ván
-  ['erbest','erbest2','erbest3','erbest4','erbest5'].forEach((bk,i)=>{const lv=i+1,b=LS.get(bk,{}),ti='Escape Room · Màn '+lv;if(!b||b.t==null||S.gx['erb:'+lv]!=null)return;if(Object.keys(S.gx).some(k=>k.startsWith('erw:')&&(S.gxi[k]||[])[0]===ti))return;gxAdd('erb:'+lv,500+500*Math.max(0,3-Math.min(3,+b.h||0)),ti+' (ván cũ)')})}
+  ['erbest','erbest2','erbest3','erbest4','erbest5','erbest6'].forEach((bk,i)=>{const lv=i+1,b=LS.get(bk,{}),ti='Escape Room · Màn '+lv;if(!b||b.t==null||S.gx['erb:'+lv]!=null)return;if(Object.keys(S.gx).some(k=>k.startsWith('erw:')&&(S.gxi[k]||[])[0]===ti))return;gxAdd('erb:'+lv,500+500*Math.max(0,3-Math.min(3,+b.h||0)),ti+' (ván cũ)')})}
 function openPts(){const sh=document.createElement('div');sh.className='sheet';document.body.appendChild(sh);const wins=Object.keys(S.gw||{}).length,E=Object.entries(S.gx||{}).filter(([k,v])=>v).map(([k,v])=>{const i=S.gxi[k]||[];return{v,n:(k.startsWith('erh:')?'Mua 1 gợi ý · ':k.startsWith('erw:')||k.startsWith('erb:')?'Thắng · ':'Gợi ý chưa dùng · ')+(i[0]||'Escape Room'),t:i[1]||0}}).sort((a,b)=>b.t-a.t);
   sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">⭐ Điểm của bạn: ${myPts().toLocaleString('vi')}</h2><button class="ib" id="x">${I.x}</button></div><p class="mut" style="margin:4px 0 10px">Mỗi người có điểm riêng. Thắng các trò chơi thường: +${PTS} điểm mỗi ván. Thắng Escape Room: +500 điểm, cộng thêm 500 điểm cho mỗi gợi ý chưa dùng (chơi 1 mình tính là còn đủ 3). Mua thêm 1 gợi ý: −${ER_HB} điểm.</p>
   <div class="gph"><div><span>🏆 ${wins} ván thắng trò chơi thường</span><b>+${(wins*PTS).toLocaleString('vi')}</b></div>${E.map(x=>`<div><span>${esc(x.n)}${x.t?`<small>${new Date(x.t).toLocaleString('vi',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</small>`:''}</span><b class="${x.v<0?'neg':''}">${x.v>0?'+':''}${x.v.toLocaleString('vi')}</b></div>`).join('')}</div></div>`;
@@ -2259,7 +2385,7 @@ function drawSet(){const e=$('#set');const M=(S.couple&&S.couple.members)||[],ow
   <div class="card"><h2>Về vị trí khi tắt app</h2><p class="mut" style="margin-top:0">Đây là ứng dụng web nên điện thoại chỉ cho gửi vị trí <b>khi app đang mở</b>. Mỗi lần mở app là vị trí mới được gửi ngay, và mọi người luôn thấy “cập nhật lúc nào”. Nút 🔔 để nhờ ai đó mở app cập nhật.</p>
     <p class="mut">Nếu muốn vị trí tự cập nhật cả khi đã tắt app, có thể bật thêm <b>Chia sẻ vị trí của Google Maps</b> (Android và iPhone) hoặc <b>Tìm (Find My)</b> nếu mọi người dùng iPhone.</p></div>
   <div class="card"><h2>Rời nhóm</h2><p class="mut" style="margin-top:0">Xoá vị trí của bạn khỏi máy chủ và rời khỏi nhóm này.</p><button class="btn red w" id="lv">Rời nhóm</button></div>
-  <p class="mut" style="text-align:center">Everything · phiên bản 125${DEMO?' · xem thử':''}</p>`;
+  <p class="mut" style="text-align:center">Everything · phiên bản 126${DEMO?' · xem thử':''}</p>`;
   if($('#lo'))$('#lo').onclick=logout;
   if($('#mkacc'))$('#mkacc').onclick=async ev=>{const u=normU($('#us').value),p=$('#pw').value;if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
     ev.target.disabled=true;try{await API.register(u,p);S.user=u;LS.set('user',u);await API.saveProfile({name:S.name,user:u,code:S.code});toast('Đã tạo tài khoản ✅');drawSet()}catch(er){ev.target.disabled=false;toast(errMsg(er),4500)}};
@@ -2879,7 +3005,7 @@ function erParams(sd){const R=erRng(sd),ri=(a,b)=>a+Math.floor(R()*(b-a+1)),sh=a
   do{P.mel=Array.from({length:6},()=>ri(0,2))}while(new Set(P.mel).size<3);
   P.bk=[ri(1,3),ri(1,7)];P.ing=sh(ER_ING);P.tm=ri(0,3)*10;P.temp=P.tg*10+P.tm;return P}
 // phát lại nhật ký → trạng thái
-function erState(g){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,i)=>E.push(Object.assign({u,i},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a.i-b.i));
+function erState(g){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
   const S={op:{},loc:{},bowl:[],pot:[],hints:[],win:0,winT:0,last:null,sw:{}};Object.keys(ERI).forEach(k=>S.loc[k]=ERI[k][2]?'c':'');
   // ít người hơn 3: cửa vào phòng trống mở sẵn
   if(ERL.id===1){if(pl.length<2)S.op.dA=1;if(pl.length<3)S.op.dB=1}
@@ -2920,6 +3046,8 @@ const erHFree=S=>S.hints.filter(h=>!h.b).length,erHBought=S=>S.hints.some(h=>h.b
 const erHLeft=(S,solo)=>solo?'🚫':(3-erHFree(S))||(erHBought(S)?0:'+');
 const erHLab=(S,n)=>{const h=S.hints.find(x=>x.n===n);return h&&h.b?'Gợi ý mua thêm':'Gợi ý '+(S.hints.filter(x=>!x.b).findIndex(x=>x.n===n)+1)+'/3'};
 // L: [điều kiện, gợi ý 1, gợi ý cụ thể hơn...]. Không lặp gợi ý đã nói; hỏi lại cùng việc thì nói rõ hơn.
+function erTurnFx(s,d){if(!s)return;clearTimeout(s.__tt);s.classList.remove('er3turnr','er3turnl');void s.offsetWidth;s.classList.add('er3turn'+(d>0?'r':'l'));s.__tt=setTimeout(()=>s.classList.remove('er3turnr','er3turnl'),280)}
+function erSetH(el,h){if(el&&el.__h!==h){el.__h=h;el.innerHTML=h}}
 function erPickH(L,S){const got=new Set(S.hints.map(h=>h.n));let fb=null;for(const x of L){if(!x[0])continue;const t=x.slice(1).filter(Boolean);const nw=t.find(y=>!got.has(y));if(nw)return nw;if(!fb)fb=t[t.length-1]}return fb||L[L.length-1][1]}
 function erAsk(S,o){if(S.win)return;if(o.solo)return o.bubble('Chơi một mình thì không có gợi ý. Rủ thêm bạn để được 3 gợi ý nhé!',3200);
   const left=3-erHFree(S),hd=t=>`<div class="erhd"><img src="assets/${o.img}" alt=""><div><b>${o.head}</b><small>${t}</small></div></div>`;
@@ -3038,6 +3166,7 @@ const ERS=(()=>{let ac=null,sfx=null,mus=null,noiseB=null,musOn=false,timer=0,ne
     tham:{bpm:70,ch:[[45,[57,60,64]],[41,[57,60,65]],[48,[55,60,64]],[40,[56,59,64]]],sc:[69,71,72,76,79,81]},// La thứ: tò mò, nhẹ nhàng
     cay:{bpm:64,ch:[[41,[57,60,65]],[38,[57,62,65]],[46,[58,62,65]],[48,[55,60,64]]],sc:[72,74,77,79,81,84]},
     tranh:{bpm:66,ch:[[43,[55,59,62]],[40,[55,59,64]],[36,[55,60,64]],[38,[54,57,62]]],sc:[71,74,76,79,81,83]},// Son trưởng: bảo tàng đêm trăng
+    xuong:{bpm:92,ch:[[48,[60,64,67]],[53,[57,60,65]],[50,[57,62,65]],[43,[55,59,62]]],sc:[72,74,76,77,79,84]},// Đô trưởng: xưởng vui nhộn
     tau:{bpm:84,ch:[[38,[57,62,66]],[45,[57,61,64]],[47,[59,62,66]],[43,[55,59,62]]],sc:[74,76,78,81,83,86]}// Fa trưởng: rừng đêm thần tiên
   };
   let rnd=1;const R=()=>(rnd=(rnd*16807)%2147483647)/2147483647;
@@ -3060,7 +3189,7 @@ const ER_NOTE=[523,659,784,587,698];
 // tạo ván
 const erLocked=()=>{if(Date.now()>=ER_OPEN)return false;const m=Math.ceil((ER_OPEN-Date.now())/60000);toast('🔒 Escape Room mở lúc 22:00 tối nay (còn '+(m>=60?Math.floor(m/60)+' giờ '+(m%60)+' phút':m+' phút')+')');return true};
 let ER_NEWLV=0;
-function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3'],[4,'🚂','Chuyến Tàu Ngân Hà','Góc nhìn thứ nhất · đi theo từng ga','erbest4'],[5,'🖼️','Bảo Tàng Tranh Biết Đi','Góc nhìn thứ nhất · bước vào trong tranh','erbest5']];
+function erPick(fn){const sh=document.createElement('div');sh.className='sheet';const L=[[1,'🧁','Tiệm Bánh Bí Mật của Bà Sáu','Mỗi người bắt đầu một phòng riêng','erbest'],[2,'🎩','Căn Cứ Bí Mật của Hội Áo Choàng Đen','Cả đội bắt đầu cùng nhau · khó hơn','erbest2'],[3,'🍄','Ngôi Nhà Cây của Bà Tiên Nấm','Góc nhìn thứ nhất · khó nhất','erbest3'],[4,'🚂','Chuyến Tàu Ngân Hà','Góc nhìn thứ nhất · đi theo từng ga','erbest4'],[5,'🖼️','Bảo Tàng Tranh Biết Đi','Góc nhìn thứ nhất · bước vào trong tranh','erbest5'],[6,'🔧','Xưởng Phát Minh Tí Hon','Góc nhìn thứ nhất · đổi cỡ To / Tí Hon','erbest6']];
   sh.innerHTML=`<div><div class="row"><h2 class="grow" style="margin:0">🗝️ Chọn màn chơi</h2><button class="ib" id="x">${I.x}</button></div><p class="mut">Các màn độc lập, chơi màn nào trước cũng được.</p><div class="erlv">${L.map(l=>{const b=LS.get(l[4],{});return`<button data-lv="${l[0]}"><span>${l[1]}</span><div><b>Màn ${l[0]}: ${l[2]}</b><small>${l[0]===3&&er3Locked(1)?'🔒 Mở lúc 22:00 thứ Bảy 28/11':l[3]+(b.t?' · kỷ lục '+b.t+' phút':'')}</small></div></button>`}).join('')}</div></div>`;
   document.body.appendChild(sh);sh.querySelector('#x').onclick=()=>sh.remove();sh.onclick=ev=>{if(ev.target===sh)sh.remove()};sh.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{if(+b.dataset.lv===3&&er3Locked())return;sh.remove();fn(+b.dataset.lv)})}
 function erSolo(lv){if(erLocked())return;if(!lv)return erPick(erSolo);const id='L_er'+Date.now().toString(36),now=Date.now();const o={id,type:'er',lv,by:NET.uid,t:now,upd:now,st:'wait',pl:[NET.uid],inv:[],sd:1+Math.floor(Math.random()*1e9),local:true};lgPut(id,o);loadGames();openEr(id)}
@@ -3074,7 +3203,7 @@ function er2Guide(){return`<div class="ergdh"><img src="assets/er2-u-nhim.png" a
       <h3>💡 Lời khuyên</h3><p>Chia nhau tìm khắp phòng rồi kể cho nhau nghe: con số, ký hiệu, màu sắc. Manh mối ở phòng này thường dùng ở phòng sau.</p>`}
 async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.remove();const gm=$('.gm');if(gm)gm.remove();
   const v=document.createElement('div');v.className='erv';v.dataset.id=id;document.body.appendChild(v);const loc=isLocal(id),me=NET.uid;
-  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);if(g.lv===4)return openEr4(id,v,g);if(g.lv===5)return openEr5(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  let g=await gGet(id);if(!g){v.remove();return toast('Không tìm thấy ván này')}if(g.lv===3)return openEr3(id,v,g);if(g.lv===4)return openEr4(id,v,g);if(g.lv===5)return openEr5(id,v,g);if(g.lv===6)return openEr6(id,v,g);erUse(g.lv||1);v.classList.toggle('erv2',ERL.id===2);ERS.start(ERL.mus);const unl=()=>{ERS.unlock();ERS.start(ERL.mus)};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
   const P=ERL.params(g.sd||1);let S=erState(g),myE=(g['e_'+me]||[]).slice(),sel=null,mode='',timer=null,raf=0,modal=null,cool={},seenHints=S.hints.length,lastWin=0,ended=false,peek=null;
   // nhân vật: vị trí hiển thị (mượt) và đích
   const CH={};
@@ -3125,7 +3254,7 @@ async function openEr(id){if(erLocked())return;const old=$('.erv');if(old)old.re
     // điểm chạm
     st().querySelector('.erhs').innerHTML=ER_HS[r].filter(h=>h[0]!=='trap'||S.op.rug).map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('');
     // hiệu ứng phòng: thảm cuộn, cửa đã mở
-    let fx='';if(ERL.id===1&&r===3&&S.op.rug)fx+=`<img class="ertrap" src="assets/er-o-tham.png" alt="">`;st().querySelector('.erfx').innerHTML=fx;
+    let fx='';if(ERL.id===1&&r===3&&S.op.rug)fx+=`<img class="ertrap" src="assets/er-o-tham.png" alt="">`;erSetH(st().querySelector('.erfx'),fx);
     // túi đồ
     const B=erBag(S,me);if(sel&&!B.includes(sel))sel=null;{const nOp=Object.keys(S.op).length,mine=Date.now()-(myE.length?myE[myE.length-1].t:0)<1500;if(draw.nOp!=null&&nOp>draw.nOp&&!mine)ERS.fx.team();if(draw.bag&&B.some(k=>!draw.bag.includes(k))&&!mine)ERS.fx.get();draw.nOp=nOp;draw.bag=B.slice()}v.querySelector('#erbg').innerHTML=B.length?B.map(k=>`<button data-i="${k}" class="${sel===k?'on':''}">${im(k)}</button>`).join(''):'';
     v.querySelector('#erbt').textContent=sel?ERI[sel][0]:B.length?'Chạm để chọn':'Túi đang trống';
@@ -3461,7 +3590,7 @@ function er3Params(sd){const R=erRng(sd*13+5),ri=(a,b)=>a+Math.floor(R()*(b-a+1)
   do{P.mel=[...Array(6)].map(()=>ri(0,6))}while(new Set(P.mel).size<4||P.mel.some((x,i)=>i&&x===P.mel[i-1]));
   {const b=[0,1,2,3,4,5,6,7,8];let e=8,last=-1;for(let k=0;k<90||b.every((x,i)=>x===i);k++){const nb=[e-3,e+3,e%3?e-1:-1,e%3<2?e+1:-1].filter(x=>x>=0&&x<9&&x!==last);const nx=nb[ri(0,nb.length-1)];[b[e],b[nx]]=[b[nx],b[e]];last=e;e=nx}P.sld=b}
   P.M=er3Mirrors(R);return P}
-function er3State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,i)=>E.push(Object.assign({u,i},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a.i-b.i));
+function er3State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
   const S={op:{},loc:{},hints:[],win:0,winT:0,dk:{},lvT:{},wt:0,pet:{},tt:null,last:null};Object.keys(ERI3).forEach(k=>S.loc[k]=ERI3[k][2]?'c':'');
   const W=pl.length>=3?6000:pl.length===2?12000:20000,bag=u=>'b:'+u,avail=k=>S.loc[k]==='c'&&(S.op[ERI3[k][2]]||ER3_FREE[ERI3[k][2]]);
   E.forEach(e=>{const u=e.u;switch(e.a){
@@ -3534,7 +3663,7 @@ async function openEr3(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
     draw();loop()}
   const room=()=>myU().r,wall=()=>myU().w||0,dark=r=>!!S.dk[r];
-  function turn(d){const r=room(),n=ER3_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();const s=st();s.classList.add('er3turn'+(d>0?'r':'l'));setTimeout(()=>s.classList.remove('er3turnr','er3turnl'),260);draw()}
+  function turn(d){const r=room(),n=ER3_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();erTurnFx(st(),d);draw()}
   function goRoom(r,w){ERS.fx.door();setU({r,w});const s=st();s.classList.add('erfade');setTimeout(()=>s.classList.remove('erfade'),350);draw()}
   // các lớp phủ theo trạng thái
   function fxHtml(r,w){const o=(k,x,y,ww,cls)=>`<img class="er3o ${cls||''}" src="assets/er3-${k}.png" alt="" style="left:${x}%;top:${y}%;width:${ww}%">`;let h='';
@@ -3562,7 +3691,7 @@ async function openEr3(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     st().querySelector('.erbg').style.backgroundImage=`url(assets/er3-${R.w[w]}.jpg)`;v.querySelector('#errn').textContent=R.n+(R.w.length>1?` · ${'①②③④'[w]}`:'');
     v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
     const dk=dark(r),dkEl=st().querySelector('.er3dk');dkEl.className='er3dk'+(dk?' on':'')+` w${r}${w}`;
-    st().querySelector('.er3fx').innerHTML=fxHtml(r,w);st().querySelector('.er3gl').innerHTML=glowHtml(r,w);
+    erSetH(st().querySelector('.er3fx'),fxHtml(r,w));erSetH(st().querySelector('.er3gl'),glowHtml(r,w));
     st().querySelector('.erhs').innerHTML=ER3_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+(r===3?`<button class="er3down" data-h="down">⬇ Xuống thư viện</button>`:'');
     // bạn cùng phòng
     const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}</span></button>`}).join('')}
@@ -3763,7 +3892,7 @@ function er4Params(sd){const R=erRng(sd*17+9),ri=(a,b)=>a+Math.floor(R()*(b-a+1)
   P.lost=sh(ER4_LOST).slice(0,3);P.lc=P.lost.map(t=>er4Clues(t,R));
   P.glo=R();P.lim=ri(4,6);P.c0=ri(620,760);P.c1=P.c0-ri(130,170);P.st=ri(90,200);
   return P}
-function er4State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,i)=>E.push(Object.assign({u,i},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a.i-b.i));
+function er4State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
   const S={op:{},loc:{},hints:[],win:0,winT:0,ve:0,happy:{},fuel:0,gaT:0,last:null,plate:{}};Object.keys(ERI4).forEach(k=>S.loc[k]=ERI4[k][2]?'c':'');
   const bag=u=>'b:'+u,avail=k=>S.loc[k]==='c'&&(S.op[ERI4[k][2]]||ER4_FREE[ERI4[k][2]]);
   // kính: chia theo thứ tự ngẫu nhiên của ván
@@ -3839,7 +3968,7 @@ async function openEr4(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
     draw();loop()}
   const room=()=>myU().r,wall=()=>myU().w||0;
-  function turn(d){const r=room(),n=ER4_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();const s=st();s.classList.add('er3turn'+(d>0?'r':'l'));setTimeout(()=>s.classList.remove('er3turnr','er3turnl'),260);draw()}
+  function turn(d){const r=room(),n=ER4_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();erTurnFx(st(),d);draw()}
   function goRoom(r,w){ERS.fx.door();setU({r,w,mz:null});const s=st();s.classList.add('erfade');setTimeout(()=>s.classList.remove('erfade'),350);draw()}
   const moving=()=>S.gaT&&Date.now()-S.gaT<20000;
   // cảnh ngoài cửa sổ
@@ -3858,7 +3987,7 @@ async function openEr4(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     const bgk=r===0&&w===0&&op('dA')?'d1':r===2&&w===2&&op('dC')?'d2':R.w[w];
     st().querySelector('.erbg').style.backgroundImage=`url(assets/er4-${bgk}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②③④'[w]}`;
     v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
-    st().querySelector('.er4win').innerHTML=winHtml(r,w);st().querySelector('.er3fx').innerHTML=fxHtml(r,w);
+    erSetH(st().querySelector('.er4win'),winHtml(r,w));erSetH(st().querySelector('.er3fx'),fxHtml(r,w));
     const wo=worn(),tn=st().querySelector('.er4tint');tn.style.background=wo?ER4_GL[wo][1]:'transparent';tn.classList.toggle('on',!!wo);
     st().querySelector('.erhs').innerHTML=ER4_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+ER4_K.map((k,i)=>k[2]===r&&k[3]===w&&kHere(i)?`<div class="erh" data-h="k${i}" style="left:${i===1?70:3}%;top:${i===2?60:53}%;width:27%;height:23%"></div>`:'').join('')+(r>0?`<button class="er3down" data-h="back">⬅ Về ${ER4_R[r-1].n.toLowerCase()}</button>`:'');
     const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}</span></button>`}).join('')}
@@ -4067,7 +4196,7 @@ function er5Params(sd){const R=erRng(sd*31+5),ri=(a,b)=>a+Math.floor(R()*(b-a+1)
   P.nn=ri(0,ER5_NN.length-1);
   return P}
 function er5GearPos(P){const r=P.gp.map(i=>ER5_GR[i]),rs=[6,...r,6],A=P.ga?[36,-36,36,-36]:[-36,36,-36,36];let x=P.ga?24:39,y=17;const pos=[[x,y]];for(let k=0;k<4;k++){const L=rs[k]+rs[k+1]+.8,a=A[k]*Math.PI/180;x+=Math.sin(a)*L;y+=Math.cos(a)*L;pos.push([x,y])}const xs=pos.map(q=>q[0]),ys=pos.map(q=>q[1]),dx=31.5-(Math.min(...xs)+Math.max(...xs))/2,dy=48-(Math.min(...ys)+Math.max(...ys))/2;return{pos:pos.map(([a,b])=>[a+dx,b+dy]),rs}}
-function er5State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,i)=>E.push(Object.assign({u,i},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a.i-b.i));
+function er5State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
   const S={op:{},loc:{},hints:[],win:0,winT:0,home:{},peg:[null,null,null],nn:{},hp:2,last:null};Object.keys(ERI5).forEach(k=>S.loc[k]=ERI5[k][2]?'c':'');
   const bag=u=>'b:'+u,avail=k=>S.loc[k]==='c'&&(S.op[ERI5[k][2]]||ER5_FREE[ERI5[k][2]]),pat=ER5_NN[P.nn].join('');
   E.forEach(e=>{const u=e.u;switch(e.a){
@@ -4149,7 +4278,7 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
     draw();loop()}
   const room=()=>myU().r,wall=()=>myU().w||0;
-  function turn(d){const r=room(),n=ER5_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();const s=st();s.classList.add('er3turn'+(d>0?'r':'l'));setTimeout(()=>s.classList.remove('er3turnr','er3turnl'),260);draw()}
+  function turn(d){const r=room(),n=ER5_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();erTurnFx(st(),d);draw()}
   function goRoom(r,w){ERS.fx.door();setU({r,w});const s=st();s.classList.add(r?'er5in':'erfade');setTimeout(()=>s.classList.remove('erfade','er5in'),500);draw()}
   // bước vào tranh: đồ trong túi có thể biến đổi
   function enter(k){const r=k+1,da=has('da'),bn=has('binh'),oc=has('oc');goRoom(r,0);
@@ -4188,7 +4317,7 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
   function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER5_R[r];
     st().querySelector('.erbg').style.backgroundImage=`url(assets/er5-${bgKey(r,w)}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②③④'[w]}`;
     v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
-    st().querySelector('.er3fx').innerHTML=fxHtml(r,w);
+    erSetH(st().querySelector('.er3fx'),fxHtml(r,w));
     st().querySelector('.erhs').innerHTML=ER5_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('');
     const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}</span></button>`}).join('')}
     const B=bag(me);if(sel&&!B.includes(sel))sel=null;{const nOp=Object.keys(S.op).length,mine=Date.now()-(myE.length?myE[myE.length-1].t:0)<1500;if(draw.nOp!=null&&nOp>draw.nOp&&!mine)ERS.fx.team();if(draw.bag&&B.some(k=>!draw.bag.includes(k))&&!mine)ERS.fx.get();draw.nOp=nOp;draw.bag=B.slice()}
@@ -4243,7 +4372,7 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     return`<div class="ermh">${title}</div>${extra||''}${items.length?`<div class="erpk">${items.map(k=>`<button data-pk="${k}">${im(k)}<span>${ERI5[k][0]}</span></button>`).join('')}</div>`:'<p class="erem">Không còn gì ở đây.</p>'}`}
   // ===== Cửa sổ cận cảnh =====
   function openModal(fn){if(modal)modal.remove();else ERS.fx.open();mFn=fn;modal=document.createElement('div');modal.className='erm';v.appendChild(modal);refreshModal()}
-  function refreshModal(){if(!modal)return;const o=typeof mFn==='function'?mFn():mFn;if(!o)return closeModal();const sc=modal.querySelector('.ermb');const top=sc?sc.scrollTop:0;modal.innerHTML=`<div class="ermb ${o.cls||''}"><button class="erx" id="ermx">✕</button>${o.html}</div>`;modal.querySelector('.ermb').scrollTop=top;modal.querySelector('#ermx').onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
+  function refreshModal(){if(!modal)return;const o=typeof mFn==='function'?mFn():mFn;if(!o)return closeModal();const key=(o.cls||'')+'|'+o.html;if(modal.__h===key)return;modal.__h=key;const sc=modal.querySelector('.ermb');const top=sc?sc.scrollTop:0;modal.innerHTML=`<div class="ermb ${o.cls||''}"><button class="erx" id="ermx">✕</button>${o.html}</div>`;modal.querySelector('.ermb').scrollTop=top;modal.querySelector('#ermx').onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
     modal.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{const k=b.dataset.pk;ev('pk',{i:k});ERS.fx.pick();bubble('Đã nhặt: '+ERI5[k][0]);refreshModal()});if(o.bind)o.bind(modal)}
   function closeModal(){if(modal){modal.remove();ERS.fx.close()}if(mFn&&mFn.onClose)mFn.onClose();modal=null;mFn=null;draw()}
   const done=(s,msg,c,title,extra)=>{ev('op',{s});erDing();bubble(msg,3500);mFn=()=>({html:pickList(c,title,extra||'')});refreshModal()};
@@ -4253,32 +4382,35 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
     const f=()=>({cls:'er3wide',html:`<div class="ermh">⛸️ Hồ băng</div><p class="ermp">Trượt qua hồ tới chiếc rương. Trên băng trơn, bạn trượt mãi tới khi đụng tảng đá hoặc mép hồ mới dừng.</p>
       <div class="er5z" style="background-image:url(assets/er5-z1.jpg)">${L.rk.map(i=>`<i class="er5rk" style="left:${cx(i)}%;top:${cy(i)}%"></i>`).join('')}<i class="er5ch" style="left:${cx(L.g)}%;top:${cy(L.g)}%"></i><img class="er5ck" src="assets/er5-k-cua.png" alt="" style="left:${cx(L.g)}%;top:${cy(L.g)-6}%"><img class="er5me" src="${por(Math.max(0,myU().c))}" alt="" style="left:${cx(p)}%;top:${cy(p)}%"></div>
       ${pad}<div class="erbtn3"><button id="er5rs">↺ Về bờ</button></div>`,
-      bind:m=>{m.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const q=er5SlideGo(L.rk,p,+b.dataset.d);if(q===p){ERS.fx.jam();return}p=q;n++;ERS.fx.step();if(p===L.g&&!op('slide'))return done('slide','Bạn trượt tới rương! Nắp rương bật mở, Bạn Cua Đỏ reo lên mừng rỡ.','slide','🧰 Chiếc rương bên kia hồ');refreshModal()});
-        m.querySelector('#er5rs').onclick=()=>{p=L.s;n=0;ERS.fx.click();refreshModal()}}});return f}
+      bind:m=>{let busy=0;const mv=()=>{const e=m.querySelector('.er5me');if(e){e.style.left=cx(p)+'%';e.style.top=cy(p)+'%'}};m.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{if(busy)return;const q=er5SlideGo(L.rk,p,+b.dataset.d);if(q===p){ERS.fx.jam();return}p=q;n++;ERS.fx.step();mv();if(p===L.g&&!op('slide')){busy=1;setTimeout(()=>{busy=0;if(modal&&mFn===f)done('slide','Bạn trượt tới rương! Nắp rương bật mở, Bạn Cua Đỏ reo lên mừng rỡ.','slide','🧰 Chiếc rương bên kia hồ')},450)}});
+        m.querySelector('#er5rs').onclick=()=>{if(busy)return;p=L.s;n=0;ERS.fx.click();mv()}}});return f}
   // chở qua sông
-  function boatView(){const W=['cao','ga','thoc'],nm2={cao:'Cáo',ga:'Gà',thoc:'Thóc'};let side={cao:0,ga:0,thoc:0},bs=0,cargo=null,trips=0;
+  function boatView(){const W=['cao','ga','thoc'],nm2={cao:'Cáo',ga:'Gà',thoc:'Thóc'};let side={cao:0,ga:0,thoc:0},bs=0,cargo=null,trips=0,busy=0;
     const reset=()=>{side={cao:0,ga:0,thoc:0};bs=0;cargo=null;trips=0};
     const f=()=>({cls:'er3wide',html:`<div class="ermh">🚣 Chở qua sông</div><p class="ermp">Thuyền chở được bạn và <b>một</b> món. Vắng bạn thì cáo bắt gà, gà mổ thóc. Chạm vào một món để đưa lên hoặc xuống thuyền.</p>
       <div class="er5z" style="background-image:url(assets/er5-z2.jpg)">${W.map((k,i)=>cargo===k?'':`<button class="er5an" data-an="${k}" style="left:${side[k]?84:16}%;top:${22+i*27}%"><img src="assets/er5-i-${k}.png" alt=""></button>`).join('')}
         <div class="er5bt" style="left:${bs?58:42}%"><img src="${por(Math.max(0,myU().c))}" alt="">${cargo?`<button data-an="${cargo}"><img src="assets/er5-i-${cargo}.png" alt=""></button>`:''}</div><b class="er5lb l">Cầu gỗ</b><b class="er5lb r">Đảo nhỏ</b></div>
       <div class="erbtn3"><button id="er5go">🚣 Chèo sang ${bs?'cầu gỗ':'đảo'}</button><button id="er5rs">↺ Làm lại</button></div>`,
-      bind:m=>{m.querySelectorAll('[data-an]').forEach(b=>b.onclick=()=>{const k=b.dataset.an;if(cargo===k){cargo=null;side[k]=bs;ERS.fx.put()}else{if(side[k]!==bs)return bubble(nm2[k]+' đang ở bờ bên kia');if(cargo)return bubble('Thuyền chỉ chở được một món thôi');cargo=k;ERS.fx.pick()}refreshModal()});
-        m.querySelector('#er5rs').onclick=()=>{reset();ERS.fx.click();refreshModal()};
-        m.querySelector('#er5go').onclick=()=>{const left=bs;bs=1-bs;trips++;ERS.fx.step();const on=W.filter(k=>k!==cargo&&side[k]===left);
+      bind:m=>{m.querySelectorAll('[data-an]').forEach(b=>b.onclick=()=>{if(busy)return;const k=b.dataset.an;if(cargo===k){cargo=null;side[k]=bs;ERS.fx.put()}else{if(side[k]!==bs)return bubble(nm2[k]+' đang ở bờ bên kia');if(cargo)return bubble('Thuyền chỉ chở được một món thôi');cargo=k;ERS.fx.pick()}refreshModal()});
+        m.querySelector('#er5rs').onclick=()=>{if(busy)return;reset();ERS.fx.click();refreshModal()};
+        m.querySelector('#er5go').onclick=()=>{if(busy)return;busy=1;ERS.fx.step();const bt=m.querySelector('.er5bt');if(bt)bt.style.left=(bs?42:58)+'%';setTimeout(()=>{busy=0;if(!(modal&&mFn===f))return;const left=bs;bs=1-bs;trips++;const on=W.filter(k=>k!==cargo&&side[k]===left);
           let bad='';if(on.includes('cao')&&on.includes('ga'))bad='Vắng bạn, Cáo đuổi Gà chạy toán loạn! Mọi người phải về lại cầu gỗ.';else if(on.includes('ga')&&on.includes('thoc'))bad='Vắng bạn, Gà mổ tung bao thóc! Mọi người phải về lại cầu gỗ.';
           if(bad){erBuzz();reset();bubble(bad,3500);cd('boat',3,20);if(jam('boat'))return closeModal();return refreshModal()}
           if(cargo&&bs===1&&W.every(k=>k===cargo||side[k]===1)){side[cargo]=1;cargo=null}
-          if(W.every(k=>side[k]===1)&&!cargo&&!op('boat'))return done('boat','Cả ba đã sang đảo an toàn! Trên đảo, Bạn Chim Máy đang ngơ ngác, cạnh gốc dừa có một bánh răng nhỏ.','boat','🏝️ Đảo nhỏ');refreshModal()}}});return f}
+          if(W.every(k=>side[k]===1)&&!cargo&&!op('boat'))return done('boat','Cả ba đã sang đảo an toàn! Trên đảo, Bạn Chim Máy đang ngơ ngác, cạnh gốc dừa có một bánh răng nhỏ.','boat','🏝️ Đảo nhỏ');refreshModal()},650)}}});return f}
   // đong nước
-  function jugView(){const cap=[8,5,3],nmj=['xô to','xô vừa','xô nhỏ'],BX=[[19,45,21,29.5],[49,50,20,24.5],[77,56,15,18.5]];let a=[0,0,0],pick=-1;
+  function jugView(){const cap=[8,5,3],nmj=['xô to','xô vừa','xô nhỏ'],BX=[[19,45,21,29.5],[49,50,20,24.5],[77,56,15,18.5]];let a=[0,0,0],pick=-1,busy=0;
     const f=()=>({cls:'er3wide',html:`<div class="ermh">🪣 Giếng và ba cái xô</div><p class="ermp">Dưới đáy giếng có ngăn nhỏ, chỉ mở khi xô to có nước vừa đúng tới vạch đỏ. Chạm một xô để chọn, rồi chạm giếng để múc đầy, chạm xô khác để rót sang.</p>
-      <div class="er5z" style="background-image:url(assets/er5-z3.jpg)"><button class="er5wl" data-j="w"></button>${BX.map(([x,y,w,h],i)=>`<button class="er5jb ${pick===i?'on':''}" data-j="${i}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%"><i class="wt" style="height:${a[i]/cap[i]*100}%"></i>${[...Array(cap[i]-1).keys()].map(t=>`<i class="tk" style="bottom:${(t+1)/cap[i]*100}%"></i>`).join('')}${i===0?`<i class="rd" style="bottom:${P.jt/8*100}%"></i>`:''}</button>`).join('')}</div>
-      <div class="erbtn3">${pick>=0?`<button id="er5em">🫗 Đổ hết ${nmj[pick]}</button>`:''}<button id="er5rs">↺ Đổ hết cả ba</button></div>`,
-      bind:m=>{m.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const j=b.dataset.j;if(j==='w'){if(pick<0)return bubble('Chọn một cái xô trước rồi chạm giếng để múc');a[pick]=cap[pick];ERS.fx.pour?ERS.fx.pour():ERS.fx.put();pick=-1}
-          else{const i=+j;if(pick<0||pick===i){pick=pick===i?-1:i;ERS.fx.click()}else{const mv=Math.min(a[pick],cap[i]-a[i]);if(!mv){bubble(a[pick]?'Xô kia đã đầy rồi':'Xô này đang rỗng');pick=-1;return refreshModal()}a[pick]-=mv;a[i]+=mv;pick=-1;ERS.fx.put()}}
-          if(a[0]===P.jt&&!op('jug'))return done('jug','Nước vừa chạm vạch đỏ! Cạch, ngăn nhỏ dưới đáy giếng bật mở.','jug','🪣 Đáy giếng');refreshModal()});
-        const em=m.querySelector('#er5em');if(em)em.onclick=()=>{a[pick]=0;pick=-1;ERS.fx.click();if(a[0]===P.jt&&!op('jug'))return done('jug','Nước vừa chạm vạch đỏ! Cạch, ngăn nhỏ dưới đáy giếng bật mở.','jug','🪣 Đáy giếng');refreshModal()};
-        m.querySelector('#er5rs').onclick=()=>{a=[0,0,0];pick=-1;ERS.fx.click();refreshModal()}}});return f}
+      <div class="er5z" style="background-image:url(assets/er5-z3.jpg)"><button class="er5wl" data-j="w"></button>${BX.map(([x,y,w,h],i)=>`<button class="er5jb" data-j="${i}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%"><i class="wt" style="height:0%"></i>${[...Array(cap[i]-1).keys()].map(t=>`<i class="tk" style="bottom:${(t+1)/cap[i]*100}%"></i>`).join('')}${i===0?`<i class="rd" style="bottom:${P.jt/8*100}%"></i>`:''}</button>`).join('')}</div>
+      <div class="erbtn3"><button id="er5em" style="display:none">🫗 Đổ hết</button><button id="er5rs">↺ Đổ hết cả ba</button></div>`,
+      bind:m=>{const upd=()=>{m.querySelectorAll('.er5jb').forEach((b,i)=>{b.classList.toggle('on',pick===i);b.querySelector('.wt').style.height=a[i]/cap[i]*100+'%'});const em=m.querySelector('#er5em');em.style.display=pick>=0?'':'none';if(pick>=0)em.textContent='🫗 Đổ hết '+nmj[pick]};
+        const chk=()=>{upd();if(a[0]===P.jt&&!op('jug')){busy=1;setTimeout(()=>{busy=0;if(modal&&mFn===f)done('jug','Nước vừa chạm vạch đỏ! Cạch, ngăn nhỏ dưới đáy giếng bật mở.','jug','🪣 Đáy giếng')},600)}};
+        requestAnimationFrame(()=>requestAnimationFrame(upd));
+        m.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{if(busy)return;const j=b.dataset.j;if(j==='w'){if(pick<0)return bubble('Chọn một cái xô trước rồi chạm giếng để múc');a[pick]=cap[pick];ERS.fx.put();pick=-1}
+          else{const i=+j;if(pick<0||pick===i){pick=pick===i?-1:i;ERS.fx.click()}else{const mv=Math.min(a[pick],cap[i]-a[i]);if(!mv){bubble(a[pick]?'Xô kia đã đầy rồi':'Xô này đang rỗng');pick=-1;return upd()}a[pick]-=mv;a[i]+=mv;pick=-1;ERS.fx.put()}}
+          chk()});
+        m.querySelector('#er5em').onclick=()=>{if(busy||pick<0)return;a[pick]=0;pick=-1;ERS.fx.click();chk()};
+        m.querySelector('#er5rs').onclick=()=>{if(busy)return;a=[0,0,0];pick=-1;ERS.fx.click();upd()}}});return f}
   // chồng đá
   function hanoiView(){let s=[[3,2,1,0],[],[]],pick=-1;
     const f=()=>({cls:'er3wide',html:`<div class="ermh">🪨 Ba bệ đá</div><p class="ermp">Chuyển cả chồng đá sang một bệ khác. Mỗi lần nhấc một viên trên cùng. Viên to không được đặt lên viên nhỏ hơn.</p>
@@ -4296,11 +4428,12 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
         m.querySelector('#er5cr').onclick=()=>{if(jam('gear'))return;if(S.peg.some(x=>!x)){erBuzz();return bubble('Tay quay quay tự do, chưa nối được tới trục. Còn thiếu bánh răng.')}
           ev('op',{s:'gear'});if(!op('gear')){erBuzz();cd('gear',3,20);return bubble('Kẹt cứng! Có bánh răng chưa ăn khớp với nhau.',3000)}erDing();bubble('Các bánh răng quay tít, vòng quay ngựa gỗ chạy vòng vòng rồi dừng lại. Bạn Lạc Đà con nhảy xuống!',4200);setTimeout(()=>{if(modal&&mFn===f){mFn=()=>({html:pickList('gear','🎠 Vòng quay ngựa gỗ','')});refreshModal()}},1600)}}}};f.live=1;return f}
   // vòng tranh
-  function ringsView(){let o=P.rg.slice();const B=[[0,1],[1,2],[0,2]],lab=['Ngoài + Giữa','Giữa + Trong','Ngoài + Trong'];
+  function ringsView(){let o=P.rg.slice(),c=P.rg.slice(),busy=0;const B=[[0,1],[1,2],[0,2]],lab=['Ngoài + Giữa','Giữa + Trong','Ngoài + Trong'];
     const f=()=>({cls:'er3wide',html:`<div class="ermh">🕰️ Mặt tháp đồng hồ</div><p class="ermp">Bức tranh tròn bị xoay lệch thành 3 vòng. Mỗi nút xoay cùng lúc hai vòng. Xoay cho bức tranh liền lại như cũ.</p>
-      <div class="er5rw">${ringsHtml(o,'big')}</div><div class="erbtn3">${B.map((b,i)=>`<button data-rb="${i}">⟳ ${lab[i]}</button>`).join('')}</div><div class="erbtn3"><button id="er5rs">↺ Về như lúc đầu</button></div>`,
-      bind:m=>{m.querySelectorAll('[data-rb]').forEach(b=>b.onclick=()=>{B[+b.dataset.rb].forEach(i=>o[i]=(o[i]+1)%8);ERS.fx.click();if(o.every(x=>!x)&&!op('rings'))return done('rings','Bức tranh liền lại! Tháp đồng hồ ngân vang, một ngăn nhỏ dưới chân tháp mở ra.','rings','🕰️ Chân tháp đồng hồ');refreshModal()});
-        m.querySelector('#er5rs').onclick=()=>{o=P.rg.slice();ERS.fx.click();refreshModal()}}});return f}
+      <div class="er5rw">${ringsHtml(P.rg,'big')}</div><div class="erbtn3">${B.map((b,i)=>`<button data-rb="${i}">⟳ ${lab[i]}</button>`).join('')}</div><div class="erbtn3"><button id="er5rs">↺ Về như lúc đầu</button></div>`,
+      bind:m=>{const L=m.querySelectorAll('.er5rw i'),upd=()=>L.forEach((e,i)=>e.style.transform='rotate('+c[i]*45+'deg)');
+        m.querySelectorAll('[data-rb]').forEach(b=>b.onclick=()=>{if(busy)return;B[+b.dataset.rb].forEach(i=>{o[i]=(o[i]+1)%8;c[i]++});ERS.fx.click();upd();if(o.every(x=>!x)&&!op('rings')){busy=1;setTimeout(()=>{busy=0;if(modal&&mFn===f)done('rings','Bức tranh liền lại! Tháp đồng hồ ngân vang, một ngăn nhỏ dưới chân tháp mở ra.','rings','🕰️ Chân tháp đồng hồ')},700)}});
+        m.querySelector('#er5rs').onclick=()=>{if(busy)return;o=P.rg.slice();c=c.map((x,i)=>x+((P.rg[i]-x)%8+8)%8);ERS.fx.click();upd()}}});return f}
   // truyện tranh
   function truyenView(){let o=P.u0.slice(),pick=-1;
     const f=()=>({cls:'er3wide',html:`<div class="ermh">📖 Cuốn truyện trên bệ đá</div><p class="ermp">Sáu khung truyện bị xáo lộn. Chạm hai khung để đổi chỗ, xếp từ trái sang phải, hàng trên rồi hàng dưới.</p>
@@ -4332,6 +4465,311 @@ async function openEr5(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add(
   timer=setInterval(poll,g.st==='wait'?2500:2000);
   v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,enter,turn,sel:k=>{sel=k;draw()},me:()=>myU(),modal:()=>modal,closeModal,refreshModal};
   if(g.st==='wait')lobby();else build()}
+// ===== Màn 6: Xưởng Phát Minh Tí Hon (góc nhìn thứ nhất, đổi cỡ To / Tí Hon) =====
+const ER6_R=[{n:'Xưởng phát minh',w:['p1a','p1b','p1c','p1d']},{n:'Gầm bàn',w:['t1a','t1b'],e:[0,1]},{n:'Nhà búp bê',w:['t2a','t2b'],e:[0,3]},{n:'Ngăn kéo',w:['t3a','t3b'],e:[0,1]},{n:'Bên trong máy',w:['t4a','t4b'],e:[0,0]}];
+const ER6_HS=[
+ [[['coat',2,28,18,57],['door',24,18,52,66],['strip',79,26,12,48],['hole',78,74,11,12]],
+  [['peg',14,19,50,33],['den',51,43,13,18],['eto',9,55,12,11],['ngan',66,43,24,19],['gam',10,69,80,17]],
+  [['cong',6,22,44,66],['may',64,37,26,20],['oc',63,56,28,9],['can',92,41,7,19],['bde',57,78,32,11]],
+  [['ke',0,15,37,62],['nha',44,25,36,37],['coc',62,63,37,30],['gio',5,77,37,16]]],
+ [[['bui',0,70,30,30],['but',50,72,50,25],['cua',44,47,13,15]],[['oc2',0,52,48,22],['lx2',66,13,32,60],['san',12,74,76,26]]],
+ [[['tham',28,64,44,14],['sofa',0,50,34,30],['lo',33,46,36,19],['guong',37,17,26,30],['thang',77,22,23,55]],[['giuong',0,36,40,26],['tron',30,2,36,30],['ruong',73,30,27,32],['tam',30,64,46,22]]],
+ [[['tay',0,48,32,18],['kep',58,33,30,27],['giay',3,62,95,33]],[['de',3,56,30,22],['len',10,33,45,35],['hop',55,25,45,52]]],
+ [[['mach',23,21,55,61]],[['ho',4,18,40,45],['thang',57,15,20,65],['nap',52,1,24,12]]]];
+// đồ: [tên, ảnh, nơi chứa]
+const ERI6={bi:['Viên bi ve','i-bi','coc'],dt:['Bộ 3 máng gỗ','i-dt','hop'],gi:['Tờ giấy gấp tư','i-gi','hop'],kl:['Kính lúp','i-kl','sofa'],cd:['Cuộn dây đồng','i-cd','san'],
+  tv:['Tua vít','i-tv','cua'],kh:['Chìa khoá tí hon','i-kh','nap'],pin:['Cục pin','i-pin','peg'],lx:['Lò xo','i-lx','ruong'],bd:['Bóng đèn','i-bd','giay'],kb:['Chìa khoá đồng','i-kh','']};
+const ER6_FREE={hop:1,sofa:1,san:1};
+const ER6_GATE={coc:'coc',cua:'que',nap:'mach',peg:'peg',ruong:'bk',giay:'fd'};
+const ER6_PART=['pin','lx','bd','cd'];
+const ER6_EU=[{n:[[22,82],[78,82],[78,46],[22,46],[50,16]],e:[[0,1],[1,2],[2,3],[3,0],[0,2],[1,3],[3,4],[2,4]]},
+  {n:[[20,18],[80,18],[80,70],[20,70],[50,44],[50,90]],e:[[0,1],[1,2],[2,3],[3,0],[0,4],[1,4],[2,4],[3,4],[2,5],[3,5]]},
+  {n:[[16,22],[50,12],[84,22],[18,72],[50,50],[82,72],[50,90]],e:[[0,1],[1,2],[2,4],[4,0],[1,4],[3,4],[4,5],[5,6],[6,3]]}];
+const ER6_PX=[12,27,42,56,71,86],ER6_PY=[14,28,43,57,71,86];// lỗ bảng gỗ (Z2)
+function er6Mask(i){const r=Math.floor(i/5),c=i%5;let m=1<<i;if(r>0)m|=1<<(i-5);if(r<3)m|=1<<(i+5);if(c>0)m|=1<<(i-1);if(c<4)m|=1<<(i+1);return m}
+function er6MrRun(fx,pl,s){const pts=[[s,-1]];let c=s;for(let r=0;r<6;r++){pts.push([c,r]);const d=fx[r*6+c]||pl[r*6+c]||0;if(d){c+=d;if(c<0||c>5){pts.push([c,r+.6]);return{pts,end:-1}}}}pts.push([c,6]);return{pts,end:c}}
+function er6MrSolve(fx,s,t){let best=null;const go=(r,c,used,pl)=>{if(c<0||c>5)return;if(r===6){if(c===t&&(!best||used<best.n))best={n:used,pl:Object.assign({},pl)};return}const k=r*6+c,f=fx[k];if(f)return go(r+1,c+f,used,pl);go(r+1,c,used,pl);if(used<3)[1,-1].forEach(d=>{pl[k]=d;go(r+1,c+d,used+1,pl);delete pl[k]})};go(0,s,0,{});return best}
+const ER6_MSQ=(cy,cx)=>[cy*3+cx,(cy+1)*3+cx,9+cy*4+cx,9+cy*4+cx+1];
+const ER6_MSA=(()=>{const L=[];for(let y=0;y<2;y++)for(let x=0;x<3;x++)L.push(ER6_MSQ(y,x));for(let x=0;x<2;x++)L.push([x,x+1,6+x,7+x,9+x,13+x,11+x,15+x]);return L})();// ô nhỏ + hình vuông to 2×2
+function er6MsOk(set,K){let n=0;const used=new Set();for(const e of ER6_MSA){if(e.every(x=>set.has(x))){n++;e.forEach(x=>used.add(x))}}return n===K&&[...set].every(x=>used.has(x))}
+function er6MsSolve(init,K){const pres=[...init],abs=[...Array(17).keys()].filter(x=>!init.has(x));for(let a=0;a<pres.length;a++)for(let b=a+1;b<pres.length;b++)for(let c=0;c<abs.length;c++)for(let d=c+1;d<abs.length;d++){const s=new Set(init);s.delete(pres[a]);s.delete(pres[b]);s.add(abs[c]);s.add(abs[d]);if(er6MsOk(s,K))return[[pres[a],pres[b]],[abs[c],abs[d]]]}return null}
+function er6Params(sd){const R=erRng(sd*37+11),ri=(a,b)=>a+Math.floor(R()*(b-a+1)),sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const P={};
+  // đường lăn bi
+  for(let t=0;t<500;t++){const s=ri(0,5),tg=ri(0,5),fx={};const nf=ri(3,5);for(let k=0;k<nf;k++){const c=ri(0,35);if(c<6&&c===s)continue;fx[c]=R()<.5?1:-1}
+    if(er6MrRun(fx,{},s).end===tg)continue;const so=er6MrSolve(fx,s,tg);if(so&&so.n>=2&&so.n<=3){P.mr={s,t:tg,fx,so:so.pl};break}}
+  if(!P.mr)P.mr={s:1,t:4,fx:{8:-1,20:1},so:{13:1,26:1,33:1}};
+  // bảng 20 nút
+  P.lp=sh([...Array(20).keys()]).slice(0,ri(4,6));P.lo0=P.lp.reduce((m,i)=>m^er6Mask(i),0);if(!P.lo0){P.lp=[7];P.lo0=er6Mask(7)}
+  // bảng mạch
+  P.eu=ri(0,ER6_EU.length-1);P.euf=R()<.5;
+  // xếp khối
+  for(let t=0;t<200;t++){const h=[...Array(9)].map(()=>ri(0,3)),n=h.reduce((a,b)=>a+b,0);if(n>=9&&n<=15&&h.filter(x=>!x).length<=3){P.bk=h;P.bkN=n;break}}if(!P.bk){P.bk=[3,1,0,2,2,1,0,3,1];P.bkN=13}
+  // giấy gấp
+  const q=sh([[0,0],[0,1],[1,0],[1,1]]);P.fd=q.slice(0,ri(1,2));
+  // que diêm
+  for(let t=0;t<300;t++){const cells=sh([[0,0],[0,1],[0,2],[1,0],[1,1],[1,2]]).slice(0,ri(2,5)),init=new Set();cells.forEach(([y,x])=>ER6_MSQ(y,x).forEach(e=>init.add(e)));
+    const K=ri(1,5);if(er6MsOk(init,K))continue;const so=er6MsSolve(init,K);if(so){P.ms={init:[...init].sort((a,b)=>a-b),K,so};break}}
+  if(!P.ms){const init=new Set();[[0,0],[0,1],[1,0]].forEach(([y,x])=>ER6_MSQ(y,x).forEach(e=>init.add(e)));P.ms={init:[...init].sort((a,b)=>a-b),K:2,so:er6MsSolve(init,2)}}
+  P.ks=ri(2,9);
+  return P}
+function er6State(g,P){const pl=g.pl||[g.by],E=[];pl.forEach(u=>(g['e_'+u]||[]).forEach((e,n)=>E.push(Object.assign({u,_n:n},e))));E.sort((a,b)=>a.t-b.t||(a.u<b.u?-1:a.u>b.u?1:a._n-b._n));
+  const S={op:{},loc:{},hints:[],win:0,winT:0,lo:P.lo0,sock:[null,null,null,null],last:null};Object.keys(ERI6).forEach(k=>S.loc[k]=ERI6[k][2]?'c':'');
+  const bag=u=>'b:'+u,avail=k=>{const c=ERI6[k][2];return S.loc[k]==='c'&&(ER6_FREE[c]||S.op[ER6_GATE[c]])};
+  E.forEach(e=>{const u=e.u;switch(e.a){
+    case'op':if(e.s==='win'){if(S.op.door&&!S.win){S.win=1;S.winT=e.t;S.op.win=1}}
+      else if(e.s==='door'){if(S.loc.kb===bag(u)){S.loc.kb='x';S.op.door=1}}
+      else if(e.s==='vit'){if(S.loc.tv===bag(u))S.op.vit=1}
+      else if(e.s==='mach'){if(S.op.vit)S.op.mach=1}
+      else S.op[e.s]=1;break;
+    case'pk':if(avail(e.i))S.loc[e.i]=bag(u);break;
+    case'gv':if(S.loc[e.i]===bag(u)&&pl.includes(e.to))S.loc[e.i]=bag(e.to);break;
+    case'lo':if(S.op.mach&&!S.op.panel){S.lo^=er6Mask(+e.i);if(!S.lo)S.op.panel=1}break;
+    case'sk':{const p=+e.p;if(S.op.panel&&S.sock[p]==null&&ER6_PART.includes(e.i)&&S.loc[e.i]===bag(u)){S.sock[p]=e.i;S.loc[e.i]='x';if(S.sock.every(Boolean))S.op.grow=1}}break;
+    case'gr':if(S.op.grow&&S.loc.kh===bag(u)&&+e.v===P.ks){S.loc.kh='x';S.loc.kb=bag(u);S.op.key=1}break;
+    case'ht':S.hints.push({u,t:e.t,n:e.n,b:e.b?1:0});break}S.last=e});
+  return S}
+function er6Hint(S,P){const op=s=>!!S.op[s],cn=i=>'hàng '+(Math.floor(i/6)+1)+' cột '+(i%6+1);
+  const mrs=Object.keys(P.mr.so).map(k=>`${cn(+k)} nghiêng ${P.mr.so[k]>0?'sang phải ↘':'sang trái ↙'}`).join('; ');
+  const msn=e=>e<9?`que nằm ngang ở vạch ngang thứ ${Math.floor(e/3)+1} (từ trên), ô thứ ${e%3+1} (từ trái)`:`que dựng đứng ở hàng ô thứ ${Math.floor((e-9)/4)+1}, vạch dọc thứ ${(e-9)%4+1} (từ trái)`;
+  const fd=[];P.fd.forEach(([r,c])=>[2+r,1-r].forEach(y=>[2+c,1-c].forEach(x=>fd.push([y,x]))));const fds=[...new Set(fd.map(([y,x])=>y*4+x))].sort((a,b)=>a-b).map(i=>'hàng '+(Math.floor(i/4)+1)+' ô '+(i%4+1)).join(', ');
+  const L=[
+  [!op('coc'),'Bu-lông muốn chơi trò tráo tách ở cái bàn tròn cạnh nhà búp bê. Người cỡ To mới chơi được.','Mỗi lượt Bu-lông chỉ đổi chỗ 2 tách. Đừng nhìn cả ba, chỉ dõi theo đúng một tách có bi từ đầu tới cuối.'],
+  [!op('peg'),'Bảng lỗ trên bàn làm việc là đường lăn bi: cần viên bi ve và bộ máng gỗ (trong hộp diêm ở ngăn kéo, chỉ người tí hon lấy được).',`Đặt máng ở: ${mrs}. Đếm hàng từ trên xuống, cột từ trái sang.`],
+  [!op('que'),'Cánh cửa tí hon dưới gầm bàn khoá bằng que diêm. Người tí hon chui vào gầm bàn qua khoảng tối dưới bàn làm việc.',`Nhấc ${msn(P.ms.so[0][0])} và ${msn(P.ms.so[0][1])}, đặt vào chỗ ${msn(P.ms.so[1][0])} và ${msn(P.ms.so[1][1])}.`],
+  [!op('vit'),'Chui qua lỗ chuột ở chân tường cạnh cửa là vào bên trong máy. Bảng mạch trong đó bị vít nắp kính, cần tua vít.','Tua vít nằm sau cánh cửa tí hon dưới gầm bàn. Người tí hon cầm tua vít rồi chạm vào bảng mạch.'],
+  [!op('mach'),'Bảng mạch trong máy: đi qua hết mọi đường đồng, mỗi đường đúng một lần, không được nhấc tay.','Đếm số đường nối vào mỗi chấm. Có đúng 2 chấm có số đường lẻ: bắt đầu ở một chấm đó, kết thúc ở chấm kia. Đừng đi qua đường duy nhất còn nối sang phần chưa đi.'],
+  [!op('panel'),'Bảng 20 nút trên Máy Phóng To phải sáng hết. Bấm một nút thì nút đó và các nút sát bên đổi sáng hay tắt.',`Bấm mỗi nút sau đúng một lần (đếm từ trên, từ trái): ${P.lp.map(i=>'hàng '+(Math.floor(i/5)+1)+' nút '+(i%5+1)).join('; ')}.`],
+  [!op('fd'),'Tờ giấy gấp tư trong hộp diêm: mang tới tờ giấy lớn ở ngăn kéo rồi đoán xem mở ra thì lỗ nằm ở đâu.',`Các lỗ khi mở ra: ${fds}.`],
+  [!op('bk'),'Tấm thảm ô vuông trên gác nhà búp bê: xếp khối sao cho bóng in lên hộp đèn giống hình mẫu, dùng vừa đủ số khối.',`Một cách xếp (hàng trên là phía sau): ${[0,1,2].map(r=>'hàng '+(r+1)+': '+P.bk.slice(r*3,r*3+3).join(' - ')).join('; ')} khối.`],
+  [S.sock.some(x=>!x),'Máy Phóng To cần 4 món lắp vào 4 hốc tròn: pin, lò xo, bóng đèn và cuộn dây đồng. Bảng nút phải sáng hết trước.','Pin ở ngăn tủ sau đường lăn bi, lò xo trong rương trên gác nhà búp bê, bóng đèn dưới tờ giấy lớn trong ngăn kéo, cuộn dây đồng trên tấm ván dưới gầm bàn.'],
+  [!op('key'),'Chìa khoá tí hon ở chỗ nắp tròn trên trần bên trong máy. Nó quá nhỏ cho ổ khoá: đặt lên bệ của Máy Phóng To.',`Thước đo cạnh cửa có một vạch bút chì nhỏ xíu, cần kính lúp mới thấy. Kéo cần phóng to tới vạch ${P.ks}.`],
+  [true,'Mở cửa bằng chìa khoá đồng, rồi cả đội trở lại cỡ To và cùng đứng trước cửa.']];return erPickH(L,S)}
+function er6Guide(){return`<div class="ergdh"><img src="assets/er6-u-bl.png" alt=""><div><b>Phòng chuẩn bị · Màn 6</b><small>Đọc kỹ bảng này trước khi vào xưởng nhé</small></div></div>
+  <h3>🔧 Câu chuyện</h3><p><b>Rùa</b>, <b>Bươm Bướm</b> và <b>Kì Lân</b> sang chơi xưởng phát minh của <b>Ông Sóc</b>. Ông ra chợ mua hạt dẻ, dặn đừng đụng vào máy. Thế mà chú chó máy <b>Bu-lông</b> chạy nhảy làm <b>Cổng Thu Nhỏ</b> bật sáng, còn cửa xưởng thì tự khoá!</p>
+  <h3>🎯 Mục tiêu</h3><p>Sửa <b>Máy Phóng To</b>, mở cửa xưởng, rồi cả đội ở <b>cỡ To</b> cùng đứng trước cửa, trước khi Ông Sóc về (<b>60 phút</b>).</p>
+  <h3>🎒 Đồ mang theo</h3><ul><li><img src="assets/er-u-bd.png" alt=""> <b>Bộ đàm</b>: nói chuyện với cả đội (nút 📻 ở góc trên).</li><li><img src="assets/er6-u-bl.png" alt=""> <b>Bu-lông</b>: 3 gợi ý dùng chung cả đội. Chơi một mình thì không có gợi ý.</li><li>🎒 <b>Túi đồ</b>: đồ nhặt được nằm trong túi của người nhặt.</li></ul>
+  <h3>🕹️ Cách chơi (khác các màn trước)</h3><ul><li>Màn này nhìn bằng <b>mắt của bạn</b>: bấm ◀ ▶ để quay người, chạm vào đồ vật để xem hoặc dùng.</li><li><b>Hai cỡ người</b>: bước vào Cổng Thu Nhỏ là đổi cỡ <b>To</b> ↔ <b>Tí Hon</b>. Mỗi người tự đổi, bao nhiêu lần cũng được.</li><li><b>Người To</b> với tới chỗ cao, bấm được nút to, nhưng không chui vừa chỗ hẹp.</li><li><b>Người Tí Hon</b> chui được vào những nơi bí mật trong xưởng, nhưng không với tới máy móc to.</li><li>Đồ đổi cỡ theo người cầm. Muốn đưa đồ cho bạn đứng cùng chỗ: chọn đồ rồi chạm vào ảnh của bạn ở góc dưới.</li><li>3 bạn như nhau, <b>không ai có khả năng đặc biệt</b>. Đoán sai nhiều lần thì thứ đó bị kẹt một lúc.</li></ul>
+  <h3>💡 Lời khuyên</h3><p>Nên có người To, người Tí Hon. Kể cho nhau nghe mình thấy gì ở chỗ của mình.</p>`}
+async function openEr6(id,v,g){const loc=isLocal(id),me=NET.uid;v.classList.add('erv3','erv6');ERS.start('xuong');const unl=()=>{ERS.unlock();ERS.start('xuong')};['pointerdown','touchend','click'].forEach(t=>v.addEventListener(t,unl,{passive:true}));
+  const P=er6Params(g.sd||1);let S=er6State(g,P),myE=(g['e_'+me]||[]).slice(),sel=null,timer=null,raf=0,modal=null,mFn=null,cool={},seenHints=S.hints.length,ended=false,mates='';
+  const save=async o=>{o.upd=Date.now();if(loc){lgPut(id,o);g=Object.assign(g,JSON.parse(JSON.stringify(o)));return}Object.assign(g,o);try{await API.put(gPath(id),o,true)}catch(e){toast(errMsg(e))}};
+  const uState=u=>g['u_'+u]||{},myU=()=>Object.assign({c:-1,rd:0,r:0,w:0,sz:0},uState(me)),nm=u=>u===me?'Bạn':nameOf(u);
+  const ev=(a,o)=>{const e=Object.assign({t:Date.now(),a},o||{});myE.push(e);g['e_'+me]=myE;S=er6State(g,P);save({['e_'+me]:myE});draw();return e};
+  const setU=o=>{const u=Object.assign(myU(),o,{at:Date.now()});g['u_'+me]=u;save({['u_'+me]:u})};
+  const players=()=>g.st==='wait'?(g.pl||[g.by]).filter(u=>u===g.by||g['u_'+u]):(g.pl||[g.by]);
+  const close=()=>{cancelAnimationFrame(raf);clearInterval(timer);v.remove();ERS.stop();loadGames()};
+  const op=s=>!!S.op[s],bag=u=>Object.keys(S.loc).filter(k=>S.loc[k]==='b:'+u),has=k=>S.loc[k]==='b:'+me,tiny=()=>!!myU().sz;
+  const im=(k,cls)=>`<img class="eri ${cls||''} ${k==='kb'?'er6kb':''}" src="assets/er6-${ERI6[k][1]}.png" alt="">`,por=c=>`assets/er3-u-c${c}.png`,chn=c=>ER3_CH[c]?ER3_CH[c][0]:'';
+  const sdBtn=()=>`<button class="tdb ersd" id="ersd" title="Âm thanh">${ERS.icon()}</button>`,bindSd=()=>{const b=v.querySelector('#ersd');if(b)b.onclick=e=>{e.stopPropagation();const p=ERS.cycle();b.textContent=ERS.icon();bubble(['🔇 Đã tắt âm thanh','🔉 Chỉ bật tiếng động','🔊 Bật nhạc nền và tiếng động'][p])}};
+  function bubble(t,ms){const m=v.querySelector('.ermsg');if(!m)return toast(t);m.textContent=t;m.classList.remove('hide');clearTimeout(bubble.t);bubble.t=setTimeout(()=>m.classList.add('hide'),ms||2800)}
+  // ===== Phòng chuẩn bị =====
+  function lobby(){const ps=players(),mine=myU(),isHost=g.by===me,taken=ps.filter(u=>u!==me).map(u=>uState(u).c).filter(c=>c>=0),allRd=ps.every(u=>{const x=u===me?mine:uState(u);return x.c>=0&&x.rd});
+    v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><b>🔧 Xưởng Phát Minh Tí Hon</b>${sdBtn()}</div>
+    <div class="erlob"><div class="ergd">${er6Guide()}<button class="btn sec w" id="ercp">📋 Chép bảng hướng dẫn để gửi bạn bè</button></div>
+    <div class="erps"><b>👥 Cả đội (${ps.length}/3)</b>${ps.map(u=>{const x=u===me?mine:uState(u);return`<div class="erpr">${avHtml(personOf(u),30)}<span>${esc(nm(u))}${u===g.by?' 👑':''}<small>${x.c>=0?chn(x.c):'chưa chọn nhân vật'}</small></span>${x.c>=0?`<img src="${por(x.c)}" alt="">`:''}<i>${x.rd?'✅':'⏳'}</i></div>`}).join('')}
+      ${(g.inv||[]).filter(u=>!ps.includes(u)).map(u=>`<div class="erpr off">${avHtml(personOf(u),30)}<span>${esc(nameOf(u))}<small>chưa vào phòng</small></span></div>`).join('')}</div>
+    <div class="erpick"><b>Chọn nhân vật của bạn</b><div>${ER3_CH.map((c,i)=>`<button data-c="${i}" class="${mine.c===i?'on':''}" ${taken.includes(i)?'disabled':''}><img src="${por(i)}" alt=""><span>${c[0]}</span></button>`).join('')}</div></div>
+    <button class="btn w" id="errd" ${mine.c<0?'disabled':''}>${mine.rd?'✅ Đã sẵn sàng (chạm để huỷ)':'Sẵn sàng'}</button>
+    ${isHost?`<button class="btn w ergo" id="ergo" ${allRd?'':'disabled'}>🔧 Vào xưởng (${allRd?'cả đội đã sẵn sàng':'chờ cả đội sẵn sàng'})</button>`:'<p class="mut" style="text-align:center;color:#cbd5e1">Chờ chủ phòng bấm vào xưởng…</p>'}</div>`;
+    v.querySelector('#erx').onclick=close;bindSd();
+    v.querySelector('#ercp').onclick=()=>{const t=v.querySelector('.ergd').innerText.replace('📋 Chép bảng hướng dẫn để gửi bạn bè','').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Đã chép, dán gửi bạn bè nhé 📋')).catch(()=>toast('Máy không cho chép, chụp màn hình gửi nhé'))};
+    v.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{setU({c:+b.dataset.c,rd:0});lobby()});
+    v.querySelector('#errd').onclick=()=>{setU({rd:mine.rd?0:1});lobby()};
+    const go=v.querySelector('#ergo');if(go)go.onclick=()=>{const pl=players(),o={st:'play',t0:Date.now(),pl};pl.forEach(u=>{const x=Object.assign({},u===me?mine:uState(u),{r:0,w:0,sz:0,at:Date.now()+1});o['u_'+u]=x;g['u_'+u]=x});save(o);g=Object.assign(g,o);S=er6State(g,P);build();setTimeout(()=>bubble('Cửa xưởng đóng sập! Cổng Thu Nhỏ kêu rì rì, Bu-lông vẫy đuôi bối rối…',3800),400)}}
+  // ===== Màn chơi =====
+  const st=()=>v.querySelector('.erst');
+  function build(){v.innerHTML=`<div class="ertop"><button class="tdb" id="erx">✕</button><div class="ertm"><img src="assets/er3-u-dh.png" alt=""><b id="ertm">60:00</b></div><b class="errn" id="errn"></b><button class="tdb erhb" id="erh"><img src="assets/er6-u-bl.png" alt=""><small id="erhn">3</small></button>${sdBtn()}<button class="tdb" id="erpk">👀</button></div>
+      <div class="erst er3st"><div class="erbg"></div><div class="er3fx"></div><div class="erhs"></div><div class="er6fl"></div><button class="er3ar l" id="er3l" aria-label="Quay trái"></button><button class="er3ar r" id="er3r" aria-label="Quay phải"></button><div class="er3mt"></div><div class="ermsg hide"></div></div>
+      <div class="erbag"><span>🎒</span><div id="erbg"></div><small id="erbt"></small></div><div class="eract" id="eract"></div>`;
+    v.querySelector('#erx').onclick=close;v.querySelector('#erh').onclick=askHint;v.querySelector('#erpk').onclick=peekPick;bindSd();
+    v.querySelector('#er3l').onclick=e=>{e.stopPropagation();turn(-1)};v.querySelector('#er3r').onclick=e=>{e.stopPropagation();turn(1)};
+    st().addEventListener('click',onStage);
+    if(!loc&&!v.dataset.cm){v.dataset.cm=1;gcmInit(v,id);setTimeout(()=>{const f=[...document.querySelectorAll('.gcmf')].pop(),h=[...document.querySelectorAll('.gcms .gcmh b')].pop(),inp=[...document.querySelectorAll('#gci')].pop();if(f)f.firstChild.textContent='📻';if(h)h.textContent='📻 Bộ đàm của đội';if(inp)inp.placeholder='Nói gì đó với đội…'},50)}
+    draw();loop()}
+  const room=()=>myU().r,wall=()=>myU().w||0;
+  function turn(d){const r=room(),n=ER6_R[r].w.length;setU({w:(wall()+d+n)%n});ERS.fx.step();erTurnFx(st(),d);draw()}
+  function goRoom(r,w){ERS.fx.door();setU({r,w});const s=st();clearTimeout(s.__ft);s.classList.remove('erfade');void s.offsetWidth;s.classList.add('erfade');s.__ft=setTimeout(()=>s.classList.remove('erfade'),350);draw()}
+  function sizeFx(toTiny){const s=st();clearTimeout(s.__sz);s.classList.remove('er6shr','er6gro');void s.offsetWidth;s.classList.add(toTiny?'er6shr':'er6gro');s.__sz=setTimeout(()=>s.classList.remove('er6shr','er6gro'),750)}
+  // ===== Lớp hình phủ (đo theo ảnh tường 720×894) =====
+  const BX=[69.0,73.3,77.5,81.6,85.8],BY=[42.9,46.4,49.9,53.3],SX=[67.6,74.1,80.6,87.1];
+  const euG=()=>{const T=ER6_EU[P.eu];return{n:T.n.map(([x,y])=>[(P.euf?100-x:x)*.725,y]),e:T.e}};
+  function euSvg(used,lit,cls){const G=euG();return`<svg class="er6eu ${cls||''}" viewBox="0 0 72.5 100" preserveAspectRatio="none">${G.e.map(([a,b],k)=>`<line x1="${G.n[a][0]}" y1="${G.n[a][1]}" x2="${G.n[b][0]}" y2="${G.n[b][1]}" class="${lit||used.has(k)?'on':''}" data-e="${k}"/>`).join('')}${G.n.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="3.2" class="${lit?'on':''}" data-nd="${i}"/>`).join('')}</svg>`}
+  function fxHtml(r,w){let h='';const ov=(src,x,y,ww,cls)=>`<img class="er3o ${cls||''}" src="assets/er6-${src}.png" alt="" style="left:${x}%;top:${y}%;width:${ww}%">`;
+    if(r===0&&w===2){h+=BY.map((y,ry)=>BX.map((x,cx)=>{const i=ry*5+cx,c=!op('mach')?'off':op('panel')?'ok':(S.lo>>i&1)?'off':'on';return`<i class="er6bt ${c}" style="left:${x}%;top:${y}%"></i>`}).join('')).join('');
+      S.sock.forEach((k,p)=>{if(k)h+=`<img class="er3o er6sk" src="assets/er6-${ERI6[k][1]}.png" alt="" style="left:${SX[p]}%;top:60.7%">`});if(op('grow'))h+='<i class="er6pf"></i>'}
+    if(r===0&&w===0&&op('door'))h+='<i class="er6lk"></i>';
+    if(r===0&&w===3)h+=ov('k-bl',14,68.5,19);
+    if(r===0){const T=players().filter(u=>u!==me&&uState(u).r===0&&(uState(u).w||0)===w&&uState(u).sz);T.forEach((u,i)=>{const c=uState(u).c;h+=`<img class="er3o er6tn" src="${por(c>=0?c:0)}" alt="" style="left:${40+i*9}%;top:86%">`})}
+    if(r===1&&w===0&&op('que'))h+='<i class="er6td"></i>';
+    if(r===4&&w===0)h+=`<div class="er6bd" style="left:23.75%;top:21.03%;width:54.44%;height:60.51%">${op('vit')?euSvg(new Set(),op('mach')):'<i class="gl"></i>'}</div>`;
+    return h}
+  function draw(){if(g.st==='wait')return lobby();if(!st())return build();const r=room(),w=wall(),R=ER6_R[r];
+    st().querySelector('.erbg').style.backgroundImage=`url(assets/er6-${R.w[w]}.jpg)`;v.querySelector('#errn').textContent=R.n+` · ${'①②③④'[w]}`+(tiny()?' · 🐜 Tí hon':'');st().classList.toggle('er6tiny',tiny());
+    v.querySelector('#erhn').textContent=erHLeft(S,players().length<2);
+    erSetH(st().querySelector('.er3fx'),fxHtml(r,w));
+    erSetH(st().querySelector('.erhs'),ER6_HS[r][w].map(h=>`<div class="erh" data-h="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')+(r>0?'<button class="er3down" data-h="back">⬆ Ra ngoài xưởng</button>':''));
+    const M=players().filter(u=>u!==me&&uState(u).r===r);const mk=M.map(u=>u+(uState(u).c)+(uState(u).sz?'t':'')).join();if(mk!==mates){mates=mk;st().querySelector('.er3mt').innerHTML=M.map(u=>{const c=uState(u).c;return`<button data-u="${u}" class="${uState(u).sz?'er6sm':''}"><img src="${por(c>=0?c:0)}" alt=""><span>${esc(nameOf(u))}${uState(u).sz?' 🐜':''}</span></button>`}).join('')}
+    const B=bag(me);if(sel&&!B.includes(sel))sel=null;{const nOp=Object.keys(S.op).length,mine=Date.now()-(myE.length?myE[myE.length-1].t:0)<1500;if(draw.nOp!=null&&nOp>draw.nOp&&!mine)ERS.fx.team();if(draw.bag&&B.some(k=>!draw.bag.includes(k))&&!mine)ERS.fx.get();draw.nOp=nOp;draw.bag=B.slice()}
+    erSetH(v.querySelector('#erbg'),B.map(k=>`<button data-i="${k}" class="${sel===k?'on':''}">${im(k)}</button>`).join(''));
+    v.querySelector('#erbt').textContent=sel?ERI6[sel][0]:B.length?'Chạm để chọn':'Túi đang trống';
+    v.querySelectorAll('#erbg [data-i]').forEach(b=>b.onclick=()=>{sel=sel===b.dataset.i?null:b.dataset.i;draw()});
+    const A=v.querySelector('#eract');erSetH(A,sel?`<button data-a="see">🔍 Xem kỹ</button><button data-a="drop">✋ Bỏ chọn</button>`:'');
+    A.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='see')examine(sel);else{sel=null;draw()}});
+    if(S.hints.length>seenHints){const h=S.hints[S.hints.length-1];seenHints=S.hints.length;if(h.u!==me)showHint(h.n,h.u)}
+    if(modal&&mFn&&mFn.live){if(mFn.upd&&modal.__h)mFn.upd(modal);else refreshModal()}
+    if(S.win&&!ended){ended=true;setTimeout(winScreen,1400)}}
+  function loop(){const step=()=>{if(!v.isConnected)return;
+      const tm=v.querySelector('#ertm');if(tm&&g.t0){const left=60*60000-((S.win?S.winT:Date.now())-g.t0),s=Math.max(0,Math.ceil(left/1000));tm.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');tm.parentNode.classList.toggle('low',s<300);if(!S.win&&s!==loop.ls){if(loop.ls!=null&&s>0&&s<=60)ERS.fx.tick(s<=10);if(loop.ls!=null&&s===300)ERS.fx.notify();loop.ls=s}if(s<=0&&!S.win&&!ended){ended=true;loseScreen()}}
+      raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+  function onStage(e){if(modal||S.win)return;const mt=e.target.closest('.er3mt [data-u]');if(mt){const u=mt.dataset.u;if(sel){const i=sel;sel=null;ev('gv',{i,to:u});ERS.fx.give();bubble('Đã đưa '+ERI6[i][0]+' cho '+nameOf(u))}else bubble('Chọn một món trong túi rồi chạm vào '+nameOf(u)+' để đưa');return}
+    const h=e.target.closest('[data-h]');if(h)act(h.dataset.h)}
+  // ===== Hành động =====
+  const cd=(k,n,sec)=>{cool[k]=(cool[k]||0)+1;if(cool[k]>=n){cool[k]=0;cool[k+'T']=Date.now()+sec*1000;bubble('Bị kẹt rồi, chờ '+sec+' giây nhé',3000)}},jam=k=>{const t=(cool[k+'T']||0)-Date.now();if(t>0){bubble('Còn kẹt '+Math.ceil(t/1000)+' giây nữa');ERS.fx.jam();return true}return false};
+  const ENT={hole:4,gam:1,ngan:3,nha:2},BIGONLY={coat:1,door:1,strip:1,peg:1,den:1,eto:1,may:1,oc:1,can:1,bde:1,ke:1,coc:1};
+  function act(h){const r=room(),w=wall();
+    if(h==='back'){const e=ER6_R[r].e;return goRoom(e[0],e[1])}
+    if(r===0){
+      if(h==='cong'){const t=!tiny();setU({sz:t?1:0});sizeFx(t);ERS.fx.combine();draw();return bubble(t?'Vù! Bạn bé tí như hạt đậu. Đồ trong túi cũng bé theo.':'Phựt! Bạn to lại như cũ.',3000)}
+      if(h==='gio')return askHint();
+      if(ENT[h]!=null){if(!tiny())return bubble(h==='hole'?'Lỗ chuột bé xíu, bạn to quá không chui vừa.':h==='nha'?'Nhà búp bê xinh xắn, cửa bé như cái tem. Bạn to quá không vào được.':h==='gam'?'Gầm bàn tối om, toàn bụi. Bạn to quá, chẳng thò tay vào được.':'Tủ ngăn kéo nhỏ xíu, ngăn nào cũng chỉ hé một khe hẹp.',3200);return goRoom(ENT[h],0)}
+      if(BIGONLY[h]&&tiny())return bubble('Bạn đang tí hon, chẳng với tới được. Vào Cổng Thu Nhỏ để to lại nhé.',3000);
+      if(h==='door'){if(op('door')){const all=players().every(u=>{const x=u===me?myU():uState(u);return(x.r||0)===0&&(x.w||0)===0&&!x.sz});if(!all)return bubble('Cửa đã mở khoá! Cả đội phải ở cỡ To và cùng đứng trước cửa mới ra được.',3400);ev('op',{s:'win'});return}
+        if(sel==='kb'){sel=null;ev('op',{s:'door'});erDing();return bubble('Chìa khoá đồng vừa khít! Cạch, ổ khoá bật mở.',3500)}if(sel==='kh')return bubble('Chìa khoá tí hon bé quá, lọt thỏm trong lỗ khoá.',3000);return bubble('Cửa gỗ khoá chặt. Ổ khoá đồng to bằng bàn tay.',3000)}
+      if(h==='strip')return openModal(stripView());
+      if(h==='coc'){if(op('coc'))return openModal(()=>({html:pickList('coc','🍵 Bàn tròn','<p class="ermp">Ba chiếc tách nằm ngay ngắn trên đĩa.</p>')}));if(jam('coc'))return;return openModal(cupView())}
+      if(h==='peg'){if(op('peg'))return openModal(()=>({html:pickList('peg','🎱 Đường lăn bi','<p class="ermp">Viên bi đã kéo dây mở ngăn tủ nhỏ.</p>')}));return openModal(mrView())}
+      if(h==='may'){if(!op('mach'))return bubble('Bảng 20 nút tối om, máy chưa có điện. Hình như bên trong máy có chỗ bị hỏng.',3500);if(op('panel'))return bubble('Cả 20 nút đều sáng xanh rồi.');return openModal(panelView())}
+      if(h==='oc')return openModal(sockView());
+      if(h==='bde'||h==='can'){if(!op('grow'))return bubble('Bệ của Máy Phóng To lạnh tanh. Máy chưa đủ bộ phận.',3000);if(op('key'))return bubble('Máy Phóng To đã làm xong việc rồi.');return openModal(growView())}
+      const T={coat:'Áo khoác và mũ của Ông Sóc.',den:'Cây đèn bàn sáng ấm.',eto:'Cái ê-tô kẹp chặt một mẩu gỗ.',ke:'Sách về máy móc và mấy hũ hạt dẻ.'};return bubble(T[h]||'')}
+    if(r===1){if(h==='cua'){if(op('que'))return openModal(()=>({html:pickList('cua','🚪 Sau cánh cửa tí hon','<p class="ermp">Cánh cửa tí hon đã mở.</p>')}));if(jam('que'))return;return openModal(msView())}
+      if(h==='san')return openModal(()=>({html:pickList('san','🪵 Tấm ván','<p class="ermp">Tấm ván to như sân khấu.</p>')}));
+      const T={bui:'Những cục bụi to như đám mây. Hắt xì!',but:'Cây bút chì to như khúc gỗ.',oc2:'Con bu-lông to như cột đá.',lx2:'Lò xo khổng lồ cao như toà tháp. Nặng quá, chẳng nhấc nổi.'};return bubble(T[h]||'')}
+    if(r===2){if(h==='sofa')return openModal(()=>({html:pickList('sofa','🛋️ Ghế sofa','<p class="ermp">Dưới đệm ghế có giấu đồ.</p>')}));
+      if(h==='tam'){if(op('bk'))return bubble('Các khối đã xếp gọn trên thảm.');if(jam('bk'))return;return openModal(blockView())}
+      if(h==='ruong'){if(op('bk'))return openModal(()=>({html:pickList('ruong','🧸 Rương đồ chơi','<p class="ermp">Đáy rương bật lên một ngăn bí mật.</p>')}));return bubble('Rương đồ chơi trống trơn. Đáy rương hình như có ngăn bí mật, nối dây xuống tấm thảm ô vuông.',3500)}
+      if(h==='thang')return turn(1);
+      const T={tham:'Tấm thảm rơm êm êm.',lo:'Lò sưởi búp bê, củi bằng giấy.',guong:'Chiếc gương bầu dục soi thấy cả phòng.',giuong:'Chiếc giường búp bê vừa đúng cỡ bạn. Êm quá!',tron:'Qua cửa sổ tròn, căn xưởng khổng lồ hiện ra.'};return bubble(T[h]||'')}
+    if(r===3){if(h==='hop')return openModal(()=>({html:pickList('hop','📦 Hộp diêm','<p class="ermp">Hộp diêm to như cái tủ.</p>')}));
+      if(h==='giay'){if(op('fd'))return openModal(()=>({html:pickList('giay','📄 Tờ giấy lớn','<p class="ermp">Dưới tờ giấy lớn có giấu đồ.</p>')}));if(!has('gi'))return bubble('Tờ giấy trắng to như sân bóng, kẻ mờ một lưới 4 × 4 ô. Có ai đó gấp tư một tờ giấy nhỏ rồi đục lỗ…',3800);if(jam('fd'))return;return openModal(foldView())}
+      const T={tay:'Cục tẩy hồng to như cái ghế bành.',kep:'Cái kẹp giấy to như cầu trượt.',de:'Cái đê khâu to như cái lều.',len:'Cuộn chỉ khổng lồ, rối tung.'};return bubble(T[h]||'')}
+    if(r===4){if(h==='mach'){if(op('mach'))return bubble('Bảng mạch sáng rực, máy đã có điện!');if(!op('vit')){if(!has('tv'))return bubble('Bảng mạch bị một nắp kính vít chặt 4 góc. Cần tua vít.',3200);ev('op',{s:'vit'});ERS.fx.unlock?ERS.fx.unlock():ERS.fx.put();bubble('Bạn vặn 4 con vít, gỡ nắp kính ra.',2500)}return openModal(euView())}
+      if(h==='nap'){if(op('mach'))return openModal(()=>({html:pickList('nap','💡 Nắp tròn trên trần','<p class="ermp">Có điện, nắp tròn trượt mở.</p>')}));return bubble('Nắp tròn trên trần đóng kín. Bên cạnh có dây điện chưa có điện.',3000)}
+      const T={ho:'Phía sau 4 hốc tròn của máy. Trống trơn, chờ lắp bộ phận.',thang:'Thang đồng dẫn lên nắp tròn trên trần.'};return bubble(T[h]||'')}}
+  function pickList(c,title,extra){const items=Object.keys(ERI6).filter(k=>ERI6[k][2]===c&&S.loc[k]==='c');
+    return`<div class="ermh">${title}</div>${extra||''}${items.length?`<div class="erpk">${items.map(k=>`<button data-pk="${k}">${im(k)}<span>${ERI6[k][0]}</span></button>`).join('')}</div>`:'<p class="erem">Không còn gì ở đây.</p>'}`}
+  // ===== Cửa sổ cận cảnh =====
+  function openModal(fn){if(modal)modal.remove();else ERS.fx.open();mFn=fn;modal=document.createElement('div');modal.className='erm';v.appendChild(modal);refreshModal()}
+  function refreshModal(){if(!modal)return;const o=typeof mFn==='function'?mFn():mFn;if(!o)return closeModal();const key=(o.cls||'')+'|'+o.html;if(modal.__h===key)return;modal.__h=key;const sc=modal.querySelector('.ermb');const top=sc?sc.scrollTop:0;modal.innerHTML=`<div class="ermb ${o.cls||''}"><button class="erx" id="ermx">✕</button>${o.html}</div>`;modal.querySelector('.ermb').scrollTop=top;modal.querySelector('#ermx').onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};
+    modal.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{const k=b.dataset.pk;ev('pk',{i:k});ERS.fx.pick();bubble('Đã nhặt: '+ERI6[k][0]);refreshModal()});if(o.bind)o.bind(modal)}
+  function closeModal(){if(modal){modal.remove();ERS.fx.close()}if(mFn&&mFn.onClose)mFn.onClose();modal=null;mFn=null;draw()}
+  const done=(s,msg,c,title,extra)=>{ev('op',{s});erDing();bubble(msg,3500);mFn=()=>({html:pickList(c,title,extra||'')});refreshModal()};
+  // trò tráo tách
+  function cupView(){let round=0,busy=0,ball=0;const slot=[0,1,2],SX=[22,50,78];
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🍵 Trò tráo tách của Bu-lông</div><p class="ermp" id="er6cm">Bu-lông giấu viên bi dưới một chiếc tách rồi tráo thật nhanh. Đoán đúng 3 vòng liền là Bu-lông tặng viên bi.</p>
+      <div class="er5z sq er6cz" style="background-image:url(assets/er6-z1.jpg)"><img class="er6bl" src="assets/er6-k-bl.png" alt=""><img class="er6ball" src="assets/er6-i-bi.png" alt="">${[0,1,2].map(i=>`<button class="er6cup" data-cu="${i}" style="left:${SX[i]}%"><img src="assets/er6-i-tach.png" alt=""></button>`).join('')}</div>
+      <div class="er6rd">${[0,1,2].map(i=>`<i class="${i<round?'ok':''}"></i>`).join('')}</div><button class="btn w" id="er6go">▶ Bắt đầu vòng ${round+1}</button>`,
+      bind:m=>{const cups=[...m.querySelectorAll('.er6cup')],bl=m.querySelector('.er6ball'),go=m.querySelector('#er6go'),msg=m.querySelector('#er6cm'),W=t=>new Promise(r=>setTimeout(r,t)),alive=()=>modal&&mFn===f;
+        const place=(dur)=>{cups.forEach((c,i)=>{c.style.transitionDuration=dur+'ms';c.style.setProperty('--d',dur+'ms');c.style.left=SX[slot[i]]+'%'})};
+        const lift=(i,up)=>{cups[i].classList.toggle('up',up)};
+        const showBall=(on)=>{bl.style.left=SX[slot[ball]]+'%';bl.classList.toggle('on',on)};
+        const setRd=()=>{m.querySelectorAll('.er6rd i').forEach((e,i)=>e.classList.toggle('ok',i<round))};
+        go.onclick=async()=>{if(busy)return;if(jam('coc'))return;busy=1;go.disabled=true;msg.textContent='Nhìn kỹ nhé!';ball=Math.floor(Math.random()*3);showBall(false);
+          await W(50);showBall(true);lift(ball,true);ERS.fx.pick();await W(1100);if(!alive())return;lift(ball,false);await W(450);showBall(false);
+          const n=[5,7,9][round],dur=[460,340,250][round];for(let k=0;k<n;k++){if(!alive())return;let a=Math.floor(Math.random()*3),b=(a+1+Math.floor(Math.random()*2))%3;const ia=slot.indexOf(a),ib=slot.indexOf(b);slot[ia]=b;slot[ib]=a;
+            cups[ia].classList.add('arcu');cups[ib].classList.add('arcd');place(dur);ERS.fx.step();await W(dur+40);cups[ia].classList.remove('arcu');cups[ib].classList.remove('arcd')}
+          busy=2;msg.textContent='Viên bi ở dưới tách nào?'};
+        cups.forEach((c,i)=>c.onclick=async()=>{if(busy!==2)return;busy=1;showBall(false);lift(i,true);if(i===ball){showBall(true);ERS.fx.ok();round++;setRd();msg.textContent=round>=3?'Giỏi quá! Bu-lông vẫy đuôi tặng bạn viên bi.':'Đúng rồi! Vòng sau nhanh hơn đó.';await W(1000);if(!alive())return;lift(i,false);
+              if(round>=3){await W(350);if(alive())done('coc','Bu-lông sủa vui vẻ, tặng bạn viên bi ve!','coc','🍵 Bàn tròn');return}busy=0;go.disabled=false;go.textContent='▶ Bắt đầu vòng '+(round+1)}
+            else{erBuzz();lift(ball,true);showBall(true);msg.textContent='Trượt mất rồi! Viên bi ở tách kia cơ. Chơi lại từ vòng 1 nhé.';round=0;setRd();await W(1300);if(!alive())return;lift(i,false);lift(ball,false);showBall(false);cd('coc',2,15);busy=0;go.disabled=false;go.textContent='▶ Bắt đầu vòng 1'}})}});return f}
+  // đường lăn bi
+  function mrView(){const M=P.mr;let pl={},busy=0;const left=()=>3-Object.keys(pl).length;
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🎱 Đường lăn bi</div><p class="ermp">Thả bi từ ống trên cùng cho rơi vào chiếc cốc hứng. Máng gỗ làm bi lăn chéo sang bên. Chạm lỗ trống để đặt máng, chạm tiếp để đổi chiều hoặc gỡ ra.</p>
+      <div class="er5z sq er6mr" style="background-image:url(assets/er6-z2.jpg)"><i class="er6ch" style="left:${ER6_PX[M.s]}%"></i><i class="er6cp" style="left:${ER6_PX[M.t]}%"></i>${[...Array(36).keys()].map(k=>{const r=Math.floor(k/6),c=k%6,fx=M.fx[k];return`<button class="er6hl ${fx?'fx':''}" data-hl="${k}" style="left:${ER6_PX[c]}%;top:${ER6_PY[r]}%"><i class="rp ${fx>0||pl[k]>0?'rt':fx<0||pl[k]<0?'lt':''}"></i></button>`}).join('')}<img class="er6mb" src="assets/er6-i-bi.png" alt=""></div>
+      <p class="ermp" id="er6ml">${has('dt')?`Còn ${left()} máng gỗ.`:'Cần bộ máng gỗ mới đặt được máng.'}</p><button class="btn w" id="er6dp">🎱 Thả bi</button>`,
+      bind:m=>{const mb=m.querySelector('.er6mb'),W=t=>new Promise(r=>setTimeout(r,t)),alive=()=>modal&&mFn===f;
+        const paint=()=>{m.querySelectorAll('[data-hl]').forEach(b=>{const k=+b.dataset.hl,d=M.fx[k]||pl[k]||0;const i=b.querySelector('.rp');i.className='rp '+(d>0?'rt':d<0?'lt':'')});m.querySelector('#er6ml').textContent=has('dt')?`Còn ${left()} máng gỗ.`:'Cần bộ máng gỗ mới đặt được máng.'};
+        m.querySelectorAll('[data-hl]').forEach(b=>b.onclick=()=>{if(busy)return;const k=+b.dataset.hl;if(M.fx[k])return bubble('Máng này bắt chặt vào bảng, không gỡ được.');if(!has('dt'))return bubble('Cần bộ máng gỗ.');if(!pl[k]){if(!left())return bubble('Hết máng gỗ rồi. Gỡ bớt một cái ra nhé.');pl[k]=1}else if(pl[k]>0)pl[k]=-1;else delete pl[k];ERS.fx.click();paint()});
+        m.querySelector('#er6dp').onclick=async()=>{if(busy)return;if(!has('bi'))return bubble('Cần một viên bi để thả.');if(jam('peg'))return;busy=1;const run=er6MrRun(M.fx,pl,M.s);const xy=([c,r])=>[c<0?2:c>5?98:ER6_PX[c],r<0?2:r>=6?95:ER6_PY[Math.floor(r)]+(r%1?12:0)];
+          mb.style.transition='none';[mb.style.left,mb.style.top]=xy(run.pts[0]).map(x=>x+'%');mb.classList.add('on');void mb.offsetWidth;mb.style.transition='';
+          for(let k=1;k<run.pts.length;k++){await W(30);if(!alive())return;const[x,y]=xy(run.pts[k]);mb.style.left=x+'%';mb.style.top=y+'%';ERS.fx.click();await W(230)}
+          if(run.end===M.t){ERS.fx.ok();await W(300);if(alive())done('peg','Bi rơi trúng cốc hứng! Sợi dây kéo bật một ngăn tủ nhỏ.','peg','🎱 Đường lăn bi');return}
+          erBuzz();bubble(run.end<0?'Bi lăn ra ngoài bảng mất rồi!':'Bi rơi trượt cốc hứng.');await W(600);if(!alive())return;mb.classList.remove('on');cd('peg',4,15);busy=0}}});return f}
+  // bảng 20 nút
+  function panelView(){const f=()=>({cls:'er3wide',html:`<div class="ermh">🔘 Bảng nút Máy Phóng To</div><p class="ermp">Làm cho cả 20 nút cùng sáng. Bấm một nút thì nút đó và các nút sát bên (trên, dưới, trái, phải) đổi sáng ⇄ tắt.</p>
+      <div class="er6pn">${[...Array(20).keys()].map(i=>`<button data-lo="${i}" class="${S.lo>>i&1?'':'on'}"></button>`).join('')}</div>`,
+      bind:m=>m.querySelectorAll('[data-lo]').forEach(b=>b.onclick=()=>{if(op('panel'))return;ERS.fx.click();ev('lo',{i:+b.dataset.lo});m.querySelectorAll('[data-lo]').forEach(x=>x.classList.toggle('on',!(S.lo>>+x.dataset.lo&1)));if(op('panel')){erDing();ERS.fx.notify();bubble('Cả 20 nút sáng xanh! Bốn hốc tròn phía dưới mở nắp ra.',3800);setTimeout(()=>{if(modal&&mFn===f)closeModal()},900)}})});f.live=1;f.upd=m=>m.querySelectorAll('[data-lo]').forEach(x=>x.classList.toggle('on',!(S.lo>>+x.dataset.lo&1)));return f}
+  // 4 hốc
+  function sockView(){const f=()=>({cls:'er3wide',html:`<div class="ermh">⚙️ Bốn hốc tròn</div><p class="ermp">${op('panel')?'Bốn hốc đã mở nắp. Chọn bộ phận trong túi rồi chạm vào một hốc.':'Bốn hốc tròn đang đóng nắp kín.'}</p>
+      <div class="er6sks">${S.sock.map((k,p)=>`<button data-sk="${p}">${k?`<img src="assets/er6-${ERI6[k][1]}.png" alt="">`:''}</button>`).join('')}</div>${op('grow')?'<p class="ermp"><b>Đủ bộ phận! Máy Phóng To kêu ù ù, bệ phía dưới sáng lên.</b></p>':''}`,
+      bind:m=>m.querySelectorAll('[data-sk]').forEach(b=>b.onclick=()=>{const p=+b.dataset.sk;if(S.sock[p])return;if(!op('panel'))return bubble('Nắp hốc đóng chặt. Bảng nút phía trên phải sáng hết đã.',3000);if(!sel||!ER6_PART.includes(sel))return bubble(sel?'Món này không lắp vào hốc được.':'Chọn một bộ phận trong túi trước.');const it=sel;sel=null;ev('sk',{i:it,p});ERS.fx.put();if(op('grow')){erDing();bubble('Đủ 4 bộ phận! Máy Phóng To kêu ù ù, bệ phía dưới sáng lên.',3800)}refreshModal()})});f.live=1;return f}
+  // thước đo
+  function stripView(){const f=()=>{const kl=has('kl');return{cls:'er3wide',html:`<div class="ermh">📏 Thước đo cạnh cửa</div><p class="ermp">${kl?'Soi kính lúp dọc thước… có một nét bút chì nhỏ xíu!':'Thước gỗ có 10 vạch. Hình như có nét bút chì nhỏ xíu ở đâu đó, mắt thường khó thấy.'}</p>
+      <div class="er6st">${[...Array(10).keys()].map(i=>`<i style="bottom:${(i+1)*9}%"><b>${i+1}</b>${kl&&i+1===P.ks?'<span class="mk"></span>':''}</i>`).join('')}${kl?'<img class="lens" src="assets/er6-i-kl.png" alt="" style="bottom:'+(P.ks*9-7)+'%">':''}</div>`}};f.live=1;return f}
+  // phóng to chìa
+  function growView(){let v0=5,busy=0;const f=()=>({cls:'er3wide',html:`<div class="ermh">🔆 Bệ Máy Phóng To</div><p class="ermp">${has('kh')?'Đặt chìa khoá tí hon lên bệ, chỉnh cần phóng to tới đúng vạch rồi kéo cần.':'Bệ đang trống. Cần đặt một món nhỏ lên bệ.'}</p>
+      <div class="er6gw"><div class="er6ky"><img id="er6ky" src="assets/er6-i-kh.png" alt="" style="${has('kh')?'':'opacity:.15'}"></div><div class="er6sl"><input type="range" min="1" max="10" step="1" value="${v0}" id="er6v"><b id="er6vv">Vạch ${v0}</b></div></div>
+      <button class="btn w" id="er6pull" ${has('kh')?'':'disabled'}>⚡ Kéo cần phóng to</button>`,
+      bind:m=>{const inp=m.querySelector('#er6v'),lb=m.querySelector('#er6vv'),ky=m.querySelector('#er6ky');inp.oninput=()=>{v0=+inp.value;lb.textContent='Vạch '+v0};
+        m.querySelector('#er6pull').onclick=()=>{if(busy||!has('kh'))return;if(jam('gr'))return;busy=1;ERS.fx.combine();ky.style.transform=`scale(${.6+v0*.25})`;
+          setTimeout(()=>{if(!(modal&&mFn===f))return;ev('gr',{v:v0});if(has('kb')){erDing();bubble('Chìa khoá to ra vừa bằng ổ khoá cửa! Bạn cầm lấy chìa khoá đồng.',3800);closeModal();return}
+            erBuzz();cd('gr',3,30);bubble(v0>P.ks?'Chìa phóng ra to quá, rồi teo lại như cũ.':'Chìa phóng ra vẫn còn bé, rồi teo lại như cũ.',3200);ky.style.transform='';busy=0},900)}}});return f}
+  // que diêm
+  function msView(){const M=P.ms;let cur=new Set(M.init),pick=-1,moves=0,busy=0;const X0=17,Y0=28,C=22;
+    const pos=e=>e<9?{l:X0+(e%3)*C,t:Y0+Math.floor(e/3)*C,h:1}:{l:X0+((e-9)%4)*C,t:Y0+Math.floor((e-9)/4)*C,h:0};
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🚪 Ổ khoá que diêm</div><p class="ermp">Di chuyển đúng <b>2</b> que để có đúng <b>${M.K}</b> hình vuông (tính cả hình vuông to). Que nào cũng phải là cạnh của một hình vuông. Chạm que để nhấc lên, chạm chỗ trống để đặt xuống.</p>
+      <div class="er5z sq er6ms" style="background-image:url(assets/er6-z4.jpg)">${[...Array(17).keys()].map(e=>{const p=pos(e);return`<button data-ms="${e}" class="${p.h?'h':'v'}" style="left:${p.l}%;top:${p.t}%"><i></i></button>`}).join('')}</div>
+      <p class="ermp" id="er6mv"></p><button class="btn sec w" id="er6mr">↺ Làm lại</button>`,
+      bind:m=>{const paint=()=>{m.querySelectorAll('[data-ms]').forEach(b=>{const e=+b.dataset.ms;b.classList.toggle('on',cur.has(e)&&e!==pick);b.classList.toggle('pk',e===pick)});m.querySelector('#er6mv').textContent='Đã di chuyển '+moves+'/2 que'};paint();
+        m.querySelectorAll('[data-ms]').forEach(b=>b.onclick=()=>{if(busy)return;const e=+b.dataset.ms;if(cur.has(e)&&pick<0){pick=e;ERS.fx.pick()}else if(e===pick){pick=-1}else if(!cur.has(e)&&pick>=0){cur.delete(pick);cur.add(e);pick=-1;moves++;ERS.fx.put()}else if(cur.has(e)){pick=e}else return;paint();
+          if(moves>=2){busy=1;if(er6MsOk(cur,M.K)){setTimeout(()=>{if(modal&&mFn===f)done('que','Cạch! Ổ khoá que diêm bật mở, cánh cửa tí hon hé ra.','cua','🚪 Sau cánh cửa tí hon')},450)}else{setTimeout(()=>{if(!(modal&&mFn===f))return;erBuzz();bubble('Chưa đúng rồi. Que diêm tự xếp lại như cũ.');cur=new Set(M.init);moves=0;pick=-1;busy=0;paint();cd('que',3,20);if(jam('que'))closeModal()},500)}}});
+        m.querySelector('#er6mr').onclick=()=>{if(busy)return;cur=new Set(M.init);moves=0;pick=-1;ERS.fx.click();paint()}}});return f}
+  // bảng mạch
+  function euView(){const G=euG();let path=[],used=new Set(),busy=0;
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🔌 Bảng mạch</div><p class="ermp">Chạm lần lượt các chấm để cho dòng điện chạy qua <b>tất cả</b> đường đồng, mỗi đường đúng một lần.</p>
+      <div class="er6eb">${euSvg(used,false,'big')}</div><button class="btn sec w" id="er6er">↺ Làm lại</button>`,
+      bind:m=>{const paint=()=>{m.querySelectorAll('[data-e]').forEach(l=>l.classList.toggle('on',used.has(+l.dataset.e)));m.querySelectorAll('[data-nd]').forEach(c=>{const i=+c.dataset.nd;c.classList.toggle('cur',i===path[path.length-1]);c.classList.toggle('vis',path.includes(i))})};paint();
+        m.querySelectorAll('[data-nd]').forEach(c=>c.onclick=()=>{if(busy)return;const i=+c.dataset.nd;if(!path.length){path.push(i);ERS.fx.click();return paint()}const a=path[path.length-1];const k=G.e.findIndex(([x,y],k)=>!used.has(k)&&((x===a&&y===i)||(x===i&&y===a)));
+          if(k<0){ERS.fx.jam();return bubble(i===a?'Chọn chấm tiếp theo nối với chấm đang sáng':'Không có đường đồng nào còn trống nối tới chấm đó')}used.add(k);path.push(i);ERS.fx.click();paint();
+          if(used.size===G.e.length){busy=1;setTimeout(()=>{if(!(modal&&mFn===f))return;ev('op',{s:'mach'});erDing();ERS.fx.notify();bubble('Rè rè… bảng mạch sáng rực! Máy Phóng To đã có điện.',3800);closeModal()},500);return}
+          if(!G.e.some(([x,y],k)=>!used.has(k)&&(x===i||y===i)))bubble('Hết đường đi rồi! Bấm Làm lại nhé.')});
+        m.querySelector('#er6er').onclick=()=>{if(busy)return;path=[];used=new Set();ERS.fx.click();paint()}}});return f}
+  // xếp khối
+  function blockView(){let h=[0,0,0,0,0,0,0,0,0];const N=P.bkN,T=P.bk,fr=a=>[0,1,2].map(c=>Math.max(a[c],a[3+c],a[6+c])),sd=a=>[0,1,2].map(r=>Math.max(a[r*3],a[r*3+1],a[r*3+2]));
+    const scr=(tg,cu,lab)=>`<div class="er6lb"><div class="sc" style="background-image:url(assets/er6-z3.jpg)">${[0,1,2].map(c=>[1,2,3].map(y=>`<i style="left:${16+c*24}%;bottom:${8+(y-1)*26}%" class="${y<=tg[c]?'tg':''} ${y<=cu[c]?'cu':''}"></i>`).join('')).join('')}</div><small>${lab}</small></div>`;
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">🧱 Thảm ô vuông</div><p class="ermp">Hộp đèn in sẵn hình bóng mẫu (viền nét đứt). Xếp khối lên thảm để bóng của chồng khối khớp cả hai hình mẫu, dùng đúng <b>${N}</b> khối. Chạm ô để thêm khối, chạm khi đã cao 3 tầng để dỡ hết.</p>
+      <div class="er6scs" id="er6scs"></div>
+      <div class="er6mat"><small class="bk">↑ phía sau</small>${[...Array(9).keys()].map(i=>`<button data-bk="${i}"></button>`).join('')}<small class="fr">phía trước ↓</small></div>
+      <p class="ermp" id="er6bn"></p><button class="btn w" id="er6bo">💡 Bật đèn so bóng</button>`,
+      bind:m=>{const paint=()=>{m.querySelector('#er6scs').innerHTML=scr(fr(T),fr(h),'Bóng nhìn từ phía trước')+scr(sd(T),sd(h),'Bóng nhìn từ bên phải (sau → trước)');m.querySelectorAll('[data-bk]').forEach(b=>{const k=h[+b.dataset.bk];b.innerHTML=[...Array(k).keys()].map(j=>`<i style="bottom:${8+j*26}%"></i>`).join('')});const n=h.reduce((a,b)=>a+b,0);m.querySelector('#er6bn').textContent='Đã dùng '+n+'/'+N+' khối'};paint();
+        m.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.bk,n=h.reduce((a,b)=>a+b,0);if(h[i]>=3)h[i]=0;else{if(n>=N)return bubble('Hết khối rồi, dỡ bớt chỗ khác nhé.');h[i]++}ERS.fx.put();paint()});
+        m.querySelector('#er6bo').onclick=()=>{if(jam('bk'))return;const n=h.reduce((a,b)=>a+b,0);if(n===N&&fr(h).join()===fr(T).join()&&sd(h).join()===sd(T).join())return done('bk','Bóng khớp cả hai hình mẫu! Đáy rương đồ chơi bật mở.','ruong','🧸 Rương đồ chơi');erBuzz();cd('bk',3,20);bubble(n!==N?'Phải dùng đúng '+N+' khối.':'Bóng chưa khớp hình mẫu.')}}});return f}
+  // giấy gấp
+  function foldView(){const pick=new Set();const ans=new Set();P.fd.forEach(([r,c])=>[2+r,1-r].forEach(y=>[2+c,1-c].forEach(x=>ans.add(y*4+x))));
+    const f=()=>({cls:'er3wide',html:`<div class="ermh">📄 Tờ giấy gấp tư</div><p class="ermp">Tờ giấy nhỏ được gấp đôi từ trái sang phải, rồi gấp đôi từ trên xuống dưới, sau đó đục lỗ. Nếu mở tờ giấy ra, các lỗ sẽ nằm ở đâu? Đánh dấu trên tờ giấy lớn.</p>
+      <div class="er6fs"><svg viewBox="0 0 44 44"><rect x="2" y="2" width="40" height="40" class="pp"/><line x1="22" y1="2" x2="22" y2="42" class="cr"/><path d="M8 22 Q22 10 34 22" class="ar"/><path d="M31 19 L34 22 L30 24" class="ar"/></svg><b>➜</b><svg viewBox="0 0 44 44"><rect x="22" y="2" width="20" height="40" class="pp"/><line x1="22" y1="22" x2="42" y2="22" class="cr"/><path d="M32 8 Q44 22 32 34" class="ar"/><path d="M35 31 L32 34 L30 30" class="ar"/></svg><b>➜</b><svg viewBox="0 0 44 44"><rect x="22" y="22" width="20" height="20" class="pp"/>${P.fd.map(([r,c])=>`<circle cx="${27+c*10}" cy="${27+r*10}" r="2.6" class="hl"/>`).join('')}</svg></div>
+      <div class="er6fg">${[...Array(16).keys()].map(i=>`<button data-fg="${i}"></button>`).join('')}</div><button class="btn w" id="er6fo">📄 Mở tờ giấy ra so thử</button>`,
+      bind:m=>{const paint=()=>m.querySelectorAll('[data-fg]').forEach(b=>b.classList.toggle('on',pick.has(+b.dataset.fg)));
+        m.querySelectorAll('[data-fg]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fg;pick.has(i)?pick.delete(i):pick.add(i);ERS.fx.click();paint()});
+        m.querySelector('#er6fo').onclick=()=>{if(jam('fd'))return;if(pick.size===ans.size&&[...pick].every(i=>ans.has(i)))return done('fd','Khớp từng lỗ! Tờ giấy lớn tự cuộn lên, bên dưới giấu một món đồ.','giay','📄 Tờ giấy lớn');erBuzz();cd('fd',3,25);bubble('Các lỗ chưa đúng chỗ.')}}});return f}
+  function examine(k){const T={bi:'Viên bi ve trong veo có vệt màu xoáy.',dt:'Ba miếng máng gỗ nhỏ để lăn bi.',gi:'Tờ giấy nhỏ gấp tư, bị đục lỗ.',kl:'Kính lúp của Ông Sóc, soi được những nét bé xíu.',cd:'Cuộn dây đồng sáng bóng.',tv:'Tua vít cán xanh.',kh:'Chìa khoá bé xíu, chỉ bằng hạt gạo khi bạn ở cỡ To.',pin:'Cục pin to, vẫn còn đầy điện.',lx:'Lò xo thép bật nảy.',bd:'Bóng đèn tròn.',kb:'Chìa khoá đồng to vừa ổ khoá cửa xưởng.'};
+    openModal({html:`<div class="ermh">${ERI6[k][0]}</div><div class="ermap">${im(k,'big')}${T[k]?`<p>${T[k]}</p>`:''}</div>`})}
+  // gợi ý
+  function showHint(n,u){ERS.fx.ring();openModal({cls:'erhint',html:`<div class="erhd"><img src="assets/er6-u-bl.png" alt=""><div><b>Bu-lông sủa gâu gâu${u&&u!==me?' với '+esc(nameOf(u)):''}</b><small>${erHLab(S,n)}</small></div></div><div class="erpaper">${esc(n)}</div>`})}
+  function askHint(){erAsk(S,{id,title:gTitle(Object.assign({id},g)),solo:players().length<2,img:'er6-u-bl.png',head:'Hỏi chú chó máy Bu-lông?',desc:'Bu-lông sẽ gợi ý một việc cả đội nên làm. Gợi ý hiện cho cả đội.',btn:'🐶 Hỏi Bu-lông',hint:()=>er6Hint(S,P),ev,open:openModal,bubble,show:n=>{seenHints=S.hints.length;showHint(n,me)}})}
+  function peekPick(){if(S.win)return;const O=players().filter(u=>u!==me);if(!O.length)return bubble('Chơi một mình thì không có ai để ngó');
+    openModal({html:`<div class="ermh">👀 Bạn bè đang nhìn gì?</div>${O.map(u=>{const x=uState(u),r=x.r||0,w=x.w||0;return`<div class="er3pk"><b>${esc(nameOf(u))}</b><small>${ER6_R[r].n}${x.sz?' · 🐜 Tí hon':' · Cỡ To'}</small><div class="er3pv" style="background-image:url(assets/er6-${ER6_R[r].w[w]}.jpg)"></div></div>`}).join('')}<p class="ermp">Chỉ xem được thôi, không chạm vào được.</p>`})}
+  function winScreen(){const used=Math.round((S.winT-g.t0)/60000),hn=S.hints.length,stars=hn===0&&used<=50?3:hn<=1?2:1;ERS.fx.win();const ps=players(),bon=erBonus(Object.assign({id},g),ps,S),best=LS.get('erbest6',{});if(!best.t||used<best.t){best.t=used;best.h=hn;LS.set('erbest6',best)}
+    openModal({cls:'erwin er3win',html:`<div class="er5wf"><img class="bg" src="assets/er6-d1.jpg" alt=""><div>${ps.map(u=>{const c=uState(u).c;return`<img class="ch" src="assets/er3-vui-${c>=0?c:0}.png" alt="">`}).join('')}</div></div><h2>🌰 Ông Sóc về rồi!</h2><p>Cả đội sửa xong Máy Phóng To và mở cửa xưởng sau <b>${used} phút</b>, dùng ${hn} gợi ý. Ông Sóc cười khà khà, chia cho cả đội một giỏ hạt dẻ thơm phức.</p><div class="erstar">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${bon}<p style="color:#92400e">Kỷ lục của bạn: ${best.t} phút</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});
+    if(loc)lgPut(id,{st:'end'});else if(g.st!=='end')API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  function loseScreen(){ERS.fx.lose();openModal({cls:'erwin',html:`<img src="assets/er6-d2.jpg" alt="" style="width:100%;max-width:260px;border-radius:12px"><h2>🔍 Ông Sóc về mất rồi!</h2><p>Ông Sóc cầm kính lúp lom khom tìm ba bạn tí hon, cười khà khà rồi tự sửa máy giúp. Lần sau thử lại nhé!</p><button class="btn w" id="erend">Về danh sách trò chơi</button>`,bind:m=>m.querySelector('#erend').onclick=close});if(loc)lgPut(id,{st:'end'});else API.put(gPath(id),{st:'end',upd:Date.now()},true).catch(()=>{})}
+  async function poll(){if(loc||!v.isConnected||document.visibilityState!=='visible')return;try{const n=await API.getDoc(gPath(id));if(!n)return;n['e_'+me]=myE.length>=(n['e_'+me]||[]).length?myE:n['e_'+me];const lu=g['u_'+me],su=n['u_'+me];if(lu&&(!su||(lu.at||0)>(su.at||0)))n['u_'+me]=lu;const wasWait=g.st==='wait';g=Object.assign({id},n);S=er6State(g,P);
+      if(wasWait&&g.st==='play'){build();return}if(g.st==='wait')return lobby();draw()}catch(e){}}
+  timer=setInterval(poll,g.st==='wait'?2500:2000);
+  v._er={P,S:()=>S,g:()=>g,act,ev,goRoom,turn,sel:k=>{sel=k;draw()},me:()=>myU(),setU,modal:()=>modal,closeModal,refreshModal};
+  if(g.st==='wait')lobby();else build()}
+
 window.openEr=openEr;
 
 

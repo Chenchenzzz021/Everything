@@ -266,8 +266,8 @@ ul.ck li{margin:4px 0}
 .tsunb{position:absolute;right:1px;top:0;font-size:11px;line-height:1;z-index:2;animation:tsun 2s ease-in-out infinite}@keyframes tsun{50%{transform:scale(1.3) rotate(20deg)}}.tt.tsun{box-shadow:inset 0 0 0 2px #f59e0b,0 0 8px #fbbf24}.tt.tcold{box-shadow:inset 0 0 0 2px #3b82f6,0 0 8px #60a5fa;filter:saturate(.6)}
 .tt.tset{animation:tsetg 1.6s ease-in-out infinite;z-index:1}@keyframes tsetg{0%,100%{box-shadow:0 0 0 2px #fde047,0 0 6px 2px rgba(250,204,21,.7)}50%{box-shadow:0 0 0 2px #facc15,0 0 14px 5px rgba(250,204,21,.95)}}
 .tsetb{position:absolute;left:1px;top:0;font-size:10px;line-height:1;z-index:2;color:#f59e0b;text-shadow:0 0 2px #fff,0 0 3px #92400e;font-style:normal}
-.tytzb{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;width:100%;margin-top:4px}.tytzb button{font-size:20px;width:min(38px,11vw);height:38px;border-radius:12px;border:2px solid #e2e8f0;background:#fff;box-shadow:0 2px 0 #cbd5e1;padding:0}.tytzb button:active{transform:scale(.9)}
-.tytz{position:absolute;z-index:30;font-size:clamp(36px,11vw,58px);pointer-events:none;animation:tytz 2.8s ease-out forwards;text-align:center;line-height:1;transform:translate(-50%,0)}.tytz small{display:block;font-size:12px;background:rgba(15,23,42,.75);color:#fff;border-radius:999px;padding:2px 8px;font-weight:700;margin-top:2px;white-space:nowrap}
+.tytzb{display:flex;gap:3px;justify-content:center;flex-wrap:wrap;width:100%;margin-top:4px}.tytzb button{font-size:19px;width:min(36px,9.6vw);height:38px;border-radius:12px;border:2px solid #e2e8f0;background:#fff;box-shadow:0 2px 0 #cbd5e1;padding:0}.tytzb button:active{transform:scale(.9)}
+.tytz{position:absolute;z-index:30;font-size:clamp(36px,11vw,58px);pointer-events:none;animation:tytz 2.8s ease-out forwards;text-align:center;line-height:1;transform:translate(-50%,0)}.tytz.bonk{display:flex;flex-direction:column;align-items:center}.tytz.bonk .bk{display:inline-block;transform-origin:85% 85%;animation:tybonk .45s ease-in 3}.tytz.bonk .st{font-size:.7em;margin-top:-.25em;animation:tybst .45s ease-out .1s 3 both}@keyframes tybonk{0%{transform:rotate(-55deg)}70%{transform:rotate(18deg)}100%{transform:rotate(-55deg)}}@keyframes tybst{0%,60%{opacity:0;transform:scale(.4)}75%{opacity:1;transform:scale(1.15)}100%{opacity:.6;transform:scale(1)}}.tytz small{display:block;font-size:12px;background:rgba(15,23,42,.75);color:#fff;border-radius:999px;padding:2px 8px;font-weight:700;margin-top:2px;white-space:nowrap}
 @keyframes tytz{0%{transform:translate(-50%,0) scale(.3);opacity:0}12%{transform:translate(-50%,-8%) scale(1.25);opacity:1}25%{transform:translate(-50%,-15%) scale(1)}100%{transform:translate(-50%,-240%) scale(1);opacity:0}}
 .tyfx{position:absolute;transform:translate(-50%,-50%);z-index:6;pointer-events:none;font-size:clamp(26px,8vw,46px);animation:lfx 1.1s ease-out forwards}
 .btn.tgo{min-width:220px;font-size:18px;animation:dgo 1s infinite}.tq{background:rgba(255,255,255,.92);border-radius:12px;padding:8px 12px;font-size:14px;text-align:center;margin-bottom:6px}
@@ -2089,7 +2089,7 @@ async function openGame(id){{const _g=GM.find(x=>x.id===id)||lgAll()[id];if(_g&&
     const follow=(el,sm)=>{if(!zm||!el)return;sc.scrollTo({left:el.offsetLeft-sc.clientWidth/2,top:el.offsetTop-sc.clientHeight/2,behavior:sm?'smooth':'auto'})};
     if(zm){if(sx!=null){sc.scrollLeft=sx;sc.scrollTop=sy}else requestAnimationFrame(()=>follow(tb.querySelector(`.ttk[data-s="${g.turn||0}"]`)))}
     const fly=g.st==='play'&&g.ph==='fly'&&myTurn(g);if(g.ph!=='fly')flySel=-1;if(fly){tb.classList.add('tyfly');v.querySelectorAll('.tt').forEach(e=>{if(+e.dataset.t===flySel)e.classList.add('tsel')})}
-    v.querySelectorAll('.tt').forEach(e=>e.onclick=()=>{const i=+e.dataset.t,T=TB[i],o=own[i];if(fly&&!busy){flySel=i===P[g.turn]?-1:i;draw();return}if(!T.p)return toast(T.e+' '+T.n+({go:' · đi qua nhận '+TY_GO,lk:' · rút một thẻ khí vận',jam:' · dừng ở đây mất 1 lượt',beach:' · nhận hết quỹ thuế',tax:' · đóng '+TY_TAX+' vào quỹ Bãi biển',fest:' · nhận '+TY_FEST}[T.k]||''),3000);
+    v.querySelectorAll('.tt').forEach(e=>e.onclick=()=>{const i=+e.dataset.t,T=TB[i],o=own[i];if(fly&&!busy){flySel=i===P[g.turn]?-1:i;draw();return}if(!T.p)return toast(T.e+' '+T.n+({go:' · đi qua nhận '+TY_GO,lk:' · rút một thẻ khí vận',jam:' · dừng ở đây mất 1 lượt',beach:' · nhận hết quỹ thuế',tax:' · đóng '+TY_TAX+' vào quỹ Bãi biển',xs:' · mua vé số, có thể trúng 50, 100 hoặc 200',fest:' · nhận '+TY_FEST}[T.k]||''),3000);
       toast(`${T.e||'📍'} ${T.n} · giá ${tyMoney(T.p)}${T.k==='st'?(T.n==='Sân bay'?' · dừng ở đây được bay tới ô bất kì':' · dừng ở đây được về thẳng Xuất phát'):''}${o>=0?' · của '+nameOf(g.pl[o])+' · thuê '+tyRent(g,i):' · chưa có chủ'}${T.k==='c'?' · xây nhà '+tyUpCost(i):''}`,3500)});
     if(anim.length)requestAnimationFrame(()=>requestAnimationFrame(()=>anim.forEach(([s,L,T,st,dx,dy])=>{const e=tb.querySelector(`.ttk[data-s="${s}"]`);if(!e)return;
       if(!st.length){e.classList.add('mv');e.style.left=L+'%';e.style.top=T+'%';setTimeout(()=>follow(e,true),760);return}
@@ -2128,8 +2128,8 @@ async function openGame(id){{const _g=GM.find(x=>x.id===id)||lgAll()[id];if(_g&&
     else if(g.ph==='up')ga.innerHTML=bar+`<div class="tq">${g.lv[i]===2?'Xây khách sạn':'Xây thêm nhà'} ở <b>${T.n}</b> giá <b>${tyMoney(tyUpFor(g,s,i))}</b>${tySk(g,s)==='build'?' (🔨 -20%)':''}? Tiền thuê sẽ tăng mạnh</div><div class="row" style="gap:8px;width:100%"><button class="btn grow" id="ty1">${g.lv[i]===2?'🏨':'🏗️'} Xây</button><button class="btn gh grow" id="ty0">Bỏ qua</button></div>`;
     const tr=v.querySelector('#tr');if(tr)tr.onclick=()=>tyRoll();const y1=v.querySelector('#ty1'),y0=v.querySelector('#ty0');if(y1)y1.onclick=()=>tyAct(true);if(y0)y0.onclick=()=>tyAct(false)};
   let tzCd=0;
-  const tzShow=str=>{const tb=v.querySelector('#tyb');if(!tb||!str)return;const [u,e]=String(str).split('|');if(!e)return;const d=document.createElement('div');d.className='tytz';d.style.left=(18+Math.random()*64)+'%';d.style.top=(45+Math.random()*25)+'%';
-    d.innerHTML=`${esc(e)}<small>${esc(u===NET.uid?'Bạn':nickOf(u)||nameOf(u)||'?')}</small>`;tb.appendChild(d);setTimeout(()=>d.remove(),2900)};
+  const tzShow=str=>{const tb=v.querySelector('#tyb');if(!tb||!str)return;const [u,e]=String(str).split('|');if(!e)return;const d=document.createElement('div');d.className='tytz'+(e==='🔨'?' bonk':'');d.style.left=(18+Math.random()*64)+'%';d.style.top=(45+Math.random()*25)+'%';
+    d.innerHTML=`${e==='🔨'?'<span class="bk">🔨</span><span class="st">💫</span>':esc(e)}<small>${esc(u===NET.uid?'Bạn':nickOf(u)||nameOf(u)||'?')}</small>`;tb.appendChild(d);setTimeout(()=>d.remove(),2900)};
   const tease=e=>{if(Date.now()<tzCd)return;tzCd=Date.now()+1200;const str=NET.uid+'|'+e+'|'+Date.now();g.tz=str;tzShow(str);
     if(!isLocal(id))API.put(gPath(id),{tz:str},true).catch(()=>{});
     else{const bs=g.pl.filter(u=>BOTS[u]&&!(g.out||[])[g.pl.indexOf(u)]);if(bs.length&&Math.random()<.5)setTimeout(()=>tzShow(bs[Math.floor(Math.random()*bs.length)]+'|'+['😜','😎','🙄','😤','🤭'][Math.floor(Math.random()*5)]+'|'+Date.now()),1500)}};
@@ -2221,14 +2221,14 @@ const TY_NC=24;
 function tyRng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 // ls: hạt giống xếp bàn ngẫu nhiên mỗi ván (Xuất phát cố định ô 0, 3 góc còn lại luôn là ô đặc biệt)
 function tyBuild(ci,ls){const n=ci.length,C=[{k:'go',n:'Xuất phát',e:'🏁'},{k:'jam',n:'Kẹt xe',e:'🚧'},{k:'beach',n:'Bãi biển',e:'🏖️'},{k:'fest',n:'Lễ hội',e:'🎉'}];
-  const X={sta:{k:'sta',n:'Sự kiện',e:'🎪'},bank:{k:'bank',n:'Ngân hàng',e:'🏦'},lk:{k:'lk',n:'Khí vận',e:'🎁'},tax:{k:'tax',n:'Đóng thuế',e:'🧾'},s1:{k:'st',n:'Bến xe',p:150,e:'🚌'},s2:{k:'st',n:'Sân bay',p:200,e:'✈️'}};
-  const sides=n===34?['ccclkccc s1cc','cccccclkccc','ccccctaxcs2cc','ccclkcccccc']:['ccclkccc s1','cccstaccctax','ccclkccc s2','ccctaxcccbank'];
+  const X={sta:{k:'sta',n:'Sự kiện',e:'🎪'},bank:{k:'bank',n:'Ngân hàng',e:'🏦'},lk:{k:'lk',n:'Khí vận',e:'🎁'},tax:{k:'tax',n:'Đóng thuế',e:'🧾'},xs:{k:'xs',n:'Xổ số',e:'🎟️'},s1:{k:'st',n:'Bến xe',p:150,e:'🚌'},s2:{k:'st',n:'Sân bay',p:200,e:'✈️'}};
+  const sides=n===34?['ccclkccc s1cc','cccccclkccc','ccccctaxcs2cc','ccclkcccccc']:['ccclkccc s1','cccstaccctax','ccclkccc s2','cccxscccbank'];
   const gs=n===34?[3,3,2,3,3,3,3,2,3,3,3,3]:[3,3,3,3,3,3,3,3],gc=n===34?[0,1,2,3,4,5,6,7,8,9,10,11]:[0,2,3,4,6,8,10,11],G=[];gs.forEach((k,gi)=>{for(let x=0;x<k;x++)G.push(gc[gi])});
   if(ls&&n!==34){const R=tyRng(ls),sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-    const sp=[C[1],C[2],C[3]];sides.forEach(sd=>sd.replace(/ /g,'').match(/lk|tax|sta|bank|s1|s2|c/g).forEach(t=>{if(t!=='c')sp.push(X[t])}));sh(sp);
+    const sp=[C[1],C[2],C[3]];sides.forEach(sd=>sd.replace(/ /g,'').match(/lk|tax|xs|sta|bank|s1|s2|c/g).forEach(t=>{if(t!=='c')sp.push(X[t])}));sh(sp);
     const cs=ci.map((x,k)=>({k:'c',n:PROV[x],p:Math.round((60+k*400/(n-1))/10)*10,g:G[k]})),side=sh(cs.concat(sp.slice(3))),L=side.length/4,B=[C[0]];
     for(let q=0;q<4;q++){if(q)B.push(sp[q-1]);B.push(...side.slice(q*L,q*L+L))}return B}
-  const B=[];let r=0;sides.forEach((sd,si)=>{B.push(C[si]);const tok=sd.replace(/ /g,'').match(/lk|tax|sta|bank|s1|s2|c/g);tok.forEach(t=>{if(t==='c'){B.push({k:'c',n:PROV[ci[r]],p:Math.round((60+r*400/(n-1))/10)*10,g:G[r]});r++}else B.push(X[t])})});return B}
+  const B=[];let r=0;sides.forEach((sd,si)=>{B.push(C[si]);const tok=sd.replace(/ /g,'').match(/lk|tax|xs|sta|bank|s1|s2|c/g);tok.forEach(t=>{if(t==='c'){B.push({k:'c',n:PROV[ci[r]],p:Math.round((60+r*400/(n-1))/10)*10,g:G[r]});r++}else B.push(X[t])})});return B}
 let TB=tyBuild(PROV.map((x,i)=>i)),TN=TB.length,TK=TN/4+1,TBK='';
 function tyUse(g){const ci=g&&g.cities&&g.cities.length?g.cities:PROV.map((x,i)=>i),ls=g&&g.ls||0,k=ci.join(',')+'|'+ls;if(k===TBK)return;TBK=k;TB=tyBuild(ci,ls);TN=TB.length;TK=TN/4+1}
 const TIMG={go:'ty-xuatphat',jam:'ty-ketxe',beach:'ty-baibien',fest:'ty-lehoi',lk:'ty-mayman',sta:'ty-sanvandong',bank:'ty-nganhang',tax:'ty-thue','Bến xe':'ty-benxe','Sân bay':'ty-sanbay'};
@@ -2295,6 +2295,7 @@ function tyLand(t,noLuck){const s=t.turn,i=t.pos[s],T=TB[i];t.ph='done';
   else if(T.k==='lk'&&!noLuck){const GD=[0,1,4,7,10],c=tyPoor(t)===s?TLUCK[GD[Math.floor(Math.random()*GD.length)]]:TLUCK[Math.floor(Math.random()*TLUCK.length)];t.msg='🎁 '+nameOf(t.pl[s])+': '+c[0];t.ev='luck';c[1](t)}
   else if(T.k==='sta'){const O=tyOwned(t,s).filter(j=>TB[j].k==='c');if(O.length){t.ph='sta';t.msg='🎪 '+nameOf(t.pl[s])+' tới ô Sự kiện: chọn 1 tỉnh của mình để tiền thuê x2 trong '+TY_STAN+' vòng'}else{t.msg='🎪 '+nameOf(t.pl[s])+' tới ô Sự kiện, chưa có đất nên nhận 50 tiền thưởng';tyPay(t,-1,s,50)}}
   else if(T.k==='bank'){if(t.ln&&t.ln[s]>0){const n=tyInt(t,s);t.msg='🏦 '+nameOf(t.pl[s])+' đang có khoản vay, nhận lãi tiết kiệm '+tyMoney(n);tyPay(t,-1,s,n);t.ev='bank'}else{t.ph='bank';t.msg='🏦 '+nameOf(t.pl[s])+' vào Ngân hàng: vay '+TY_LOAN+' hoặc nhận lãi'}}
+  else if(T.k==='xs'){const XP=[0,0,50,100,200],n=XP[Math.floor(Math.random()*XP.length)];t.msg='🎟️ '+nameOf(t.pl[s])+(n?' trúng xổ số '+tyMoney(n)+'!':' mua vé số nhưng không trúng');if(n){tyPay(t,-1,s,n);t.ev='luck'}}
   else if(T.k==='tax'){t.msg='🧾 '+nameOf(t.pl[s])+' đóng thuế '+TY_TAX+' vào quỹ Bãi biển';tyPay(t,s,-2,TY_TAX)}
   else if(T.k==='beach'){const p=t.pot;t.msg='🏖️ '+nameOf(t.pl[s])+(p?' nhận quỹ Bãi biển '+tyMoney(p)+'!':' nghỉ ngơi ở Bãi biển');if(p){t.pot=0;tyPay(t,-1,s,p);t.ev='pot'}}
   else if(T.k==='fest'){t.msg='🎉 '+nameOf(t.pl[s])+' đi lễ hội, nhận '+TY_FEST;tyPay(t,-1,s,TY_FEST)}
@@ -2329,7 +2330,7 @@ function tyRollState(g,bx){tyUse(g);const t=JSON.parse(JSON.stringify(g));t.fx=[
   const useBx=bx>=1&&bx<=12&&t.bx&&t.bx[s];if(useBx){t.bx[s]=0;t.d1=t.d2=0}else{t.d1=1+Math.floor(Math.random()*6);t.d2=1+Math.floor(Math.random()*6)}const from=t.pos[s],nst=useBx?bx:t.d1+t.d2,to=(from+nst)%TN;t.pos[s]=to;let shp=0;if(tySk(t,s)==='jam')for(let k=1;k<nst;k++)if(t.own[(from+k)%TN]===s)shp++;if(shp)tyPay(t,-1,s,TY_SHIP*shp);
   const poor=tyPoor(t)===s;if(to<from||to===0){t.go=tyGoAmt(t,s,poor);tyPay(t,-1,s,t.go)}tyLand(t);if(t.go&&!/Xuất phát/.test(t.msg))t.msg='🏁 +'+t.go+(poor?' (🔥x2)':'')+' qua Xuất phát · '+t.msg;delete t.go;if(shp)t.msg='🛵 +'+TY_SHIP*shp+' giao hàng qua '+shp+' ô nhà · '+t.msg;if(useBx)t.msg='🚌 '+nameOf(t.pl[s])+' đi xe '+bx+' bước · '+t.msg;if(t.ph==='done')tyNext(t);else if(t.ph==='sell')t.msg+=' · 😰 Hết tiền, phải bán đất trả nợ '+tyMoney(-t.cash[s]);if(t.note)t.msg+=' · '+t.note;return t}
 function tyBotBx(t){tyUse(t);const s=t.turn;let b=7,bs=-1e9;for(let n=1;n<=12;n++){const i=(t.pos[s]+n)%TN,T=TB[i],o=t.own[i];let sc=0;
-  if(T.k==='c'||T.k==='st'){if(o<0)sc=t.cash[s]-T.p>=80?T.p:5;else if(o===s)sc=60;else sc=-tyRent(t,i)*2}else if(T.k==='beach')sc=t.pot;else if(T.k==='fest')sc=100;else if(T.k==='tax')sc=-100;else if(T.k==='jam')sc=-80;else if(T.k==='bank'||T.k==='lk')sc=40;else if(T.k==='sta')sc=50;
+  if(T.k==='c'||T.k==='st'){if(o<0)sc=t.cash[s]-T.p>=80?T.p:5;else if(o===s)sc=60;else sc=-tyRent(t,i)*2}else if(T.k==='beach')sc=t.pot;else if(T.k==='fest')sc=100;else if(T.k==='tax')sc=-100;else if(T.k==='xs')sc=70;else if(T.k==='jam')sc=-80;else if(T.k==='bank'||T.k==='lk')sc=40;else if(T.k==='sta')sc=50;
   if(i<t.pos[s])sc+=TY_GO;if(sc>bs){bs=sc;b=n}}return b}
 function tyDecide(g,yes){tyUse(g);const t=JSON.parse(JSON.stringify(g));t.fx=[];t.note='';t.ev='';t.mv='';const s=t.turn,i=t.pos[s],T=TB[i];
   if(t.ph==='buy'&&yes&&t.cash[s]>=T.p){t.own[i]=s;tyPay(t,s,-1,T.p);t.ev='buy:'+i;t.msg='🏠 '+nameOf(t.pl[s])+' mua '+T.n+' giá '+tyMoney(T.p);if(tyFull(t,i)){t.ev='set:'+i;t.msg+=' · 🎯 Đủ bộ '+tyGName(t,T.g)+'! Tiền thuê cả bộ x2'}}
@@ -2379,7 +2380,7 @@ function openDice(){const sh=document.createElement('div');sh.className='sheet';
   sh.onclick=ev=>{if(ev.target===sh)sh.remove()};draw()}
 window.openDice=openDice;
 function diceHtml(n){const P={1:[5],2:[1,9],3:[1,5,9],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]}[n]||[];return`<span class="pips f${n}">${[1,2,3,4,5,6,7,8,9].map(i=>`<i class="${P.includes(i)?'on':''}"></i>`).join('')}</span>`}
-const TZE=['😂','😭','💸','🤑','😡','👏','🙏','😎'];
+const TZE=['🔨','😂','😭','💸','🤑','😡','👏','🙏','😎'];
 const PTS=100;const myPts=()=>Object.keys(S.gw||{}).length*PTS+Object.values(S.gx||{}).reduce((a,b)=>a+(+b||0),0);
 function gxSave(){LS.set('gx',S.gx);LS.set('gxi',S.gxi);API.saveProfile({gxj:JSON.stringify(S.gx),gxij:JSON.stringify(S.gxi)}).catch(()=>{})}
 function mergeGx(j,ji){let o={},oi={};try{o=JSON.parse(j||'{}')}catch(e){}try{oi=JSON.parse(ji||'{}')}catch(e){}let add=0;for(const k in o)if(S.gx[k]==null){S.gx[k]=+o[k]||0;add++}for(const k in oi)if(!S.gxi[k])S.gxi[k]=oi[k];LS.set('gx',S.gx);LS.set('gxi',S.gxi);if(Object.keys(S.gx).length>Object.keys(o).length)gxSave();return add>0}
@@ -2576,7 +2577,7 @@ function drawSet(){const e=$('#set');const M=(S.couple&&S.couple.members)||[],ow
   <div class="card"><h2>Về vị trí khi tắt app</h2><p class="mut" style="margin-top:0">Đây là ứng dụng web nên điện thoại chỉ cho gửi vị trí <b>khi app đang mở</b>. Mỗi lần mở app là vị trí mới được gửi ngay, và mọi người luôn thấy “cập nhật lúc nào”. Nút 🔔 để nhờ ai đó mở app cập nhật.</p>
     <p class="mut">Nếu muốn vị trí tự cập nhật cả khi đã tắt app, có thể bật thêm <b>Chia sẻ vị trí của Google Maps</b> (Android và iPhone) hoặc <b>Tìm (Find My)</b> nếu mọi người dùng iPhone.</p></div>
   <div class="card"><h2>Rời nhóm</h2><p class="mut" style="margin-top:0">Xoá vị trí của bạn khỏi máy chủ và rời khỏi nhóm này.</p><button class="btn red w" id="lv">Rời nhóm</button></div>
-  <p class="mut" style="text-align:center">Everything · phiên bản 128${DEMO?' · xem thử':''}</p>`;
+  <p class="mut" style="text-align:center">Everything · phiên bản 129${DEMO?' · xem thử':''}</p>`;
   if($('#lo'))$('#lo').onclick=logout;
   if($('#mkacc'))$('#mkacc').onclick=async ev=>{const u=normU($('#us').value),p=$('#pw').value;if(!/^[a-z0-9._-]{3,30}$/.test(u))return toast('Tên đăng nhập 3–30 ký tự, chỉ chữ không dấu, số, dấu chấm, gạch',4000);if(p.length<6)return toast('Mật khẩu ít nhất 6 ký tự');
     ev.target.disabled=true;try{await API.register(u,p);S.user=u;LS.set('user',u);await API.saveProfile({name:S.name,user:u,code:S.code});toast('Đã tạo tài khoản ✅');drawSet()}catch(er){ev.target.disabled=false;toast(errMsg(er),4500)}};
